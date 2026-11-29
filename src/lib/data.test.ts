@@ -122,7 +122,7 @@ it('keeps the revised dinners and Yufuin return independent of dinner reservatio
   const first = itinerary[0];
   const third = itinerary[2];
   const kawa = first.stops.find(s => s.id === 'day-1-stop-10')!;
-  expect(kawa.name).toContain('かわ屋');
+  expect(kawa.name).toContain('TATERU');
   expect(kawa.startTime).toBe('17:00');
   expect(third.stops.find(s => s.id === 'day-3-stop-4')?.startTime).toBe('16:30');
   const train = third.stops.find(s => s.id === 'day-3-stop-5')!;
