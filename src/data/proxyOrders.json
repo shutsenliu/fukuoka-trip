@@ -3,6 +3,10 @@
     {
       "id": "chi",
       "name": "chi"
+    },
+    {
+      "id": "second-aunt",
+      "name": "二姨"
     }
   ],
   "products": [
@@ -73,6 +77,19 @@
       "sourceUrls": [
         "https://jp.rohto.com/hadalabo/rich-gokujun-perfect/"
       ]
+    },
+    {
+      "id": "shin-estac-granules-36",
+      "name": "新エスタック顆粒（葛根湯加桔梗配方）",
+      "image": "items/shin-estac-granules.png",
+      "imageCaption": "エスエス製藥官方 22 包裝參考照片；本次指定 36 包／盒。",
+      "size": "36 包／盒",
+      "notes": "照片指定款，含葛根湯加桔梗萃取與西藥成分的綜合感冒藥，指定第2類醫藥品；非單純葛根湯。",
+      "placeIds": [],
+      "sourceUrls": [
+        "https://www.ssp.co.jp/product/detail/stac/",
+        "https://www.ssp.co.jp/stac/products/stac-granules/"
+      ]
     }
   ],
   "orders": [
@@ -117,6 +134,13 @@
       "itemId": "hadalabo-perfect-gel-100",
       "quantity": 1,
       "notes": "數量暫列 1 罐；照片為舊包裝，購買時核對版本。"
+    },
+    {
+      "id": "second-aunt-shin-estac-granules-36",
+      "personId": "second-aunt",
+      "itemId": "shin-estac-granules-36",
+      "quantity": 2,
+      "notes": "指定照片的 36 包裝，共 2 盒。"
     }
   ]
 }
