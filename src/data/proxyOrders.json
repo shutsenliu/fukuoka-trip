@@ -61,6 +61,18 @@
         "https://smile.lion.co.jp/products/smile-contact-moist-mild",
         "https://www.matsukiyococokara-online.com/store/catalog/product/view/id/4903301382188"
       ]
+    },
+    {
+      "id": "hadalabo-perfect-gel-100",
+      "name": "肌研 濃極潤高保濕完美多效凝露（金罐）",
+      "image": "items/hadalabo-perfect-gel-100.jpg",
+      "imageCaption": "樂敦官方新舊日本版對照圖；右側為更新包裝與配方，提供照片為左側舊設計。",
+      "size": "日本版 100g／罐",
+      "notes": "肌ラボ 極潤パーフェクトゲル，高保濕款；照片容量未標示，日本現行款為 100g，新舊版包裝與配方不同。",
+      "placeIds": [],
+      "sourceUrls": [
+        "https://jp.rohto.com/hadalabo/rich-gokujun-perfect/"
+      ]
     }
   ],
   "orders": [
@@ -98,6 +110,13 @@
       "itemId": "coenrich-q10-night-renew",
       "quantity": 1,
       "notes": ""
+    },
+    {
+      "id": "chi-hadalabo-perfect-gel-100",
+      "personId": "chi",
+      "itemId": "hadalabo-perfect-gel-100",
+      "quantity": 1,
+      "notes": "數量暫列 1 罐；照片為舊包裝，購買時核對版本。"
     }
   ]
 }
