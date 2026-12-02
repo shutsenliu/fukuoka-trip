@@ -13,7 +13,7 @@ describe('bundled relationships', () => {
       if (stop.placeId) expect(placesById.has(stop.placeId)).toBe(true);
       for (const id of stop.placeIds ?? []) expect(placesById.has(id)).toBe(true);
     }
-    expect(itinerary[4].stops.map(stop => stop.id)).toEqual(expect.arrayContaining(['day-5-stop-1','day-5-uniqlo','day-5-nintendo']));
+    expect(itinerary[4].stops.map(stop => stop.id)).toEqual(expect.arrayContaining(['day-5-moma','day-5-stop-5','day-5-nintendo']));
   });
 });
 
@@ -71,7 +71,7 @@ describe('approved Hakata shopping plan', () => {
     expect(airport.notes).toContain('出境手續後');
     const tenjin = itinerary[4].stops.find(stop => stop.id === 'day-5-stop-7')!;
     expect(itemsForStop(tenjin).some(item => item.id === 'butterstates-amaou-butter-sand')).toBe(true);
-    expect(tenjin.detailMarkdown).toContain('不另綁時段');
+    expect(tenjin.detailMarkdown).toContain('mina 天神');
     expect(airport.detailMarkdown).toContain('12 月供應待確認');
     expect(station.optional).toBe(true);
     const imonne = itinerary[4].stops.find(stop => stop.id === 'day-5-imonne')!;
@@ -155,21 +155,26 @@ it('exchanges passes at Hakata after the bus and keeps Mojiko return flexible', 
 
 it('schedules Day 5 Nintendo once, moves clothing to mina and keeps pickup and dinner', () => {
   const stops = itinerary[4].stops;
-  const coins = stops.find(s => s.id === 'day-5-3coins')!;
-  expect(coins.placeId).toBe('3coins-amuest-hakata');
-  expect(coins.endTime <= '12:30').toBe(true);
   const nintendo = stops.filter(s => s.id === 'day-5-nintendo');
   expect(nintendo).toHaveLength(1);
   expect(nintendo[0].optional).not.toBe(true);
-  expect([nintendo[0].startTime,nintendo[0].endTime]).toEqual(['10:00','11:15']);
+  expect([nintendo[0].startTime,nintendo[0].endTime]).toEqual(['10:00','10:45']);
   expect(nintendo[0].placeIds).toEqual(['nintendo']);
   expect(JSON.stringify(itinerary)).not.toMatch(/哥吉拉|godzilla/);
   expect(itinerary[3].stops.find(s => s.id === 'day-5-nintendo')?.optional).toBe(true);
-  const mina = stops.find(s => s.id === 'day-5-mina')!;
-  expect([mina.startTime,mina.endTime]).toEqual(['13:15','14:45']);
-  expect(mina.detailMarkdown).toContain('UNIQLO 1～2F');
+  const free = stops.find(s => s.id === 'day-5-stop-7')!;
+  expect(free.detailMarkdown).toContain('UNIQLO');
+  expect(free.detailMarkdown).toContain('3COINS');
+  expect(free.detailMarkdown).toContain('球鞋店');
+  const moma = stops.find(s => s.id === 'day-5-moma')!;
+  expect(moma.optional).not.toBe(true);
+  expect(moma.name).toContain('必買麵包燈');
+  const parco = stops.find(s => s.id === 'day-5-stop-5')!;
+  expect(parco.optional).not.toBe(true);
+  expect(parco.endTime <= '12:00').toBe(true);
+  expect(stops.some(s => /UPTOWN/.test(s.name))).toBe(false);
   expect(stops.find(s => s.id === 'day-5-lunch-flexible')?.placeId).toBe('kisuimaru-tenjin');
-  expect(coins.optional).toBe(true);
+  expect(JSON.stringify(itinerary)).not.toMatch(/博多鐵人|ironman|GU 博多店|UNIQLO KITTE 博多店|3COINS AMU EST 博多店/);
   expect(stops.find(s => s.id === 'day-5-stop-10')?.startTime).toBe('17:00');
   expect(stops.find(s => s.id === 'day-5-stop-14')?.startTime).toBe('18:00');
   expect(stops.find(s => s.id === 'day-5-stop-14')?.name).toContain('弐');
@@ -190,7 +195,7 @@ it('keeps Hakata shopping optional across returning days and goes to coffee afte
   for (const day of itinerary.slice(0,5)) {
     const hankyu = day.stops.find(s => s.id === 'day-1-hankyu-souvenirs')!;
     expect(hankyu.optional).toBe(true);
-    expect(day.stops.find(s => s.id === 'day-5-uniqlo')?.optional).toBe(true);
+    expect(day.stops.some(s => s.id === 'day-5-uniqlo')).toBe(false);
   }
   const fixed = itinerary[0].stops.filter(s => !s.optional);
   const lunch = fixed.findIndex(s => s.id === 'day-1-stop-5');

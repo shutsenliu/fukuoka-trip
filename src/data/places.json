@@ -166,16 +166,6 @@
     "mapQuery": "日本 福岡県太宰府市 太宰府天満宮"
   },
   {
-    "id": "ironman",
-    "name": "博多鐵人",
-    "area": "博多",
-    "type": "restaurant",
-    "address": "出發前請以地圖及官方資訊確認地址。",
-    "notes": "行程中的停留地點，尚未指定想買或想吃的項目。",
-    "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E9%90%B5%E4%BA%BA",
-    "mapQuery": "日本 福岡県福岡市博多区 博多アイアンマン"
-  },
-  {
     "id": "hyakushiki",
     "name": "爐端 百式",
     "area": "天神",
@@ -480,7 +470,7 @@
     "shortAddress": "ONE FUKUOKA BLDG. 2F",
     "hours": "平日 11:00–20:00／週末及假日 10:00–20:00（依館方）",
     "navigationDestination": "日本 福岡県福岡市中央区天神1-11-1 ONE FUKUOKA BLDG. MoMA Design Store 福岡",
-    "notes": "店家與 2F 樓層已確認；尚未確認福岡店販售 PAMPSHADE，先詢問店員。",
+    "notes": "12/16 固定必去採買 PAMPSHADE 麵包燈；現貨與款式待確認。",
     "sourceUrls": [
       "https://onefukuoka-building.jp/shop/",
       "https://yukikomorita.com/shop/"

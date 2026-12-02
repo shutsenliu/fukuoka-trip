@@ -221,10 +221,10 @@
     "name": "PAMPSHADE 麵包燈",
     "type": "shopping",
     "category": "居家設計",
-    "priority": 3,
+    "priority": 1,
     "image": "items/pampshade-illustration.png",
     "imageCaption": "AI 概念插圖，非官方實拍；款式、包裝與供應以門市為準。",
-    "notes": "福岡店供應待確認：到 MoMA 詢問 PAMPSHADE（Yukiko Morita）的麵包燈，不以其他品牌的麵包造型燈替代。款式依現場供應選擇。",
+    "notes": "必買：PAMPSHADE（Yukiko Morita）麵包燈。12/16 MoMA 固定採買；福岡店現貨與款式待確認，不以其他品牌替代。",
     "placeIds": [
       "moma-fukuoka"
     ]

@@ -51,50 +51,6 @@
     "optional": true
   },
   {
-    "id": "day-5-stop-1",
-    "startTime": "10:00",
-    "endTime": "10:40",
-    "name": "GU 博多店（路過選項）",
-    "type": "購物",
-    "notes": "Yodobashi 博多 3F GU，衣服、試衣。",
-    "placeId": "gu-hakata",
-    "placeIds": [
-      "gu-hakata",
-      "yodobashi-hakata"
-    ],
-    "maps": [
-      {
-        "label": "Google Maps 導航",
-        "destination": "日本 福岡県福岡市博多区博多駅中央街6-12 ヨドバシカメラ マルチメディア博多",
-        "confirmed": true
-      }
-    ],
-    "detailMarkdown": "* Yodobashi 博多 **3F GU**，衣服、試衣。\n* 同棟可找 CIO／Anker 與ほりにし原味 100g，庫存待確認。",
-    "optional": true
-  },
-  {
-    "id": "day-5-uniqlo",
-    "startTime": "10:45",
-    "endTime": "11:25",
-    "name": "UNIQLO KITTE 博多店（路過選項）",
-    "type": "購物",
-    "notes": "KITTE 博多 8F UNIQLO；Imonne 在同棟 1F。",
-    "placeId": "uniqlo-hakata",
-    "detailMarkdown": "* **KITTE 博多 8F UNIQLO**；Imonne 在同棟 1F。",
-    "optional": true
-  },
-  {
-    "id": "day-5-3coins",
-    "startTime": "11:40",
-    "endTime": "12:00",
-    "name": "3COINS AMU EST 博多店（路過選項）",
-    "type": "購物",
-    "placeId": "3coins-amuest-hakata",
-    "notes": "AMU EST 1F，10:00～20:00；生活雜貨。",
-    "detailMarkdown": "* **AMU EST 1F**，10:00～20:00；生活雜貨。",
-    "optional": true
-  },
-  {
     "id": "day-5-imonne",
     "startTime": "11:25",
     "endTime": "11:35",
@@ -114,17 +70,6 @@
     "notes": "AMU PLAZA 博多 8F，10:00～20:00；入場依整理券／現場排隊。",
     "placeId": "nintendo",
     "detailMarkdown": "* **AMU PLAZA 博多 8F**，10:00～20:00；入場依整理券／現場排隊。",
-    "optional": true
-  },
-  {
-    "id": "day-5-stop-3",
-    "startTime": "13:00",
-    "endTime": "14:00",
-    "name": "博多鐵人（用餐選項）",
-    "type": "行程",
-    "notes": "鐵板燒肉定食；供餐時間與候位到店確認。",
-    "placeId": "ironman",
-    "detailMarkdown": "* 鐵板燒肉定食；供餐時間與候位到店確認。",
     "optional": true
   },
   {

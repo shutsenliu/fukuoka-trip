@@ -608,7 +608,7 @@
       {
         "id": "day-5-nintendo",
         "startTime": "10:00",
-        "endTime": "11:15",
+        "endTime": "10:45",
         "name": "Nintendo FUKUOKA",
         "type": "購物",
         "notes": "",
@@ -619,18 +619,9 @@
         ]
       },
       {
-        "id": "day-5-daco",
-        "startTime": "11:15",
-        "endTime": "11:45",
-        "name": "dacō × I’m donut? 博多站前（可選）",
-        "type": "美食",
-        "notes": "",
-        "detailMarkdown": "* 博多站前買麵包／甜甜圈；排隊長就略過，保留前往天神的時間。"
-      },
-      {
         "id": "day-5-stop-4",
-        "startTime": "11:45",
-        "endTime": "12:15",
+        "startTime": "10:45",
+        "endTime": "11:15",
         "name": "博多 → 天神",
         "type": "行程",
         "notes": "",
@@ -642,7 +633,31 @@
             "transit": true
           }
         ],
-        "detailMarkdown": "* 地下鐵空港線博多 → 天神，含步行、候車約 30 分鐘。\n* 出站後步行至 **SOLARIA STAGE B2** 喜水丸天神店。"
+        "detailMarkdown": "* 地下鐵空港線博多 → 天神，含步行、候車約 30 分鐘。\n* 出站前往福岡 PARCO。"
+      },
+      {
+        "id": "day-5-stop-5",
+        "startTime": "11:15",
+        "endTime": "12:00",
+        "name": "福岡 PARCO",
+        "type": "購物",
+        "notes": "",
+        "placeId": "parco",
+        "placeIds": [
+          "parco",
+          "beams"
+        ],
+        "detailMarkdown": "* 草帽商店 **7F**；BEAMS **新館 1～2F**，可順看球鞋。\n* ANNEX 當期活動／營業型態待確認。"
+      },
+      {
+        "id": "day-5-parco-to-lunch",
+        "startTime": "12:00",
+        "endTime": "12:15",
+        "name": "PARCO → 喜水丸天神店",
+        "type": "交通",
+        "notes": "",
+        "placeId": "kisuimaru-tenjin",
+        "detailMarkdown": "* 步行至 SOLARIA STAGE B2 喜水丸，預留約 15 分鐘移動、候位。"
       },
       {
         "id": "day-5-lunch-flexible",
@@ -651,38 +666,40 @@
         "name": "午餐：喜水丸天神店（SOLARIA STAGE B2）",
         "type": "行程",
         "notes": "",
-        "detailMarkdown": "* **博多の名物料理 喜水丸 天神店**，天神 **2-11-3 SOLARIA STAGE B2**。\n* 海鮮定食／丼飯，依現場菜單選擇；候位過久縮短後續購物。\n* 飯後步行約 5～10 分鐘往 mina 天神。",
+        "detailMarkdown": "* **博多の名物料理 喜水丸 天神店**，天神 **2-11-3 SOLARIA STAGE B2**。\n* 海鮮定食／丼飯，依現場菜單選擇；候位過久縮短後續購物。\n* 飯後步行約 5～10 分鐘往 ONE FUKUOKA BLDG.。",
         "placeId": "kisuimaru-tenjin"
       },
       {
-        "id": "day-5-mina",
+        "id": "day-5-moma",
         "startTime": "13:15",
-        "endTime": "14:45",
-        "name": "mina 天神：UNIQLO・GU・3COINS・Loft",
+        "endTime": "14:00",
+        "name": "MoMA Design Store 福岡：必買麵包燈",
         "type": "購物",
+        "placeId": "moma-fukuoka",
         "notes": "",
-        "placeId": "mina-tenjin",
-        "detailMarkdown": "* 本段含喜水丸 → mina 的步行。\n* **UNIQLO 1～2F、GU 3F、3COINS＋plus B1、Loft 4F**。\n* 集中買衣服與雜貨；Honeys 有餘裕再看。"
+        "detailMarkdown": "* **必買：PAMPSHADE（Yukiko Morita）麵包燈**；固定採買站。\n* **ONE FUKUOKA BLDG. 2F**；本段含午餐後步行約 5～10 分鐘。\n* 福岡店現貨與款式待確認，不替換成其他品牌。"
       },
       {
         "id": "day-5-stop-6",
-        "startTime": "14:45",
-        "endTime": "15:30",
+        "startTime": "14:00",
+        "endTime": "14:45",
         "name": "HOKA 福岡天神店",
         "type": "購物",
         "notes": "",
         "placeId": "hoka",
-        "detailMarkdown": "* mina 步行前往；試 **ORA PRIMO／ORA PRIMO EXT**。\n* 優先奶油白、米白、SESAME、Beige；參考 23.5／24／24.5 cm，現場試穿。\n* 缺色／缺碼時，BEAMS 福岡、UPTOWN Deluxe 為備選。"
+        "detailMarkdown": "* MoMA 步行前往；試 **ORA PRIMO／ORA PRIMO EXT**。\n* 優先奶油白、米白、SESAME、Beige；參考 23.5／24／24.5 cm，現場試穿。\n* 缺色／缺碼時，BEAMS 福岡、UPTOWN Deluxe 球鞋店為備選。"
       },
       {
         "id": "day-5-stop-7",
-        "startTime": "15:30",
+        "startTime": "14:45",
         "endTime": "16:30",
-        "name": "天神大名自由逛：服飾・藥妝・Pain Stock",
+        "name": "天神・大名商圈自由逛",
         "type": "行程",
         "notes": "",
-        "detailMarkdown": "* 順路選逛服飾、藥妝；**Pain Stock 天神店在西中洲 6-17，非大名，需另外步行**。\n* 備選：Honeys、岩田屋 B1 紀ノ國屋辣油蝦仙貝、三越 B2 Brick bake bakers／8F animate、大丸 B2 BUTTER STATE’s。\n* MoMA、PARCO 也可選，不另綁時段；16:30 前開始前往 FULL FULL。",
+        "detailMarkdown": "* **mina 天神（天神北）**：UNIQLO **1～2F**、GU **3F**、3COINS＋plus **B1**、Loft **4F**；Honeys 可選。\n* **大名**：服飾店；**UPTOWN Deluxe＝球鞋店**，需要找鞋再去。\n* 備選：岩田屋 B1 紀ノ國屋、三越 B2 Brick bake bakers／8F animate、大丸 B2 BUTTER STATE’s。\n* Pain Stock 在西中洲 6-17，需另留步行時間；**16:30 開始往 FULL FULL**。",
         "placeIds": [
+          "mina-tenjin",
+          "uptown",
           "animate",
           "butterstates-daimaru-tenjin",
           "brick-bake-bakers-mitsukoshi",
@@ -719,11 +736,11 @@
         "id": "day-5-stop-11",
         "startTime": "17:15",
         "endTime": "17:50",
-        "name": "大名商圈自由逛（UPTOWN 可選）",
+        "name": "大名商圈自由逛",
         "type": "購物",
         "notes": "",
         "placeId": "uptown",
-        "detailMarkdown": "* 取貨後往大名自由逛；UPTOWN Deluxe 為選項。\n* **17:50 結束購物，前往晚餐餐廳。**"
+        "detailMarkdown": "* 取貨後逛大名服飾；**UPTOWN Deluxe＝球鞋店**，需要再去。\n* **17:50 結束購物，前往晚餐餐廳。**"
       },
       {
         "id": "day-5-to-tsumamu",
@@ -796,29 +813,13 @@
         "detailMarkdown": "* 天神站搭地下鐵空港線 → 博多，再步行回飯店；提袋多可搭計程車。\n* 整理行李，準備隔日退房。"
       },
       {
-        "id": "day-5-moma",
-        "startTime": "14:30",
-        "endTime": "14:50",
-        "name": "MoMA Design Store 福岡",
-        "type": "購物",
-        "placeId": "moma-fukuoka",
-        "notes": "ONE FUKUOKA BLDG. 2F；PAMPSHADE 麵包燈。",
-        "detailMarkdown": "* ONE FUKUOKA BLDG. 2F；PAMPSHADE 麵包燈供應待確認。",
-        "optional": true
-      },
-      {
-        "id": "day-5-stop-5",
-        "startTime": "14:55",
-        "endTime": "15:15",
-        "name": "福岡 PARCO",
-        "type": "購物",
-        "notes": "草帽商店、BEAMS；動漫活動依當期公告。",
-        "placeId": "parco",
-        "placeIds": [
-          "parco",
-          "beams"
-        ],
-        "detailMarkdown": "* 草帽商店 7F、BEAMS 新館 1～2F。\n* ANNEX 活動／營業型態尚未重新確認，有喜歡的作品再逛。",
+        "id": "day-5-daco",
+        "startTime": "11:15",
+        "endTime": "11:45",
+        "name": "dacō × I’m donut? 博多站前（可選）",
+        "type": "美食",
+        "notes": "博多站前麵包／甜甜圈；其他經過的空檔再選。",
+        "detailMarkdown": "* 麵包／甜甜圈備選，博多站附近有空再買；不影響上午 PARCO。",
         "optional": true
       },
       {
@@ -829,11 +830,11 @@
         "type": "行程",
         "notes": "提袋多時再回飯店。",
         "placeId": "tokyu-stay-hakata",
-        "detailMarkdown": "* 博多站筑紫口步行約 8 分鐘回飯店；需要再回，注意午餐與交通。",
+        "detailMarkdown": "* 博多站筑紫口步行約 8 分鐘回飯店；需要再回，保留前往天神的時間。",
         "optional": true
       }
     ],
-    "remindersMarkdown": "* 上午博多站 → 天神午餐 → mina → 天神大名購物。\n* **17:00 FULL FULL 取貨；18:00 大名へて（弐），2 人，已訂位。**\n* 晚餐後 SUGI 主採買、唐吉訶德補缺貨；可依體力縮短。",
+    "remindersMarkdown": "* 上午 Nintendo → 天神 PARCO → 喜水丸午餐。\n* **午餐後 MoMA 必買 PAMPSHADE 麵包燈**，再逛 HOKA、天神大名；GU／UNIQLO／3COINS 集中 mina。\n* **17:00 FULL FULL 取貨；18:00 大名へて（弐），2 人，已訂位。**\n* 晚餐後 SUGI 主採買、唐吉訶德補缺貨。",
     "hakataOptions": true
   },
   {
