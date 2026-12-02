@@ -3,7 +3,7 @@
     "id": "day-1",
     "day": 1,
     "date": "2026-12-12",
-    "title": "抵達福岡、博多站辦 JR Pass、TATERU 拉麵與運河城",
+    "title": "抵達福岡、博多站辦 JR Pass、運河城與烤雞皮",
     "stops": [
       {
         "id": "day-1-stop-1",
@@ -63,7 +63,7 @@
             "destination": "日本 福岡県福岡市博多区 麺屋兼虎 博多デイトス店"
           }
         ],
-        "detailMarkdown": "* DEITOS 2F 兼虎：濃厚沾麵；排隊久改源次郎／うまや（JR 博多城 9F）。\n* 飯店步行回博多站約 8 分鐘；17:00 還有晚餐，午餐吃輕一點。"
+        "detailMarkdown": "* DEITOS 2F 兼虎：濃厚沾麵；排隊久改源次郎／うまや（JR 博多城 9F）。\n* 飯店步行回博多站約 8 分鐘；吃完前往 FUK COFFEE。"
       },
       {
         "id": "day-1-stop-6",
@@ -93,39 +93,13 @@
             "destination": "日本 福岡県福岡市博多区 FUK COFFEE"
           }
         ],
-        "detailMarkdown": "* 咖啡、布丁或提拉米蘇，依食量選擇；剩餘時間在周邊休息。\n* 16:35 出發前往 TATERU。"
-      },
-      {
-        "id": "day-1-stop-9",
-        "startTime": "16:35",
-        "endTime": "17:00",
-        "name": "FUK COFFEE → 博多鶏soba 建 TATERU",
-        "type": "行程",
-        "notes": "",
-        "detailMarkdown": "* 步行約 5～10 分鐘到 TATERU（住吉 1-6-8）；其餘時間等開店。",
-        "maps": [
-          {
-            "label": "TATERU 導航",
-            "destination": "日本 福岡県福岡市博多区住吉1-6-8 博多鶏soba 建 TATERU",
-            "confirmed": true
-          }
-        ]
-      },
-      {
-        "id": "day-1-stop-10",
-        "startTime": "17:00",
-        "endTime": "18:00",
-        "name": "博多鶏soba 建 TATERU 拉麵晚餐",
-        "type": "行程",
-        "notes": "",
-        "detailMarkdown": "* 招牌雞白湯拉麵；週六晚間 17:00 開店，不接受訂位。\n* 候位與用餐預留 1 小時。",
-        "placeId": "tateru-hakata"
+        "detailMarkdown": "* 咖啡、布丁或提拉米蘇，依食量選擇；喝完直接逛運河城。"
       },
       {
         "id": "day-1-walk-to-canal",
-        "startTime": "18:00",
-        "endTime": "18:10",
-        "name": "博多鶏soba 建 TATERU → 博多運河城",
+        "startTime": "16:35",
+        "endTime": "16:45",
+        "name": "FUK COFFEE → 博多運河城",
         "type": "交通",
         "notes": "",
         "maps": [
@@ -134,12 +108,12 @@
             "destination": "日本 福岡県福岡市博多区 キャナルシティ博多"
           }
         ],
-        "detailMarkdown": "* TATERU 步行約 5～10 分鐘到運河城。"
+        "detailMarkdown": "* FUK COFFEE 步行約 5～10 分鐘到運河城。"
       },
       {
         "id": "day-1-stop-8",
-        "startTime": "18:10",
-        "endTime": "19:45",
+        "startTime": "16:45",
+        "endTime": "19:50",
         "name": "博多運河城（Canal City Hakata）",
         "type": "行程",
         "notes": "",
@@ -152,14 +126,46 @@
         "detailMarkdown": "* **優先 tutuanna（2F）**：襪子、內著。\n* 其他選逛：JUMP SHOP、Sanrio Gallery、一番賞、萬代扭蛋；水舞依現場時刻。"
       },
       {
-        "id": "day-1-stop-11",
-        "startTime": "19:45",
+        "id": "day-1-stop-9",
+        "startTime": "19:50",
         "endTime": "20:15",
+        "name": "博多運河城 → かわ屋祇園店",
+        "type": "交通",
+        "notes": "",
+        "detailMarkdown": "* 運河城步行前往かわ屋祇園店；預留約 25 分鐘移動與候位。",
+        "maps": [
+          {
+            "label": "かわ屋祇園店導航",
+            "destination": "日本 福岡県福岡市博多区 かわ屋 祇園店",
+            "confirmed": true
+          }
+        ]
+      },
+      {
+        "id": "day-1-stop-10",
+        "startTime": "20:15",
+        "endTime": "21:45",
+        "name": "晚餐：かわ屋祇園店 烤雞皮",
+        "type": "行程",
+        "notes": "",
+        "detailMarkdown": "* **20:15 後**吃烤雞皮、串燒；依現場營業與候位入座。\n* 預留約 90 分鐘，含候位與用餐。",
+        "maps": [
+          {
+            "label": "かわ屋祇園店導航",
+            "destination": "日本 福岡県福岡市博多区 かわ屋 祇園店",
+            "confirmed": true
+          }
+        ]
+      },
+      {
+        "id": "day-1-stop-11",
+        "startTime": "21:45",
+        "endTime": "22:15",
         "name": "返回東急 STAY 博多 Check-in、休息",
         "type": "行程",
         "notes": "",
         "placeId": "tokyu-stay-hakata",
-        "detailMarkdown": "* 運河城步行／搭車回東急 STAY 博多，預留約 30 分鐘辦入住。"
+        "detailMarkdown": "* 晚餐後步行／搭車回東急 STAY 博多，辦理入住、休息。"
       }
     ],
     "remindersMarkdown": "* **航班**：12/12 桃園 08:00 → 福岡 11:15。\n* **住宿**：東急 STAY 博多，12/12～12/17，共 5 晚。\n* 博多站辦 JR Pass（12/13～12/15）、領由布院車票，劃門司港去程 08:02 Sonic 5 號。",

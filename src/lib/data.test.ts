@@ -123,8 +123,12 @@ it('keeps the revised dinners and Yufuin return independent of dinner reservatio
   const first = itinerary[0];
   const third = itinerary[2];
   const kawa = first.stops.find(s => s.id === 'day-1-stop-10')!;
-  expect(kawa.name).toContain('TATERU');
-  expect(kawa.startTime).toBe('17:00');
+  expect(kawa.name).toContain('かわ屋');
+  expect(kawa.startTime).toBe('20:15');
+  const canal = first.stops.find(s => s.id === 'day-1-stop-8')!;
+  expect(canal.startTime).toBe('16:45');
+  expect(canal.endTime < kawa.startTime).toBe(true);
+  expect(first.stops.find(s => s.id === 'day-1-stop-7')?.detailMarkdown).toContain('直接逛運河城');
   expect(third.stops.find(s => s.id === 'day-3-stop-4')?.startTime).toBe('16:30');
   const train = third.stops.find(s => s.id === 'day-3-stop-5')!;
   expect([train.startTime, train.endTime]).toEqual(['17:17','19:27']);
@@ -146,7 +150,7 @@ it('exchanges passes at Hakata after the bus and keeps Mojiko return flexible', 
   expect(stops[passIndex].detailMarkdown).toContain('Sonic 5 號');
   expect(itinerary[1].stops[0].startTime).toBe('08:02');
   expect(itinerary[1].stops[0].endTime).toBe('09:20');
-  expect(stops.find(s => s.id === 'day-1-stop-10')?.startTime).toBe('17:00');
+  expect(stops.find(s => s.id === 'day-1-stop-10')?.startTime).toBe('20:15');
 });
 
 it('schedules Day 5 Nintendo once, moves clothing to mina and keeps pickup and dinner', () => {
