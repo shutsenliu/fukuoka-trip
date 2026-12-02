@@ -821,17 +821,6 @@
         "notes": "博多站前麵包／甜甜圈；其他經過的空檔再選。",
         "detailMarkdown": "* 麵包／甜甜圈備選，博多站附近有空再買；不影響上午 PARCO。",
         "optional": true
-      },
-      {
-        "id": "day-5-stop-2",
-        "startTime": "12:30",
-        "endTime": "13:00",
-        "name": "回飯店放東西（需要再回）",
-        "type": "行程",
-        "notes": "提袋多時再回飯店。",
-        "placeId": "tokyu-stay-hakata",
-        "detailMarkdown": "* 博多站筑紫口步行約 8 分鐘回飯店；需要再回，保留前往天神的時間。",
-        "optional": true
       }
     ],
     "remindersMarkdown": "* 上午 Nintendo → 天神 PARCO → 喜水丸午餐。\n* **午餐後 MoMA 必買 PAMPSHADE 麵包燈**，再逛 HOKA、天神大名；GU／UNIQLO／3COINS 集中 mina。\n* **17:00 FULL FULL 取貨；18:00 大名へて（弐），2 人，已訂位。**\n* 晚餐後 SUGI 主採買、唐吉訶德補缺貨。",
