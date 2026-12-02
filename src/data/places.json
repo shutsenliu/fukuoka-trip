@@ -90,7 +90,7 @@
     "name": "FULL FULL 天神店",
     "area": "天神",
     "address": "福岡市中央區天神（出發前確認門牌）",
-    "notes": "17:00 取明太子法國麵包，先確認預訂與店休。",
+    "notes": "Day 5 與 Pain Stock 二選一；選本店時按既有訂單17:00取貨。",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=FULL%20FULL%20%E5%A4%A9%E7%A5%9E%E5%BA%97",
     "type": "restaurant",
     "mapQuery": "日本 福岡県福岡市中央区 フルフル 天神パン工房"
@@ -603,7 +603,7 @@
     "address": "福岡県福岡市博多区博多駅前3-23-17 第2福岡ONビル1F",
     "shortAddress": "博多站博多口步行約 5 分鐘",
     "navigationDestination": "日本 福岡県福岡市博多区博多駅前3-23-17 第2福岡ONビル1F 博多華味鳥 博多駅前店",
-    "notes": "官方門市頁確認地址與味コース；行程預訂資訊為 12/15 18:00、2 人，是否訂位成功以確認信為準。",
+    "notes": "已從 Day 4 行程移除；原訂位狀態需另行處理。",
     "sourceUrls": [
       "https://www.hanamidori.net/stores/0924321801/"
     ]
@@ -775,7 +775,7 @@
     "shortAddress": "西中洲 6-17",
     "hours": "08:00–19:00，週一休（依店家公告）",
     "navigationDestination": "日本 福岡県福岡市中央区西中洲6-17 パンストック天神店",
-    "notes": "Day 5 備選；不在大名，需另留步行時間。",
+    "notes": "Day 5 與 FULL FULL 二選一的麵包店；位於西中洲，買完回大名另留步行時間。",
     "sourceUrls": [
       "https://www.instagram.com/pain_stock_tenjin/",
       "https://www.nishitetsu.jp/nishitetsu_news/spot_type/post-9133/"
@@ -924,5 +924,19 @@
       "https://www.crossroadfukuoka.jp/feature/advent"
     ],
     "address": "福岡市 舊福岡縣公會堂貴賓館前廣場"
+  },
+  {
+    "id": "torimabushi-hakata",
+    "name": "とりまぶし 博多本店｜雞肉飯三吃",
+    "type": "restaurant",
+    "area": "博多・住吉",
+    "address": "福岡県福岡市博多区住吉2-16-42 ベルコルティーレ1階",
+    "shortAddress": "住吉 2-16-42，1F",
+    "hours": "10:00–22:00，最後點餐21:00；12/31～1/3休",
+    "navigationDestination": "日本 福岡県福岡市博多区住吉2-16-42 ベルコルティーレ1階 とりまぶし 博多本店",
+    "notes": "Day 4 晚餐；現址為住吉，非舊中洲店址。",
+    "sourceUrls": [
+      "https://torimabushi.com/info"
+    ]
   }
 ]

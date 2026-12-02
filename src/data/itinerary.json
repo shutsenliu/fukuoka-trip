@@ -452,7 +452,7 @@
     "id": "day-4",
     "day": 4,
     "date": "2026-12-15",
-    "title": "太宰府與博多華味鳥水炊鍋",
+    "title": "太宰府與とりまぶし雞肉飯三吃",
     "stops": [
       {
         "id": "day-4-stop-1",
@@ -524,28 +524,28 @@
         "id": "day-4-stop-6",
         "startTime": "16:00",
         "endTime": "17:15",
-        "name": "太宰府 → 天神 → 博多站周邊",
+        "name": "太宰府 → 天神 → 櫛田神社前／住吉",
         "type": "行程",
         "notes": "",
         "maps": [
           {
-            "label": "博多站",
-            "destination": "日本 福岡県福岡市 博多駅",
+            "label": "とりまぶし博多本店",
+            "destination": "日本 福岡県福岡市博多区住吉2-16-42 ベルコルティーレ1階 とりまぶし 博多本店",
             "confirmed": true,
             "transit": true
           }
         ],
-        "detailMarkdown": "* 太宰府 → 西鐵二日市 → 西鐵福岡（天神）→ 地下鐵博多。\n* 預留轉乘與步行，**17:30 華味鳥已訂位**。"
+        "detailMarkdown": "* 太宰府 → 西鐵二日市 → 西鐵福岡（天神）；步行至天神南站，搭七隈線往櫛田神社前。\n* 出站步行約 7～10 分鐘到住吉 2-16-42；預留轉乘與找店時間。"
       },
       {
         "id": "day-4-stop-7",
         "startTime": "17:30",
         "endTime": "19:00",
-        "name": "晚餐：博多華味鳥 博多駅前店（水炊鍋）",
+        "name": "晚餐：とりまぶし 博多本店｜雞肉飯三吃",
         "type": "行程",
         "notes": "",
-        "detailMarkdown": "* **已訂位：12/15 17:30，2 人，味コース（水炊鍋）**。\n* 博多口步行約 5 分鐘；博多駅前 3-23-17 第2福岡ON大樓 1F。",
-        "placeId": "hanamidori-hakata-ekimae"
+        "detailMarkdown": "* **17:30～19:00**：雞肉飯三吃，依店內菜單與食用說明。\n* **住吉 2-16-42 ベルコルティーレ 1F**；營業10:00～22:00，最後點餐21:00。\n* 目前行程未記錄此店訂位，依現場候位。",
+        "placeId": "torimabushi-hakata"
       },
       {
         "id": "day-4-evening-shopping",
@@ -568,7 +568,7 @@
           "cocokara-hakata-bus-b1",
           "xmas-hakata"
         ],
-        "detailMarkdown": "* **博多站前聖誕市集**：博多口廣場，**至 23:00（最後點餐22:45）**；11/7～12/25。\n* **伴手禮**：博多阪急 B1、Ming／DEITOS；先看店家是否仍營業。去阪急購物先領 Guest Coupon，食品不適用。\n* **筑紫口藥妝**：松本清 **07:30～23:30**（中央街 5-21）、大國 **09:05～23:20**（駅東 1-12-1）。\n* **博多口藥妝**：Cocokara Fine **巴士總站 B1**，店舖 **09:30～23:00**。\n* **Yodobashi 博多**：筑紫口、中央街 6-12，找 CIO／Anker 等電子用品；按當日營業時間選逛。\n* 華味鳥晚餐後自由選一區逛；太累可直接回飯店。"
+        "detailMarkdown": "* **博多站前聖誕市集**：博多口廣場，**至 23:00（最後點餐22:45）**；11/7～12/25。\n* **伴手禮**：博多阪急 B1、Ming／DEITOS；先看店家是否仍營業。去阪急購物先領 Guest Coupon，食品不適用。\n* **筑紫口藥妝**：松本清 **07:30～23:30**（中央街 5-21）、大國 **09:05～23:20**（駅東 1-12-1）。\n* **博多口藥妝**：Cocokara Fine **巴士總站 B1**，店舖 **09:30～23:00**。\n* **Yodobashi 博多**：筑紫口、中央街 6-12，找 CIO／Anker 等電子用品；按當日營業時間選逛。\n* 雞肉飯晚餐後步行約15～20分鐘回博多站，再自由選一區逛；太累可直接回飯店。"
       },
       {
         "id": "day-4-return-hotel",
@@ -581,7 +581,7 @@
         "detailMarkdown": "* 由當時位置步行或搭車回飯店；不購物可提前返回。"
       }
     ],
-    "remindersMarkdown": "* 北九州 Pass 第 3 天；地下鐵與西鐵另付費。\n* **17:30 華味鳥，2 人、味コース，已訂位。**\n* 晚間可選博多聖誕市集、伴手禮、藥妝或 Yodobashi；選仍營業的店即可。",
+    "remindersMarkdown": "* 北九州 Pass 第 3 天；地下鐵與西鐵另付費。\n* 17:30 とりまぶし博多本店雞肉飯三吃；地址在住吉。\n* 晚間可選博多聖誕市集、伴手禮、藥妝或 Yodobashi；選仍營業的店即可。",
     "hakataOptions": true
   },
   {
@@ -698,7 +698,7 @@
         "name": "天神・大名商圈自由逛",
         "type": "行程",
         "notes": "",
-        "detailMarkdown": "* **mina 天神（天神北）**：UNIQLO **1～2F**、GU **3F**、3COINS＋plus **B1**、Loft **4F**；Honeys 可選。\n* **大名**：服飾店；**UPTOWN Deluxe＝球鞋店**，需要找鞋再去。\n* 備選：岩田屋 B1 紀ノ國屋、三越 B2 Brick bake bakers／8F animate、大丸 B2 BUTTER STATE’s。\n* Pain Stock 在西中洲 6-17，需另留步行時間；**16:30 開始往 FULL FULL**。",
+        "detailMarkdown": "* **mina 天神（天神北）**：UNIQLO **1～2F**、GU **3F**、3COINS＋plus **B1**、Loft **4F**；Honeys 可選。\n* **大名**：服飾店；**UPTOWN Deluxe＝球鞋店**，需要找鞋再去。\n* 備選：岩田屋 B1 紀ノ國屋、三越 B2 Brick bake bakers／8F animate、大丸 B2 BUTTER STATE’s。\n* 麵包店與 FULL FULL／Pain Stock 二選一；**16:30 開始移動**。",
         "placeIds": [
           "mina-tenjin",
           "uptown",
@@ -713,7 +713,7 @@
         "id": "day-5-stop-9",
         "startTime": "16:30",
         "endTime": "17:00",
-        "name": "前往 FULL FULL",
+        "name": "前往麵包店（FULL FULL／Pain Stock 二選一）",
         "type": "行程",
         "notes": "",
         "maps": [
@@ -722,17 +722,21 @@
             "destination": "日本 福岡県福岡市中央区 フルフル 天神パン工房"
           }
         ],
-        "detailMarkdown": "* 從當時所在位置步行到 FULL FULL 天神店；預留約 30 分鐘，**17:00 前後抵達**。"
+        "detailMarkdown": "* 依當時位置選一間，預留約30分鐘步行與找店。\n* **FULL FULL 天神店**：若沿用原訂單，17:00取貨。\n* **Pain Stock 天神店（stock）**：西中洲6-17，與大名不同方向。"
       },
       {
         "id": "day-5-stop-10",
         "startTime": "17:00",
         "endTime": "17:15",
-        "name": "FULL FULL 天神店",
+        "name": "麵包店二選一：FULL FULL／Pain Stock",
         "type": "購物",
         "notes": "",
         "placeId": "fullfull",
-        "detailMarkdown": "* **12/16 17:00 取明太子法國麵包**；依既有 LINE 訂單取貨。"
+        "detailMarkdown": "* **FULL FULL 天神店**：明太子法國麵包，選這間則按既有訂單 **17:00取貨**。\n* **Pain Stock 天神店（stock）**：西中洲6-17，現場選購；營業08:00～19:00、週一休，品項依當天供應。\n* 二選一即可；選 Pain Stock 後步行回大名約20～25分鐘，縮短後面的自由逛。",
+        "placeIds": [
+          "fullfull",
+          "pain-stock-tenjin"
+        ]
       },
       {
         "id": "day-5-stop-11",
@@ -742,7 +746,7 @@
         "type": "購物",
         "notes": "",
         "placeId": "uptown",
-        "detailMarkdown": "* 取貨後逛大名服飾；**UPTOWN Deluxe＝球鞋店**，需要再去。\n* **大名 Garden City 聖誕市集**：平日17:00～22:00，可先逛一小段。\n* **17:50 結束購物，前往晚餐餐廳。**",
+        "detailMarkdown": "* 買完麵包後回大名逛服飾；**UPTOWN Deluxe＝球鞋店**，需要再去。\n* **大名 Garden City 聖誕市集**：平日17:00～22:00，可先逛一小段。\n* **17:50 結束購物，前往晚餐餐廳。**",
         "placeIds": [
           "uptown",
           "xmas-daimyo"
@@ -852,7 +856,7 @@
         "detailMarkdown": "* **天神市役所西側廣場**：11/14～12/26，平日 **17:00～23:00**。\n* **大名 Garden City**：11/13～12/25，平日 **17:00～22:00**；晚餐附近先選這裡。\n* **天神中央公園／貴賓館前廣場**：分別11/12、11/11起至12/25，平日市集 **17:00～22:00**，燈飾至24:00。\n* 每晚選一處即可；從大名往天神步行約15～25分鐘，與 SUGI／唐吉訶德時間取捨。"
       }
     ],
-    "remindersMarkdown": "* 上午 Nintendo → 天神 PARCO → 喜水丸午餐。\n* **午餐後 MoMA 必買 PAMPSHADE 麵包燈**，再逛 HOKA、天神大名；GU／UNIQLO／3COINS 集中 mina。\n* **17:00 FULL FULL 取貨；18:00 大名へて（弐），2 人，已訂位。**\n* 晚餐後 SUGI 主採買、唐吉訶德補缺貨。",
+    "remindersMarkdown": "* 上午 Nintendo → 天神 PARCO → 喜水丸午餐。\n* **午餐後 MoMA 必買 PAMPSHADE 麵包燈**，再逛 HOKA、天神大名；GU／UNIQLO／3COINS 集中 mina。\n* **麵包店 FULL FULL／Pain Stock 二選一**；選 FULL FULL 沿用17:00取貨。\n* **18:00 大名へて（弐），2 人，已訂位。**\n* 晚餐後 SUGI 主採買、唐吉訶德補缺貨。",
     "hakataOptions": true
   },
   {
