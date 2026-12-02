@@ -634,13 +634,13 @@
   },
   {
     "id": "daimyo-hete",
-    "name": "本格焼鳥 大名へて（壱・弐・参）",
+    "name": "本格焼鳥 大名へて（弐）",
     "type": "restaurant",
     "area": "大名",
     "address": "福岡県福岡市中央区大名1-10-6 サンセーヌ大名ビル",
     "shortAddress": "大名 1-10-6 サンセーヌ大名ビル",
     "navigationDestination": "日本 福岡県福岡市中央区大名1-10-6 サンセーヌ大名ビル 本格焼鳥 大名へて",
-    "notes": "壱・弐・参相鄰，訂位時不指定樓層，到店由店家安排。12/16 18:00，2 人、只訂座位、一般桌位、禁菸，用餐 2 小時 20 分鐘；依使用者提供的訂位設定，尚未判定新訂位已完成。",
+    "notes": "12/16 18:00，2 人，已訂位；只訂座位、一般桌位、禁菸。",
     "sourceUrls": [
       "https://www.daimyou-hete.com/yakitori",
       "https://www.hotpepper.jp/strJ001062497/"
@@ -655,7 +655,7 @@
     "shortAddress": "博多站 AMU EST 1F",
     "hours": "10:00–20:00（依館方公告）",
     "navigationDestination": "日本 福岡県福岡市博多区博多駅中央街1-1 AMU EST 1F 3COINS",
-    "notes": "JR 博多城官方樓層指南確認 AMU EST 1F，營業時間 10:00～20:00；12/16 上午購物主線之一。",
+    "notes": "博多站路過購物選項；Day 5 主線改逛 mina 天神。",
     "sourceUrls": [
       "https://www.jrhakatacity.com/floor/detail/?cd=000286",
       "https://www.palcloset.jp/addons/pal/shoplist/detail/?brandshop_no=883"
@@ -760,6 +760,64 @@
     "notes": "在國際線出境後區域；回程先看登機門、登機時間，再決定是否採買。",
     "sourceUrls": [
       "https://www.fukuoka-airport.jp/shops/ButterButler.html"
+    ]
+  },
+  {
+    "id": "godzilla-hakata",
+    "name": "哥吉拉商店 Hakata",
+    "type": "shop",
+    "area": "博多",
+    "address": "福岡県福岡市博多区博多駅中央街9-1 博多マルイ2F",
+    "shortAddress": "博多丸井 2F",
+    "navigationDestination": "日本 福岡県福岡市博多区博多駅中央街9-1 博多マルイ2F ゴジラ・ストアHakata",
+    "notes": "Day 5 上午與 Nintendo 合併逛。",
+    "sourceUrls": [
+      "https://www.0101.co.jp/090/shop-guide/shop-detail.html?shop_id=21713",
+      "https://tohoentertainmentonline.com/shop/pages/godzilla-officialstore.aspx"
+    ]
+  },
+  {
+    "id": "mina-tenjin",
+    "name": "mina 天神",
+    "type": "shop",
+    "area": "天神",
+    "address": "福岡県福岡市中央区天神4-3-8",
+    "shortAddress": "天神 4-3-8",
+    "navigationDestination": "日本 福岡県福岡市中央区天神4-3-8 ミーナ天神",
+    "notes": "UNIQLO 1～2F、GU 3F、3COINS＋plus B1、Loft 4F。",
+    "sourceUrls": [
+      "https://www.mina-tenjin.com/shop/floor.php",
+      "https://www.mina-tenjin.com/access/"
+    ]
+  },
+  {
+    "id": "kurodahan-daimyo",
+    "name": "マグロとご飯 黒田飯 福岡本店",
+    "type": "restaurant",
+    "area": "大名",
+    "address": "福岡県福岡市中央区大名1-1-23 サボイビル1階",
+    "shortAddress": "大名 1-1-23，1F",
+    "hours": "11:00–20:30，週二休（依店家公告）",
+    "navigationDestination": "日本 福岡県福岡市中央区大名1-1-23 サボイビル1階 マグロとご飯 黒田飯 福岡本店",
+    "notes": "鮪魚丼飯；Day 5 午餐。",
+    "sourceUrls": [
+      "https://www.hotpepper.jp/strJ004634232/",
+      "https://www.instagram.com/kurodahan.maguro/"
+    ]
+  },
+  {
+    "id": "pain-stock-tenjin",
+    "name": "Pain Stock 天神店（stock）",
+    "type": "restaurant",
+    "area": "西中洲",
+    "address": "福岡県福岡市中央区西中洲6-17 HARENO GARDEN WEST",
+    "shortAddress": "西中洲 6-17",
+    "hours": "08:00–19:00，週一休（依店家公告）",
+    "navigationDestination": "日本 福岡県福岡市中央区西中洲6-17 パンストック天神店",
+    "notes": "Day 5 備選；不在大名，需另留步行時間。",
+    "sourceUrls": [
+      "https://www.instagram.com/pain_stock_tenjin/",
+      "https://www.nishitetsu.jp/nishitetsu_news/spot_type/post-9133/"
     ]
   }
 ]

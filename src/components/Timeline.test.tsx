@@ -41,6 +41,7 @@ it('keeps complete pass instructions inside a collapsed detail section', () => {
   expect(details.textContent).toContain('2026/12/13');
   expect(details.textContent).toContain('山陽新幹線');
   expect(details.querySelector('strong')).toBeTruthy();
+  expect(details.textContent).not.toContain('依原行程與後續確認內容整理');
 });
 
 it('shows shared Hakata choices without fixed times and keeps day-specific checklist links', () => {

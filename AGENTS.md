@@ -17,7 +17,7 @@ This is a static travel companion with itinerary, places, and shopping/food goal
 - In chat, provide verification source links only; do not display generated image previews. Save illustrations directly to the website.
 - Convenience-store goals use TripItem.convenienceStore and empty placeIds; never attach them to itinerary stops or invent a branch/map.
 
-- Preserve complete itinerary prose in detailMarkdown (nested lists and emphasis) and day-wide context in remindersMarkdown. Keep the outer card concise and do not add a page-level 行前準備 section. Later confirmed schedule, hotel, goals and maps take precedence over source Markdown; imported prose is not fresh verification.
+- Keep itinerary detailMarkdown concise: transport, shopping targets, confirmed tickets/reservations and essential constraints only. Avoid repeated summaries, generic caveats and duplicate fallback details. Day-wide remindersMarkdown holds only shared essentials. Later confirmed schedule, hotel, goals and maps take precedence over source Markdown; imported prose is not fresh verification.
 
 - Protein uses one TripItem.comparisonId and src/data/comparisons.json. Show 比價與入手標準 directly with candidate images; no quote recording, FX or conversion features. Put a 乳清 quick filter next to 超商 and exclude protein from subcategories. Retain normal completion only; unverified branch stock must not create itinerary links.
 
@@ -47,4 +47,4 @@ This is a static travel companion with itinerary, places, and shopping/food goal
 
 - Tax-refund reference data belongs in src/data/taxRefund.json. Keep customs confirmation before baggage drop distinct from cash collection after immigration. Retailer/operator mappings are conditional references, not guaranteed all-branch participation; preserve those labels and do not invent cash eligibility.
 
-- Shared optional Hakata shopping/food stops belong in src/data/hakataOptions.json. Days 1–5 opt in with hakataOptions: true; lib/data.ts joins these into day.stops. optional stops appear in the collapsed route-past section without fixed times, and keep item IDs and checklist links. Do not copy shared options into each day or turn them into mandatory timed shopping.
+- Shared optional Hakata shopping/food stops belong in src/data/hakataOptions.json. Days 1–5 opt in with hakataOptions: true; lib/data.ts joins these into day.stops. An explicitly scheduled day-specific stop overrides the shared option with the same ID. Other optional stops remain collapsed without fixed times; keep item IDs and checklist links.

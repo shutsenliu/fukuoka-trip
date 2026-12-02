@@ -46,7 +46,8 @@ describe('goal relationships', () => {
 
 describe('itinerary map audit', () => {
   it('gives every location or movement stop a curated map, without guessing activity titles', () => {
-    const noMapNeeded = new Set(['day-1-stop-1','day-1-stop-2','day-6-stop-1','day-6-stop-4','day-6-stop-6']);
+    // The optional dacō branch has no verified navigation destination yet.
+    const noMapNeeded = new Set(['day-1-stop-1','day-1-stop-2','day-6-stop-1','day-6-stop-4','day-6-stop-6','day-5-daco']);
     for (const day of itinerary) for (const stop of day.stops) {
       if (noMapNeeded.has(stop.id)) expect(stop.maps).toBeUndefined();
       else expect(Boolean(stop.placeId || stop.placeIds?.length || stop.maps?.length)).toBe(true);
@@ -71,7 +72,7 @@ describe('approved Hakata shopping plan', () => {
     const tenjin = itinerary[4].stops.find(stop => stop.id === 'day-5-stop-7')!;
     expect(itemsForStop(tenjin).some(item => item.id === 'butterstates-amaou-butter-sand')).toBe(true);
     expect(tenjin.detailMarkdown).toContain('不另綁時段');
-    expect(airport.detailMarkdown).toContain('12 月確定販售');
+    expect(airport.detailMarkdown).toContain('12 月供應待確認');
     expect(station.optional).toBe(true);
     const imonne = itinerary[4].stops.find(stop => stop.id === 'day-5-imonne')!;
     expect(itemsForStop(imonne).map(item => item.id)).toEqual(['imonne-matcha-mochi']);
@@ -148,15 +149,25 @@ it('exchanges passes at Hakata after the bus and keeps Mojiko return flexible', 
   expect(stops.find(s => s.id === 'day-1-stop-10')?.startTime).toBe('17:00');
 });
 
-it('keeps Hakata shops optional without moving fixed pickup and dinner', () => {
+it('schedules Day 5 Nintendo once, moves clothing to mina and keeps pickup and dinner', () => {
   const stops = itinerary[4].stops;
   const coins = stops.find(s => s.id === 'day-5-3coins')!;
   expect(coins.placeId).toBe('3coins-amuest-hakata');
   expect(coins.endTime <= '12:30').toBe(true);
-  expect(stops.find(s => s.id === 'day-5-nintendo')?.optional).toBe(true);
+  const nintendo = stops.filter(s => s.id === 'day-5-nintendo');
+  expect(nintendo).toHaveLength(1);
+  expect(nintendo[0].optional).not.toBe(true);
+  expect([nintendo[0].startTime,nintendo[0].endTime]).toEqual(['10:00','11:15']);
+  expect(nintendo[0].placeIds).toContain('godzilla-hakata');
+  expect(itinerary[3].stops.find(s => s.id === 'day-5-nintendo')?.optional).toBe(true);
+  const mina = stops.find(s => s.id === 'day-5-mina')!;
+  expect([mina.startTime,mina.endTime]).toEqual(['13:15','14:45']);
+  expect(mina.detailMarkdown).toContain('UNIQLO 1～2F');
+  expect(stops.find(s => s.id === 'day-5-lunch-flexible')?.placeId).toBe('kurodahan-daimyo');
   expect(coins.optional).toBe(true);
   expect(stops.find(s => s.id === 'day-5-stop-10')?.startTime).toBe('17:00');
   expect(stops.find(s => s.id === 'day-5-stop-14')?.startTime).toBe('18:00');
+  expect(stops.find(s => s.id === 'day-5-stop-14')?.name).toContain('弐');
 });
 
 it('uses the confirmed Yufuin no Mori tickets for both directions', () => {

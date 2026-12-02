@@ -3,7 +3,10 @@ import hakataOptions from '../data/hakataOptions.json';
 import placesJson from '../data/places.json';
 import itemsJson from '../data/items.json';
 import type { TripDay, Place, TripItem, ItineraryStop } from '../types';
-export const itinerary: TripDay[] = itineraryJson.map(day => ({ ...day, stops: [...day.stops, ...(day.hakataOptions ? hakataOptions : [])] }));
+export const itinerary: TripDay[] = itineraryJson.map(day => {
+  const scheduledIds = new Set(day.stops.map(stop => stop.id));
+  return { ...day, stops: [...day.stops, ...(day.hakataOptions ? hakataOptions.filter(stop => !scheduledIds.has(stop.id)) : [])] };
+});
 export const places: Place[] = placesJson.map(place => {
   if (place.type !== 'shop' && place.type !== 'restaurant' && place.type !== 'attraction' && place.type !== 'hotel') throw new Error(`Invalid place type: ${place.id}`);
   return { ...place, type: place.type };
