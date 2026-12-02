@@ -162,7 +162,8 @@ it('schedules Day 5 Nintendo once, moves clothing to mina and keeps pickup and d
   expect(nintendo).toHaveLength(1);
   expect(nintendo[0].optional).not.toBe(true);
   expect([nintendo[0].startTime,nintendo[0].endTime]).toEqual(['10:00','11:15']);
-  expect(nintendo[0].placeIds).toContain('godzilla-hakata');
+  expect(nintendo[0].placeIds).toEqual(['nintendo']);
+  expect(JSON.stringify(itinerary)).not.toMatch(/哥吉拉|godzilla/);
   expect(itinerary[3].stops.find(s => s.id === 'day-5-nintendo')?.optional).toBe(true);
   const mina = stops.find(s => s.id === 'day-5-mina')!;
   expect([mina.startTime,mina.endTime]).toEqual(['13:15','14:45']);
@@ -196,4 +197,16 @@ it('keeps Hakata shopping optional across returning days and goes to coffee afte
   expect(fixed[lunch+1].id).toBe('day-1-stop-6');
   expect(fixed[lunch+1].startTime).toBe('14:50');
   expect(fixed[lunch+2].startTime).toBe('15:10');
+});
+
+
+it('offers verified late Hakata shopping after the Day 2 return and Day 4 dinner', () => {
+  for (const index of [1,3]) {
+    const day = itinerary[index];
+    const evening = day.stops.find(s => s.id === `day-${day.day}-evening-shopping`)!;
+    expect(evening.placeIds).toEqual(expect.arrayContaining(['yodobashi-hakata','matsukiyo-hakata-chikushi','daikoku-hakata-chikushi','cocokara-hakata-bus-b1']));
+    expect(evening.detailMarkdown).toContain('巴士總站 B1');
+    expect(evening.detailMarkdown).toContain('23:30');
+  }
+  expect(itinerary[4].stops.find(s => s.id === 'day-5-lunch-flexible')?.name).toContain('天神・大名');
 });

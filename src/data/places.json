@@ -54,7 +54,7 @@
     "name": "博多丸井",
     "area": "博多",
     "address": "福岡市博多區博多駅中央街 9-1",
-    "notes": "哥吉拉商店博多店，出發前確認櫃位與營業資訊。",
+    "notes": "博多站旁購物商場。",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E4%B8%B8%E4%BA%95",
     "type": "shop",
     "mapQuery": "日本 福岡県福岡市博多区 博多マルイ 博多駅中央街9-1"
@@ -763,20 +763,6 @@
     ]
   },
   {
-    "id": "godzilla-hakata",
-    "name": "哥吉拉商店 Hakata",
-    "type": "shop",
-    "area": "博多",
-    "address": "福岡県福岡市博多区博多駅中央街9-1 博多マルイ2F",
-    "shortAddress": "博多丸井 2F",
-    "navigationDestination": "日本 福岡県福岡市博多区博多駅中央街9-1 博多マルイ2F ゴジラ・ストアHakata",
-    "notes": "Day 5 上午與 Nintendo 合併逛。",
-    "sourceUrls": [
-      "https://www.0101.co.jp/090/shop-guide/shop-detail.html?shop_id=21713",
-      "https://tohoentertainmentonline.com/shop/pages/godzilla-officialstore.aspx"
-    ]
-  },
-  {
     "id": "mina-tenjin",
     "name": "mina 天神",
     "type": "shop",
@@ -792,14 +778,14 @@
   },
   {
     "id": "kurodahan-daimyo",
-    "name": "マグロとご飯 黒田飯 福岡本店",
+    "name": "マグロとご飯 黒田飯 福岡本店（天神・大名）",
     "type": "restaurant",
     "area": "大名",
     "address": "福岡県福岡市中央区大名1-1-23 サボイビル1階",
     "shortAddress": "大名 1-1-23，1F",
     "hours": "11:00–20:30，週二休（依店家公告）",
     "navigationDestination": "日本 福岡県福岡市中央区大名1-1-23 サボイビル1階 マグロとご飯 黒田飯 福岡本店",
-    "notes": "鮪魚丼飯；Day 5 午餐。",
+    "notes": "天神・大名的福岡本店，非博多店；Day 5 午餐。",
     "sourceUrls": [
       "https://www.hotpepper.jp/strJ004634232/",
       "https://www.instagram.com/kurodahan.maguro/"
@@ -818,6 +804,50 @@
     "sourceUrls": [
       "https://www.instagram.com/pain_stock_tenjin/",
       "https://www.nishitetsu.jp/nishitetsu_news/spot_type/post-9133/"
+    ]
+  },
+  {
+    "id": "matsukiyo-hakata-chikushi",
+    "name": "松本清 博多站筑紫口店",
+    "type": "shop",
+    "area": "博多",
+    "address": "福岡県福岡市博多区博多駅中央街5-21",
+    "shortAddress": "筑紫口，博多駅中央街 5-21",
+    "hours": "07:30–23:30",
+    "navigationDestination": "日本 福岡県福岡市博多区博多駅中央街5-21 マツモトキヨシ 博多駅筑紫口店",
+    "notes": "博多晚間藥妝備選；店舖與調劑時間不同。",
+    "sourceUrls": [
+      "https://en.matsumotokiyoshi.net/store/20805494",
+      "https://www.matsukiyococokara-online.com/map/?kid=20805494"
+    ]
+  },
+  {
+    "id": "daikoku-hakata-chikushi",
+    "name": "大國藥妝 博多站筑紫口店",
+    "type": "shop",
+    "area": "博多",
+    "address": "福岡県福岡市博多区博多駅東1-12-1 サンライフホテル3号館",
+    "shortAddress": "筑紫口，博多駅東 1-12-1",
+    "hours": "09:05–23:20",
+    "navigationDestination": "日本 福岡県福岡市博多区博多駅東1-12-1 ダイコクドラッグ 博多駅筑紫口店",
+    "notes": "博多晚間藥妝備選。",
+    "sourceUrls": [
+      "https://daikokudrug.com/store/632/"
+    ]
+  },
+  {
+    "id": "cocokara-hakata-bus-b1",
+    "name": "Cocokara Fine 博多巴士總站 B1 店",
+    "type": "shop",
+    "area": "博多",
+    "address": "福岡県福岡市博多区博多駅中央街2-1 博多バスターミナルB1F",
+    "shortAddress": "博多口，巴士總站 B1",
+    "hours": "店舖 09:30–23:00；調劑另計",
+    "navigationDestination": "日本 福岡県福岡市博多区博多駅中央街2-1 博多バスターミナルB1 ココカラファイン",
+    "notes": "博多晚間藥妝備選；不是 2F 分店，購物時間依店舖時段。",
+    "sourceUrls": [
+      "https://www.h-bt.jp/floor/shop51.html",
+      "https://www.h-bt.jp/access/"
     ]
   }
 ]

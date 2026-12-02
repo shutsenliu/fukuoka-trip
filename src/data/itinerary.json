@@ -285,9 +285,41 @@
           }
         ],
         "detailMarkdown": "* 門司港 → 小倉 → 博多；小倉轉 JR 特急。\n* 18:30～20:00 為預留時段，回程當天選班次／座位。"
+      },
+      {
+        "id": "day-2-evening-shopping",
+        "startTime": "20:00",
+        "endTime": "21:30",
+        "name": "彈性行程：博多伴手禮／藥妝／Yodobashi",
+        "type": "購物",
+        "notes": "",
+        "maps": [
+          {
+            "label": "博多站",
+            "destination": "日本 福岡県福岡市 博多駅",
+            "confirmed": true
+          }
+        ],
+        "placeIds": [
+          "yodobashi-hakata",
+          "matsukiyo-hakata-chikushi",
+          "daikoku-hakata-chikushi",
+          "cocokara-hakata-bus-b1"
+        ],
+        "detailMarkdown": "* **伴手禮**：博多阪急 B1、Ming／DEITOS；先看店家是否仍營業。去阪急購物先領 Guest Coupon，食品不適用。\n* **筑紫口藥妝**：松本清 **07:30～23:30**（中央街 5-21）、大國 **09:05～23:20**（駅東 1-12-1）。\n* **博多口藥妝**：Cocokara Fine **巴士總站 B1**，店舖 **09:30～23:00**。\n* **Yodobashi 博多**：筑紫口、中央街 6-12，找 CIO／Anker 等電子用品；按當日營業時間選逛。\n* 約 20:00 回博多，伴手禮店可能已關，優先選仍營業的藥妝／電器；不為購物提早離開門司港。"
+      },
+      {
+        "id": "day-2-return-hotel",
+        "startTime": "21:30",
+        "endTime": "22:00",
+        "name": "返回東急 STAY 博多",
+        "type": "交通",
+        "notes": "",
+        "placeId": "tokyu-stay-hakata",
+        "detailMarkdown": "* 由博多站周邊步行回飯店；不購物可提前返回。"
       }
     ],
-    "remindersMarkdown": "* 北九州 Pass 第 1 天；博多⇄小倉搭特急，不搭山陽新幹線。\n* 去程 08:02 Sonic 5 號；回程當天決定。",
+    "remindersMarkdown": "* 北九州 Pass 第 1 天；博多⇄小倉搭特急，不搭山陽新幹線。\n* 去程 08:02 Sonic 5 號；回程當天決定。\n* 晚間可選博多伴手禮、藥妝或 Yodobashi；選仍營業的店即可。",
     "hakataOptions": true
   },
   {
@@ -520,17 +552,39 @@
         "placeId": "hanamidori-hakata-ekimae"
       },
       {
-        "id": "day-4-return-hotel",
+        "id": "day-4-evening-shopping",
         "startTime": "19:00",
-        "endTime": "20:45",
-        "name": "餐後彈性活動／返回東急 STAY 博多",
+        "endTime": "21:00",
+        "name": "彈性行程：博多伴手禮／藥妝／Yodobashi",
+        "type": "購物",
+        "notes": "",
+        "maps": [
+          {
+            "label": "博多站",
+            "destination": "日本 福岡県福岡市 博多駅",
+            "confirmed": true
+          }
+        ],
+        "placeIds": [
+          "yodobashi-hakata",
+          "matsukiyo-hakata-chikushi",
+          "daikoku-hakata-chikushi",
+          "cocokara-hakata-bus-b1"
+        ],
+        "detailMarkdown": "* **伴手禮**：博多阪急 B1、Ming／DEITOS；先看店家是否仍營業。去阪急購物先領 Guest Coupon，食品不適用。\n* **筑紫口藥妝**：松本清 **07:30～23:30**（中央街 5-21）、大國 **09:05～23:20**（駅東 1-12-1）。\n* **博多口藥妝**：Cocokara Fine **巴士總站 B1**，店舖 **09:30～23:00**。\n* **Yodobashi 博多**：筑紫口、中央街 6-12，找 CIO／Anker 等電子用品；按當日營業時間選逛。\n* 華味鳥晚餐後自由選一區逛；太累可直接回飯店。"
+      },
+      {
+        "id": "day-4-return-hotel",
+        "startTime": "21:00",
+        "endTime": "21:30",
+        "name": "返回東急 STAY 博多",
         "type": "行程",
         "notes": "",
         "placeId": "tokyu-stay-hakata",
-        "detailMarkdown": "* 餐後可回飯店，或選博多站仍營業的店；Yodobashi 為備選。"
+        "detailMarkdown": "* 由當時位置步行或搭車回飯店；不購物可提前返回。"
       }
     ],
-    "remindersMarkdown": "* 北九州 Pass 第 3 天；地下鐵與西鐵另付費。\n* **17:30 華味鳥，2 人、味コース，已訂位。**",
+    "remindersMarkdown": "* 北九州 Pass 第 3 天；地下鐵與西鐵另付費。\n* **17:30 華味鳥，2 人、味コース，已訂位。**\n* 晚間可選博多伴手禮、藥妝或 Yodobashi；選仍營業的店即可。",
     "hakataOptions": true
   },
   {
@@ -560,14 +614,13 @@
         "id": "day-5-nintendo",
         "startTime": "10:00",
         "endTime": "11:15",
-        "name": "Nintendo FUKUOKA・哥吉拉商店",
+        "name": "Nintendo FUKUOKA",
         "type": "購物",
         "notes": "",
         "placeId": "nintendo",
-        "detailMarkdown": "* **Nintendo：AMU PLAZA 博多 8F**；**哥吉拉：博多丸井 2F**。\n* 兩棟間步行；Nintendo 若需整理券，依現場入場時間調整。",
+        "detailMarkdown": "* **AMU PLAZA 博多 8F**，10:00～20:00。\n* 若需整理券，依現場入場時間調整。",
         "placeIds": [
-          "nintendo",
-          "godzilla-hakata"
+          "nintendo"
         ]
       },
       {
@@ -600,10 +653,10 @@
         "id": "day-5-lunch-flexible",
         "startTime": "12:15",
         "endTime": "13:15",
-        "name": "午餐：黑田飯 福岡本店",
+        "name": "午餐：黑田飯 福岡本店（天神・大名）",
         "type": "行程",
         "notes": "",
-        "detailMarkdown": "* **マグロとご飯 黒田飯 福岡本店**：鮪魚丼飯，大名 1-1-23 サボイビル 1F。\n* 用餐後步行往 mina，預留約 15～20 分鐘；若等位延誤，縮短後續購物。",
+        "detailMarkdown": "* **マグロとご飯 黒田飯 福岡本店（天神・大名）**：鮪魚丼飯，**大名 1-1-23 サボイビル 1F**。\n* 這天去天神・大名的福岡本店；博多店在博多駅東 1-13-18，地點不同。\n* 午餐後步行約 15～20 分鐘往 mina；購物時段含移動。",
         "placeId": "kurodahan-daimyo"
       },
       {
