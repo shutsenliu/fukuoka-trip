@@ -854,5 +854,75 @@
       "https://www.solariastage.com/shops/kisuimaru/",
       "https://f082712.gorp.jp/"
     ]
+  },
+  {
+    "id": "xmas-hakata",
+    "name": "博多站前聖誕市集",
+    "type": "attraction",
+    "area": "博多",
+    "shortAddress": "JR 博多站博多口前廣場",
+    "hours": "2026年 11/7～12/25；平日16:00–23:00、週末12:00–23:00，最後點餐22:45",
+    "navigationDestination": "日本 福岡県福岡市博多区 JR博多駅前広場",
+    "notes": "聖誕木屋攤位、飲食、燈飾；旅程期間可選逛。",
+    "sourceUrls": [
+      "https://www.crossroadfukuoka.jp/feature/advent"
+    ],
+    "address": "福岡市 JR 博多站博多口前廣場"
+  },
+  {
+    "id": "xmas-tenjin",
+    "name": "天神聖誕市集（市役所西側廣場）",
+    "type": "attraction",
+    "area": "天神",
+    "shortAddress": "福岡市役所西側ふれあい広場",
+    "hours": "2026年 11/14～12/26；平日17:00–23:00、週末12:00–23:00，最後點餐22:45",
+    "navigationDestination": "日本 福岡県福岡市中央区 福岡市役所西側ふれあい広場",
+    "notes": "聖誕木屋攤位、飲食、燈飾；旅程期間可選逛。",
+    "sourceUrls": [
+      "https://www.crossroadfukuoka.jp/feature/advent"
+    ],
+    "address": "福岡市 福岡市役所西側ふれあい広場"
+  },
+  {
+    "id": "xmas-daimyo",
+    "name": "大名 Garden City 聖誕市集",
+    "type": "attraction",
+    "area": "大名",
+    "shortAddress": "福岡大名 Garden City 廣場",
+    "hours": "2026年 11/13～12/25；平日17:00–22:00，週末通常12:00–22:00（12/13為13:00開場）",
+    "navigationDestination": "日本 福岡県福岡市中央区 福岡大名ガーデンシティ広場",
+    "notes": "聖誕木屋攤位、飲食、燈飾；旅程期間可選逛。",
+    "sourceUrls": [
+      "https://www.crossroadfukuoka.jp/feature/advent"
+    ],
+    "address": "福岡市 福岡大名 Garden City 廣場"
+  },
+  {
+    "id": "xmas-central-park",
+    "name": "天神中央公園 光之森林",
+    "type": "attraction",
+    "area": "天神",
+    "shortAddress": "天神中央公園",
+    "hours": "2026年 11/12～12/25；平日17:00–22:00、週末12:00–22:00；燈飾至24:00",
+    "navigationDestination": "日本 福岡県福岡市中央区 天神中央公園",
+    "notes": "聖誕木屋攤位、飲食、燈飾；旅程期間可選逛。",
+    "sourceUrls": [
+      "https://www.crossroadfukuoka.jp/feature/advent"
+    ],
+    "address": "福岡市 天神中央公園"
+  },
+  {
+    "id": "xmas-kihinkan",
+    "name": "貴賓館前 KBC FESTA de SANTA",
+    "type": "attraction",
+    "area": "西中洲",
+    "shortAddress": "舊福岡縣公會堂貴賓館前廣場",
+    "hours": "2026年 11/11～12/25；平日17:00–22:00、週末12:00–22:00；燈飾至24:00",
+    "navigationDestination": "日本 福岡県福岡市中央区 旧福岡県公会堂貴賓館前広場",
+    "notes": "聖誕木屋攤位、飲食、燈飾；旅程期間可選逛。",
+    "sourceUrls": [
+      "https://www.crossroadfukuoka.jp/feature/advent"
+    ],
+    "address": "福岡市 舊福岡縣公會堂貴賓館前廣場"
   }
 ]

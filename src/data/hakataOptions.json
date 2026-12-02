@@ -82,5 +82,16 @@
     "notes": "CIO SMARTCOBY Pro SLIM SS：10000mAh、35W，CIO-MB35W2C1A-SSA10K-S（BK／WH）。",
     "detailMarkdown": "* **CIO SMARTCOBY Pro SLIM SS**：10000mAh、35W，CIO-MB35W2C1A-SSA10K-S（BK／WH）。\n* **Anker Nano II 65W**：A2663N13；不替換成 A2663N11。\n* 現貨與價格到店確認。",
     "optional": true
+  },
+  {
+    "id": "hakata-christmas-options",
+    "startTime": "20:00",
+    "endTime": "22:00",
+    "name": "博多站前聖誕市集（晚間選逛）",
+    "type": "行程",
+    "optional": true,
+    "notes": "博多口站前廣場，至23:00；回博多有空再逛。",
+    "placeId": "xmas-hakata",
+    "detailMarkdown": "* **2026/11/7～12/25**；平日16:00～23:00、週末12:00～23:00，最後點餐22:45。\n* 聖誕木屋攤位、熱飲、雜貨與燈飾；博多站出博多口步行即到。"
   }
 ]

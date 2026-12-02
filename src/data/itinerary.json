@@ -290,7 +290,7 @@
         "id": "day-2-evening-shopping",
         "startTime": "20:00",
         "endTime": "21:30",
-        "name": "彈性行程：博多伴手禮／藥妝／Yodobashi",
+        "name": "晚間選逛：博多聖誕市集／伴手禮／藥妝／Yodobashi",
         "type": "購物",
         "notes": "",
         "maps": [
@@ -304,9 +304,10 @@
           "yodobashi-hakata",
           "matsukiyo-hakata-chikushi",
           "daikoku-hakata-chikushi",
-          "cocokara-hakata-bus-b1"
+          "cocokara-hakata-bus-b1",
+          "xmas-hakata"
         ],
-        "detailMarkdown": "* **伴手禮**：博多阪急 B1、Ming／DEITOS；先看店家是否仍營業。去阪急購物先領 Guest Coupon，食品不適用。\n* **筑紫口藥妝**：松本清 **07:30～23:30**（中央街 5-21）、大國 **09:05～23:20**（駅東 1-12-1）。\n* **博多口藥妝**：Cocokara Fine **巴士總站 B1**，店舖 **09:30～23:00**。\n* **Yodobashi 博多**：筑紫口、中央街 6-12，找 CIO／Anker 等電子用品；按當日營業時間選逛。\n* 約 20:00 回博多，伴手禮店可能已關，優先選仍營業的藥妝／電器；不為購物提早離開門司港。"
+        "detailMarkdown": "* **博多站前聖誕市集**：博多口廣場，**至 23:00（最後點餐22:45）**；11/7～12/25。\n* **伴手禮**：博多阪急 B1、Ming／DEITOS；先看店家是否仍營業。去阪急購物先領 Guest Coupon，食品不適用。\n* **筑紫口藥妝**：松本清 **07:30～23:30**（中央街 5-21）、大國 **09:05～23:20**（駅東 1-12-1）。\n* **博多口藥妝**：Cocokara Fine **巴士總站 B1**，店舖 **09:30～23:00**。\n* **Yodobashi 博多**：筑紫口、中央街 6-12，找 CIO／Anker 等電子用品；按當日營業時間選逛。\n* 約 20:00 回博多，伴手禮店可能已關，優先選仍營業的藥妝／電器；不為購物提早離開門司港。"
       },
       {
         "id": "day-2-return-hotel",
@@ -319,7 +320,7 @@
         "detailMarkdown": "* 由博多站周邊步行回飯店；不購物可提前返回。"
       }
     ],
-    "remindersMarkdown": "* 北九州 Pass 第 1 天；博多⇄小倉搭特急，不搭山陽新幹線。\n* 去程 08:02 Sonic 5 號；回程當天決定。\n* 晚間可選博多伴手禮、藥妝或 Yodobashi；選仍營業的店即可。",
+    "remindersMarkdown": "* 北九州 Pass 第 1 天；博多⇄小倉搭特急，不搭山陽新幹線。\n* 去程 08:02 Sonic 5 號；回程當天決定。\n* 晚間可選博多聖誕市集、伴手禮、藥妝或 Yodobashi；選仍營業的店即可。",
     "hakataOptions": true
   },
   {
@@ -550,7 +551,7 @@
         "id": "day-4-evening-shopping",
         "startTime": "19:00",
         "endTime": "21:00",
-        "name": "彈性行程：博多伴手禮／藥妝／Yodobashi",
+        "name": "晚間選逛：博多聖誕市集／伴手禮／藥妝／Yodobashi",
         "type": "購物",
         "notes": "",
         "maps": [
@@ -564,9 +565,10 @@
           "yodobashi-hakata",
           "matsukiyo-hakata-chikushi",
           "daikoku-hakata-chikushi",
-          "cocokara-hakata-bus-b1"
+          "cocokara-hakata-bus-b1",
+          "xmas-hakata"
         ],
-        "detailMarkdown": "* **伴手禮**：博多阪急 B1、Ming／DEITOS；先看店家是否仍營業。去阪急購物先領 Guest Coupon，食品不適用。\n* **筑紫口藥妝**：松本清 **07:30～23:30**（中央街 5-21）、大國 **09:05～23:20**（駅東 1-12-1）。\n* **博多口藥妝**：Cocokara Fine **巴士總站 B1**，店舖 **09:30～23:00**。\n* **Yodobashi 博多**：筑紫口、中央街 6-12，找 CIO／Anker 等電子用品；按當日營業時間選逛。\n* 華味鳥晚餐後自由選一區逛；太累可直接回飯店。"
+        "detailMarkdown": "* **博多站前聖誕市集**：博多口廣場，**至 23:00（最後點餐22:45）**；11/7～12/25。\n* **伴手禮**：博多阪急 B1、Ming／DEITOS；先看店家是否仍營業。去阪急購物先領 Guest Coupon，食品不適用。\n* **筑紫口藥妝**：松本清 **07:30～23:30**（中央街 5-21）、大國 **09:05～23:20**（駅東 1-12-1）。\n* **博多口藥妝**：Cocokara Fine **巴士總站 B1**，店舖 **09:30～23:00**。\n* **Yodobashi 博多**：筑紫口、中央街 6-12，找 CIO／Anker 等電子用品；按當日營業時間選逛。\n* 華味鳥晚餐後自由選一區逛；太累可直接回飯店。"
       },
       {
         "id": "day-4-return-hotel",
@@ -579,7 +581,7 @@
         "detailMarkdown": "* 由當時位置步行或搭車回飯店；不購物可提前返回。"
       }
     ],
-    "remindersMarkdown": "* 北九州 Pass 第 3 天；地下鐵與西鐵另付費。\n* **17:30 華味鳥，2 人、味コース，已訂位。**\n* 晚間可選博多伴手禮、藥妝或 Yodobashi；選仍營業的店即可。",
+    "remindersMarkdown": "* 北九州 Pass 第 3 天；地下鐵與西鐵另付費。\n* **17:30 華味鳥，2 人、味コース，已訂位。**\n* 晚間可選博多聖誕市集、伴手禮、藥妝或 Yodobashi；選仍營業的店即可。",
     "hakataOptions": true
   },
   {
@@ -740,7 +742,11 @@
         "type": "購物",
         "notes": "",
         "placeId": "uptown",
-        "detailMarkdown": "* 取貨後逛大名服飾；**UPTOWN Deluxe＝球鞋店**，需要再去。\n* **17:50 結束購物，前往晚餐餐廳。**"
+        "detailMarkdown": "* 取貨後逛大名服飾；**UPTOWN Deluxe＝球鞋店**，需要再去。\n* **大名 Garden City 聖誕市集**：平日17:00～22:00，可先逛一小段。\n* **17:50 結束購物，前往晚餐餐廳。**",
+        "placeIds": [
+          "uptown",
+          "xmas-daimyo"
+        ]
       },
       {
         "id": "day-5-to-tsumamu",
@@ -821,6 +827,29 @@
         "notes": "博多站前麵包／甜甜圈；其他經過的空檔再選。",
         "detailMarkdown": "* 麵包／甜甜圈備選，博多站附近有空再買；不影響上午 PARCO。",
         "optional": true
+      },
+      {
+        "id": "day-5-christmas-options",
+        "startTime": "20:20",
+        "endTime": "21:30",
+        "name": "天神・大名聖誕市集（晚間選逛）",
+        "type": "行程",
+        "optional": true,
+        "notes": "與晚餐後藥妝採買擇一或縮短購物，不另塞必去時段。",
+        "placeIds": [
+          "xmas-tenjin",
+          "xmas-daimyo",
+          "xmas-central-park",
+          "xmas-kihinkan"
+        ],
+        "maps": [
+          {
+            "label": "天神聖誕市集",
+            "destination": "日本 福岡県福岡市中央区 福岡市役所西側ふれあい広場",
+            "confirmed": true
+          }
+        ],
+        "detailMarkdown": "* **天神市役所西側廣場**：11/14～12/26，平日 **17:00～23:00**。\n* **大名 Garden City**：11/13～12/25，平日 **17:00～22:00**；晚餐附近先選這裡。\n* **天神中央公園／貴賓館前廣場**：分別11/12、11/11起至12/25，平日市集 **17:00～22:00**，燈飾至24:00。\n* 每晚選一處即可；從大名往天神步行約15～25分鐘，與 SUGI／唐吉訶德時間取捨。"
       }
     ],
     "remindersMarkdown": "* 上午 Nintendo → 天神 PARCO → 喜水丸午餐。\n* **午餐後 MoMA 必買 PAMPSHADE 麵包燈**，再逛 HOKA、天神大名；GU／UNIQLO／3COINS 集中 mina。\n* **17:00 FULL FULL 取貨；18:00 大名へて（弐），2 人，已訂位。**\n* 晚餐後 SUGI 主採買、唐吉訶德補缺貨。",
