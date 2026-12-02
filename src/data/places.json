@@ -777,21 +777,6 @@
     ]
   },
   {
-    "id": "kurodahan-daimyo",
-    "name": "マグロとご飯 黒田飯 福岡本店（天神・大名）",
-    "type": "restaurant",
-    "area": "大名",
-    "address": "福岡県福岡市中央区大名1-1-23 サボイビル1階",
-    "shortAddress": "大名 1-1-23，1F",
-    "hours": "11:00–20:30，週二休（依店家公告）",
-    "navigationDestination": "日本 福岡県福岡市中央区大名1-1-23 サボイビル1階 マグロとご飯 黒田飯 福岡本店",
-    "notes": "天神・大名的福岡本店，非博多店；Day 5 午餐。",
-    "sourceUrls": [
-      "https://www.hotpepper.jp/strJ004634232/",
-      "https://www.instagram.com/kurodahan.maguro/"
-    ]
-  },
-  {
     "id": "pain-stock-tenjin",
     "name": "Pain Stock 天神店（stock）",
     "type": "restaurant",
@@ -863,6 +848,21 @@
     "sourceUrls": [
       "https://ramen-oigen.jp/access/",
       "https://dazaifu.org/introduce/shop3989/"
+    ]
+  },
+  {
+    "id": "kisuimaru-tenjin",
+    "name": "喜水丸天神店（SOLARIA STAGE B2）",
+    "type": "restaurant",
+    "area": "天神",
+    "address": "福岡県福岡市中央区天神2-11-3 ソラリアステージB2",
+    "shortAddress": "天神 2-11-3，SOLARIA STAGE B2",
+    "hours": "館方列 07:30–22:30；午餐一般供餐 11:00 起",
+    "navigationDestination": "日本 福岡県福岡市中央区天神2-11-3 ソラリアステージB2 博多の名物料理 喜水丸 天神店",
+    "notes": "Day 5 12:15～13:15 午餐，海鮮定食／丼飯。",
+    "sourceUrls": [
+      "https://www.solariastage.com/shops/kisuimaru/",
+      "https://f082712.gorp.jp/"
     ]
   }
 ]

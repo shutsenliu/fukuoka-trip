@@ -642,17 +642,17 @@
             "transit": true
           }
         ],
-        "detailMarkdown": "* 地下鐵空港線博多 → 天神，含步行、候車約 30 分鐘。\n* 午餐黑田飯在大名，出站後往大名方向步行。"
+        "detailMarkdown": "* 地下鐵空港線博多 → 天神，含步行、候車約 30 分鐘。\n* 出站後步行至 **SOLARIA STAGE B2** 喜水丸天神店。"
       },
       {
         "id": "day-5-lunch-flexible",
         "startTime": "12:15",
         "endTime": "13:15",
-        "name": "午餐：黑田飯 福岡本店（天神・大名）",
+        "name": "午餐：喜水丸天神店（SOLARIA STAGE B2）",
         "type": "行程",
         "notes": "",
-        "detailMarkdown": "* **マグロとご飯 黒田飯 福岡本店（天神・大名）**：鮪魚丼飯，**大名 1-1-23 サボイビル 1F**。\n* 這天去天神・大名的福岡本店；博多店在博多駅東 1-13-18，地點不同。\n* 午餐後步行約 15～20 分鐘往 mina；購物時段含移動。",
-        "placeId": "kurodahan-daimyo"
+        "detailMarkdown": "* **博多の名物料理 喜水丸 天神店**，天神 **2-11-3 SOLARIA STAGE B2**。\n* 海鮮定食／丼飯，依現場菜單選擇；候位過久縮短後續購物。\n* 飯後步行約 5～10 分鐘往 mina 天神。",
+        "placeId": "kisuimaru-tenjin"
       },
       {
         "id": "day-5-mina",
@@ -662,7 +662,7 @@
         "type": "購物",
         "notes": "",
         "placeId": "mina-tenjin",
-        "detailMarkdown": "* 本段含黑田飯 → mina 的步行。\n* **UNIQLO 1～2F、GU 3F、3COINS＋plus B1、Loft 4F**。\n* 集中買衣服與雜貨；Honeys 有餘裕再看。"
+        "detailMarkdown": "* 本段含喜水丸 → mina 的步行。\n* **UNIQLO 1～2F、GU 3F、3COINS＋plus B1、Loft 4F**。\n* 集中買衣服與雜貨；Honeys 有餘裕再看。"
       },
       {
         "id": "day-5-stop-6",

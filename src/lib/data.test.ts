@@ -168,7 +168,7 @@ it('schedules Day 5 Nintendo once, moves clothing to mina and keeps pickup and d
   const mina = stops.find(s => s.id === 'day-5-mina')!;
   expect([mina.startTime,mina.endTime]).toEqual(['13:15','14:45']);
   expect(mina.detailMarkdown).toContain('UNIQLO 1～2F');
-  expect(stops.find(s => s.id === 'day-5-lunch-flexible')?.placeId).toBe('kurodahan-daimyo');
+  expect(stops.find(s => s.id === 'day-5-lunch-flexible')?.placeId).toBe('kisuimaru-tenjin');
   expect(coins.optional).toBe(true);
   expect(stops.find(s => s.id === 'day-5-stop-10')?.startTime).toBe('17:00');
   expect(stops.find(s => s.id === 'day-5-stop-14')?.startTime).toBe('18:00');
@@ -208,5 +208,5 @@ it('offers verified late Hakata shopping after the Day 2 return and Day 4 dinner
     expect(evening.detailMarkdown).toContain('巴士總站 B1');
     expect(evening.detailMarkdown).toContain('23:30');
   }
-  expect(itinerary[4].stops.find(s => s.id === 'day-5-lunch-flexible')?.name).toContain('天神・大名');
+  expect(itinerary[4].stops.find(s => s.id === 'day-5-lunch-flexible')?.name).toContain('喜水丸天神店');
 });
