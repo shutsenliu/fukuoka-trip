@@ -849,5 +849,20 @@
       "https://www.h-bt.jp/floor/shop51.html",
       "https://www.h-bt.jp/access/"
     ]
+  },
+  {
+    "id": "oigen-dazaifu",
+    "name": "Oigen（おいげん）太宰府店",
+    "type": "restaurant",
+    "area": "太宰府",
+    "address": "福岡県太宰府市宰府1-10-32",
+    "shortAddress": "太宰府站步行約 1 分鐘，宰府 1-10-32",
+    "hours": "10:00–16:00，湯售完提前結束",
+    "navigationDestination": "日本 福岡県太宰府市宰府1-10-32 ラーメン おいげん 太宰府店",
+    "notes": "Day 4 11:00～12:00 午餐。",
+    "sourceUrls": [
+      "https://ramen-oigen.jp/access/",
+      "https://dazaifu.org/introduce/shop3989/"
+    ]
   }
 ]
