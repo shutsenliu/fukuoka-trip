@@ -718,5 +718,48 @@
       "https://tabelog.com/fukuoka/A4001/A400101/40069280/",
       "https://www.instagram.com/tateru.hakata/"
     ]
+  },
+  {
+    "id": "imlily-hakata",
+    "name": "I’m LILY 博多站店",
+    "type": "shop",
+    "area": "博多",
+    "address": "福岡県福岡市博多区博多駅中央街1-1 いっぴん西通り",
+    "shortAddress": "博多站 1F いっぴん西通り",
+    "hours": "08:30–20:30（依館方公告）",
+    "navigationDestination": "日本 福岡県福岡市博多区博多駅中央街1-1 いっぴん西通り I’m LILY",
+    "notes": "博多站路過選項；榛果奶油巧克力夾心餅乾，包裝入數與現貨到店確認。",
+    "sourceUrls": [
+      "https://sucreyshopping.jp/imlily",
+      "https://www.jrhakatacity.com/floor/detail/?cd=000405"
+    ]
+  },
+  {
+    "id": "kinokuniya-iwataya",
+    "name": "紀ノ國屋 岩田屋本店",
+    "type": "shop",
+    "area": "天神",
+    "address": "福岡県福岡市中央区天神2-5-35 岩田屋本店 本館地下1階",
+    "shortAddress": "岩田屋本館 B1 食品樓層",
+    "hours": "10:00–20:00（依館方公告）",
+    "navigationDestination": "日本 福岡県福岡市中央区天神2-5-35 岩田屋本店 本館地下1階 紀ノ国屋",
+    "notes": "Day 5 天神彈性逛街備選；辣油蝦仙貝當日庫存到店確認，不影響 17:00 麵包取貨。",
+    "sourceUrls": [
+      "https://www.e-kinokuniya.com/store/department/iwataya-honten"
+    ]
+  },
+  {
+    "id": "butler-fukuoka-airport",
+    "name": "Butter Butler 福岡機場國際線出發閘口店",
+    "type": "shop",
+    "area": "福岡機場",
+    "address": "福岡県福岡市博多区大字青木739 福岡空港 国際線旅客ターミナルビル3階 出発ゲート内",
+    "shortAddress": "國際線 3F，完成出境手續後",
+    "hours": "07:00–21:00（依機場公告）",
+    "navigationDestination": "日本 福岡空港 国際線旅客ターミナル 3階 出発ゲート内 Butter Butler",
+    "notes": "在國際線出境後區域；回程先看登機門、登機時間，再決定是否採買。",
+    "sourceUrls": [
+      "https://www.fukuoka-airport.jp/shops/ButterButler.html"
+    ]
   }
 ]

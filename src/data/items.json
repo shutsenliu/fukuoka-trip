@@ -1918,5 +1918,204 @@
       "https://www.jrhakatacity.com/floor/detail/?cd=000389",
       "https://arne.media/gourmet/459431/"
     ]
+  },
+  {
+    "id": "imlily-hazelnut-butter",
+    "name": "I’m LILY 榛果奶油巧克力夾心餅乾",
+    "type": "food",
+    "category": "伴手禮",
+    "priority": 3,
+    "image": "items/imlily-hazelnut-butter.jpg",
+    "imageCaption": "I’m LILY 官方 5 個入盒裝照片；實際購買入數到店選擇。",
+    "notes": "ショコラサンドクッキー ヘーゼルナッツ＆バター；榛果醬、牛奶巧克力與奶油餅乾。博多站路過選購，入數現場挑選。",
+    "placeIds": [
+      "imlily-hakata"
+    ],
+    "sourceUrls": [
+      "https://sucreyshopping.jp/shop/g/g90080100001/"
+    ]
+  },
+  {
+    "id": "salonia-smooth-shine-dryer",
+    "name": "SALONIA SMOOTH SHINE 吹風機 灰色",
+    "type": "shopping",
+    "category": "家電",
+    "priority": 3,
+    "image": "items/salonia-smooth-shine.jpg",
+    "imageCaption": "SALONIA 官方灰色 SMOOTH SHINE 商品照片。",
+    "notes": "照片款為スムースシャインドライヤー，非 SMART 版。日本 AC100V／1200W 專用，不能直接當作台灣 110V 適用機型；先確認使用地電壓相容性再買。",
+    "placeIds": [],
+    "sourceUrls": [
+      "https://salonia.jp/product/hairitempre/hairdryerpre/smoothshinedryer/"
+    ]
+  },
+  {
+    "id": "ginbis-double-chocolat",
+    "name": "GINBIS 迷你蘆筍餅乾 Double Chocolat",
+    "type": "food",
+    "category": "巧克力",
+    "priority": 3,
+    "image": "items/ginbis-double-chocolat.jpg",
+    "imageCaption": "GINBIS 官方 2026 年秋冬款包裝照片。",
+    "notes": "ミニアスパラガス ダブルショコラ；巧克力浸潤再包覆巧克力。秋冬數量限定，旅途中看到再買，分店供應待確認。",
+    "placeIds": [],
+    "sourceUrls": [
+      "https://ginbis.co.jp/news/pr/news_20261102/"
+    ],
+    "size": "50g",
+    "convenienceStore": "any"
+  },
+  {
+    "id": "sugarbutter-sumibi-chocolat",
+    "name": "砂糖奶油樹 炭火巧克力夾心餅乾",
+    "type": "food",
+    "category": "伴手禮",
+    "priority": 3,
+    "image": "items/sugarbutter-sumibi-8p.png",
+    "imageCaption": "砂糖奶油樹官方 8 個入盒裝與獨立包裝照片；入數到店選擇。",
+    "notes": "シュガーバターの木 炭火ショコラがけサンド；可可穀物餅夾白巧克力、外裹炭火焙煎巧克力。冬季限定，阪急路過詢問當日供應。",
+    "placeIds": [
+      "sugarbutter-hakata"
+    ],
+    "sourceUrls": [
+      "https://www.sugarbuttertree.jp/prsand_sumibi.html"
+    ]
+  },
+  {
+    "id": "tokyobanana-brulee-tart",
+    "name": "東京香蕉 焦糖布蕾塔",
+    "type": "food",
+    "category": "伴手禮",
+    "priority": 3,
+    "image": "items/banana-brulee-8p.png",
+    "imageCaption": "東京香蕉官方 8 個入盒裝照片。",
+    "notes": "東京ばな奈「見ぃつけたっ」ブリュレタルト；指定 8 個入。福岡販售點尚未確認，列為看到再買的備選，不另安排繞路。",
+    "placeIds": [],
+    "sourceUrls": [
+      "https://www.tokyobanana.jp/products/banana_brulee.html"
+    ],
+    "size": "8 個入"
+  },
+  {
+    "id": "lawson-godiva-melting-tart",
+    "name": "LAWSON × GODIVA 熔心巧克力塔",
+    "type": "food",
+    "category": "冷藏甜點",
+    "priority": 3,
+    "image": "items/lawson-godiva-tart.jpg",
+    "imageCaption": "LAWSON 官方 2025 年聯名款內容物照片，非目前供應保證。",
+    "notes": "とろけるショコラタルト；照片為 2025 年 12 月限定款，2026 旅程期間供應未確認，不自動替換成其他聯名塔。需冷藏，當地食用。",
+    "placeIds": [],
+    "sourceUrls": [
+      "https://www.lawson.co.jp/lab/uchicafe/art/1512877_4787.html"
+    ],
+    "convenienceStore": "Lawson"
+  },
+  {
+    "id": "ohayo-jersey-milk-pudding",
+    "name": "OHAYO 澤西牛乳雙層布丁",
+    "type": "food",
+    "category": "冷藏甜點",
+    "priority": 3,
+    "image": "items/ohayo-jersey-pudding.png",
+    "imageCaption": "OHAYO 官方原味杯裝照片；包裝可能更新。",
+    "notes": "ジャージー牛乳プリン ミルク；牛乳布丁上層搭配鮮奶油，指定原味。冷藏，旅途中買來吃；分店供應待確認。",
+    "placeIds": [],
+    "sourceUrls": [
+      "https://www.ohayo-milk.co.jp/dessert/14050.html"
+    ],
+    "convenienceStore": "any"
+  },
+  {
+    "id": "lawson-custard-pie-choux",
+    "name": "LAWSON 卡士達派皮泡芙",
+    "type": "food",
+    "category": "冷藏甜點",
+    "priority": 3,
+    "image": "items/lawson-pie-choux.png",
+    "imageCaption": "LAWSON 官方內容物照片；實際包裝與配方以現場為準。",
+    "notes": "カスタードパイシュー；依現場供應選購，需冷藏，當地食用。",
+    "placeIds": [],
+    "sourceUrls": [
+      "https://www.lawson.co.jp/sp/recommend/original/detail/1520628_2168.html"
+    ],
+    "convenienceStore": "Lawson"
+  },
+  {
+    "id": "lawson-vanilla-cookie-choux",
+    "name": "LAWSON 香草卡士達餅乾泡芙",
+    "type": "food",
+    "category": "冷藏甜點",
+    "priority": 3,
+    "image": "items/lawson-cookie-choux.png",
+    "imageCaption": "LAWSON 官方內容物照片；實際包裝與配方以現場為準。",
+    "notes": "バニラ香るカスタードクッキーシュー；依現場供應選購，需冷藏，當地食用。",
+    "placeIds": [],
+    "sourceUrls": [
+      "https://www.lawson.co.jp/sp/recommend/original/detail/1508813_2168.html"
+    ],
+    "convenienceStore": "Lawson"
+  },
+  {
+    "id": "lawson-premium-roll",
+    "name": "LAWSON Premium 鮮奶油蛋糕捲",
+    "type": "food",
+    "category": "冷藏甜點",
+    "priority": 3,
+    "image": "items/lawson-roll.png",
+    "imageCaption": "LAWSON 官方內容物照片；實際包裝與配方以現場為準。",
+    "notes": "プレミアムロールケーキ；依現場供應選購，需冷藏，當地食用。",
+    "placeIds": [],
+    "sourceUrls": [
+      "https://www.lawson.co.jp/sp/recommend/original/detail/1528735_2168.html"
+    ],
+    "convenienceStore": "Lawson"
+  },
+  {
+    "id": "lawson-mochipuyo-milk",
+    "name": "LAWSON もちぷよ 牛奶麻糬泡芙",
+    "type": "food",
+    "category": "冷藏甜點",
+    "priority": 3,
+    "image": "items/lawson-mochipuyo.png",
+    "imageCaption": "LAWSON 官方內容物照片；實際包裝與配方以現場為準。",
+    "notes": "もちぷよ（北海道産生クリーム入りミルククリーム）；依現場供應選購，需冷藏，當地食用。",
+    "placeIds": [],
+    "sourceUrls": [
+      "https://www.lawson.co.jp/sp/recommend/original/detail/1530060_2168.html"
+    ],
+    "convenienceStore": "Lawson"
+  },
+  {
+    "id": "kinokuniya-chili-shrimp-crackers",
+    "name": "紀ノ國屋 辣油蝦仙貝",
+    "type": "food",
+    "category": "零食",
+    "priority": 3,
+    "image": "items/kinokuniya-chili-shrimp.jpg",
+    "imageCaption": "紀ノ國屋官方夾鏈袋包裝照片。",
+    "notes": "ラー油えびせん；辣油、蒜香與蝦味的脆餅。Day 5 岩田屋本館 B1 順路備選，分店庫存到店確認，不另外跑一趟。",
+    "placeIds": [
+      "kinokuniya-iwataya"
+    ],
+    "sourceUrls": [
+      "https://www.super-kinokuniya.jp/c/002/018/1107-4960320031725"
+    ]
+  },
+  {
+    "id": "butler-butter-financier",
+    "name": "Butter Butler 奶油費南雪",
+    "type": "food",
+    "category": "伴手禮",
+    "priority": 3,
+    "image": "items/butler-financier.jpg",
+    "imageCaption": "Butter Butler 官方 4 個入盒裝照片；實際入數依現場選擇。",
+    "notes": "バターフィナンシェ；發酵奶油與蓋朗德鹽風味。回程福岡機場國際線出境後順路選購，不影響登機。",
+    "placeIds": [
+      "butler-fukuoka-airport"
+    ],
+    "sourceUrls": [
+      "https://sucreyshopping.jp/shop/g/gbb02101/"
+    ]
   }
 ]

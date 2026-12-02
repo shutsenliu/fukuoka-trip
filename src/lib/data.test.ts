@@ -63,10 +63,10 @@ describe('approved Hakata shopping plan', () => {
     const day1 = itinerary[0];
     const hankyu = day1.stops.find(stop => stop.id === 'day-1-hankyu-souvenirs')!;
     const station = day1.stops.find(stop => stop.id === 'day-1-station-souvenirs')!;
-    expect(itemsForStop(hankyu).map(item => item.id)).toEqual(['ivorish-financier','sugarbutter-amaou','amanberry-strawberry']);
-    expect(itemsForStop(station).map(item => item.id)).toEqual(['leclerc-caneles','hanafukudo-ichigo-langue','butterbee-honey-chocolat','fukusaya-castella','menbei-plain','hanafukudo-ichigo-millefeuille','itoking-hakata-pieou','itoking-fukuoka-ichigo-cookies','jiichiro-pudding','calbee-jagarico-mentaiko-gift','cheesetocake-cheesecake']);
+    expect(itemsForStop(hankyu).map(item => item.id)).toEqual(['ivorish-financier','sugarbutter-amaou','amanberry-strawberry','sugarbutter-sumibi-chocolat']);
+    expect(itemsForStop(station).map(item => item.id)).toEqual(['leclerc-caneles','hanafukudo-ichigo-langue','butterbee-honey-chocolat','fukusaya-castella','menbei-plain','hanafukudo-ichigo-millefeuille','itoking-hakata-pieou','itoking-fukuoka-ichigo-cookies','jiichiro-pudding','calbee-jagarico-mentaiko-gift','cheesetocake-cheesecake','imlily-hazelnut-butter']);
     const airport = itinerary[5].stops.find(stop => stop.id === 'day-6-stop-5')!;
-    expect(itemsForStop(airport).map(item => item.id)).toEqual(['tsukiji-chitose-tempura-senbei','chaoriya-gran-tea-crunch','chaoriya-hojicha-pie-sand']);
+    expect(itemsForStop(airport).map(item => item.id)).toEqual(['tsukiji-chitose-tempura-senbei','chaoriya-gran-tea-crunch','chaoriya-hojicha-pie-sand','butler-butter-financier']);
     expect(airport.notes).toContain('出境手續後');
     const tenjin = itinerary[4].stops.find(stop => stop.id === 'day-5-stop-7')!;
     expect(itemsForStop(tenjin).some(item => item.id === 'butterstates-amaou-butter-sand')).toBe(true);
