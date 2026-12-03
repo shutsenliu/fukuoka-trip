@@ -146,10 +146,10 @@ it('exchanges passes at Hakata after the bus and keeps Mojiko return flexible', 
   expect(passIndex).toBeGreaterThan(busIndex);
   expect(stops[passIndex].name).toContain('博多站');
   expect(stops[passIndex].detailMarkdown).toContain('門司港回程先不劃固定班次');
-  expect(stops[passIndex].detailMarkdown).toContain('09:00');
-  expect(stops[passIndex].detailMarkdown).toContain('Sonic 9 號');
-  expect(itinerary[1].stops[0].startTime).toBe('09:00');
-  expect(itinerary[1].stops[0].endTime).toBe('10:10');
+  expect(stops[passIndex].detailMarkdown).toContain('08:20');
+  expect(stops[passIndex].detailMarkdown).toContain('Sonic 7 號');
+  expect(itinerary[1].stops[0].startTime).toBe('08:20');
+  expect(itinerary[1].stops[0].endTime).toBe('09:40');
   expect(stops.find(s => s.id === 'day-1-stop-10')?.startTime).toBe('20:15');
 });
 
@@ -217,13 +217,13 @@ it('offers verified late Hakata shopping after the Day 2 return and Day 4 dinner
 });
 
 
-it('keeps the Sonic 9 transfer and lunch feasible and conceals the dinner reference separately', () => {
+it('keeps the Sonic 7 transfer and lunch feasible and conceals the dinner reference separately', () => {
   const day = itinerary[1];
   const train = day.stops[0];
-  expect(train.detailMarkdown).toContain('09:43');
-  expect(train.detailMarkdown).toContain('09:57');
+  expect(train.detailMarkdown).toContain('09:14');
+  expect(train.detailMarkdown).toContain('09:26');
   expect(train.detailMarkdown).toContain('兩段均可使用JR北九州3日券');
-  expect(day.stops.find(s => s.id === 'day-2-stop-4')?.startTime).toBe('11:30');
+  expect(day.stops.find(s => s.id === 'day-2-stop-4')?.startTime).toBe('11:15');
   const dinner = itinerary[4].stops.find(s => s.id === 'day-5-stop-14')!;
   expect(dinner.bookingReference).toBeTruthy();
   expect(dinner.detailMarkdown).not.toContain(dinner.bookingReference!);
