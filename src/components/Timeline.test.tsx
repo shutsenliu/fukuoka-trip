@@ -54,3 +54,12 @@ it('shows shared Hakata choices without fixed times and keeps day-specific check
   expect(article.querySelector('a.buy-link')?.getAttribute('href')).toContain('day=day-2');
   expect(article.querySelector('a.buy-link')?.getAttribute('href')).toContain('stop=day-1-station-souvenirs');
 });
+
+
+it('keeps the booking number collapsed within dinner details', () => {
+  const dinner = itinerary[4].stops.find(stop => stop.id === 'day-5-stop-14')!;
+  render(<MemoryRouter><Timeline day={{...itinerary[4],stops:[dinner]}}/></MemoryRouter>);
+  const concealed = screen.getByText('查看訂位編號').closest('details')!;
+  expect(concealed.open).toBe(false);
+  expect(concealed.textContent).toContain(dinner.bookingReference);
+});
