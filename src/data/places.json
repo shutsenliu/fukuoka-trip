@@ -938,5 +938,32 @@
     "sourceUrls": [
       "https://torimabushi.com/info"
     ]
+  },
+  {
+    "id": "shiokaze-mekari",
+    "name": "關門海峽めかり站（潮風號）",
+    "type": "attraction",
+    "area": "門司港",
+    "address": "北九州市門司區，関門海峡めかり駅",
+    "shortAddress": "和布刈神社步行約5～10分鐘",
+    "navigationDestination": "日本 福岡県北九州市門司区 関門海峡めかり駅",
+    "notes": "潮風號往九州鐵道紀念館站；成人單程¥500，不含JR Pass。",
+    "sourceUrls": [
+      "https://www.retro-line.net/jikoku/",
+      "https://www.retro-line.net/goriyou/"
+    ]
+  },
+  {
+    "id": "shiokaze-railway-museum",
+    "name": "九州鐵道紀念館站（潮風號）",
+    "type": "attraction",
+    "area": "門司港",
+    "address": "北九州市門司區，門司港レトロ観光線 九州鉄道記念館駅",
+    "shortAddress": "門司港懷舊區，鄰近JR門司港站",
+    "navigationDestination": "日本 福岡県北九州市門司区 門司港レトロ観光線 九州鉄道記念館駅",
+    "notes": "潮風號終點，出站後可直接逛懷舊區。",
+    "sourceUrls": [
+      "https://www.retro-line.net/jikoku/"
+    ]
   }
 ]

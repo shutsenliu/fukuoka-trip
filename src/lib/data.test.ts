@@ -148,8 +148,8 @@ it('exchanges passes at Hakata after the bus and keeps Mojiko return flexible', 
   expect(stops[passIndex].detailMarkdown).toContain('門司港回程先不劃固定班次');
   expect(stops[passIndex].detailMarkdown).toContain('08:20');
   expect(stops[passIndex].detailMarkdown).toContain('Sonic 7 號');
-  expect(itinerary[1].stops[0].startTime).toBe('08:20');
-  expect(itinerary[1].stops[0].endTime).toBe('09:40');
+  expect(itinerary[1].stops.find(s => s.id === 'day-2-stop-1')?.startTime).toBe('08:20');
+  expect(itinerary[1].stops.find(s => s.id === 'day-2-kokura-to-mojiko')?.endTime).toBe('09:40');
   expect(stops.find(s => s.id === 'day-1-stop-10')?.startTime).toBe('20:15');
 });
 
@@ -217,13 +217,18 @@ it('offers verified late Hakata shopping after the Day 2 return and Day 4 dinner
 });
 
 
-it('keeps the Sonic 7 transfer and lunch feasible and conceals the dinner reference separately', () => {
+it('keeps the corrected train connection and morning market, with the bus as fallback only', () => {
   const day = itinerary[1];
-  const train = day.stops[0];
+  const train = day.stops.find(s => s.id === 'day-2-stop-1')!;
+  const local = day.stops.find(s => s.id === 'day-2-kokura-to-mojiko')!;
   expect(train.detailMarkdown).toContain('09:14');
-  expect(train.detailMarkdown).toContain('09:26');
-  expect(train.detailMarkdown).toContain('兩段均可使用JR北九州3日券');
-  expect(day.stops.find(s => s.id === 'day-2-stop-4')?.startTime).toBe('11:15');
+  expect([local.startTime,local.endTime]).toEqual(['09:26','09:40']);
+  expect(local.detailMarkdown).toContain('可使用JR北九州3日券');
+  expect(day.stops.find(s => s.id === 'day-2-stop-4')?.startTime).toBe('10:20');
+  const sightseeing = day.stops.find(s => s.id === 'day-2-shiokaze')!;
+  expect([sightseeing.startTime,sightseeing.endTime]).toEqual(['14:20','14:30']);
+  expect(sightseeing.detailMarkdown).toContain('西鐵公車74號（備案）');
+  expect(day.stops.some(s => s.name.includes('公車'))).toBe(false);
   const dinner = itinerary[4].stops.find(s => s.id === 'day-5-stop-14')!;
   expect(dinner.bookingReference).toBeTruthy();
   expect(dinner.detailMarkdown).not.toContain(dinner.bookingReference!);
