@@ -48,3 +48,5 @@ This is a static travel companion with itinerary, places, and shopping/food goal
 - Tax-refund reference data belongs in src/data/taxRefund.json. Keep customs confirmation before baggage drop distinct from cash collection after immigration. Retailer/operator mappings are conditional references, not guaranteed all-branch participation; preserve those labels and do not invent cash eligibility.
 
 - Shared optional Hakata shopping/food stops belong in src/data/hakataOptions.json. Days 1–5 opt in with hakataOptions: true; lib/data.ts joins these into day.stops. An explicitly scheduled day-specific stop overrides the shared option with the same ID. Other optional stops remain collapsed without fixed times; keep item IDs and checklist links.
+
+- Before adding a user-requested shopping/food goal, verify it can be obtained along the current itinerary. If it is unavailable there or itinerary-area sales cannot be confirmed, explain this to the user and wait for explicit confirmation before adding it, including as a backup. Do not silently add an unverified product with only a disclaimer.

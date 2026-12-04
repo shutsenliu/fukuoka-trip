@@ -1982,21 +1982,6 @@
     ]
   },
   {
-    "id": "tokyobanana-brulee-tart",
-    "name": "東京香蕉 焦糖布蕾塔",
-    "type": "food",
-    "category": "伴手禮",
-    "priority": 3,
-    "image": "items/banana-brulee-8p.png",
-    "imageCaption": "東京香蕉官方 8 個入盒裝照片。",
-    "notes": "東京ばな奈「見ぃつけたっ」ブリュレタルト；指定 8 個入。福岡販售點尚未確認，列為看到再買的備選，不另安排繞路。",
-    "placeIds": [],
-    "sourceUrls": [
-      "https://www.tokyobanana.jp/products/banana_brulee.html"
-    ],
-    "size": "8 個入"
-  },
-  {
     "id": "lawson-godiva-melting-tart",
     "name": "LAWSON × GODIVA 熔心巧克力塔",
     "type": "food",
