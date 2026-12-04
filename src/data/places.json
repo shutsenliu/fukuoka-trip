@@ -782,21 +782,6 @@
     ]
   },
   {
-    "id": "matsukiyo-hakata-chikushi",
-    "name": "松本清 博多站筑紫口店",
-    "type": "shop",
-    "area": "博多",
-    "address": "福岡県福岡市博多区博多駅中央街5-21",
-    "shortAddress": "筑紫口，博多駅中央街 5-21",
-    "hours": "07:30–23:30",
-    "navigationDestination": "日本 福岡県福岡市博多区博多駅中央街5-21 マツモトキヨシ 博多駅筑紫口店",
-    "notes": "博多晚間藥妝備選；店舖與調劑時間不同。",
-    "sourceUrls": [
-      "https://en.matsumotokiyoshi.net/store/20805494",
-      "https://www.matsukiyococokara-online.com/map/?kid=20805494"
-    ]
-  },
-  {
     "id": "daikoku-hakata-chikushi",
     "name": "大國藥妝 博多站筑紫口店",
     "type": "shop",
@@ -805,24 +790,9 @@
     "shortAddress": "筑紫口，博多駅東 1-12-1",
     "hours": "09:05–23:20",
     "navigationDestination": "日本 福岡県福岡市博多区博多駅東1-12-1 ダイコクドラッグ 博多駅筑紫口店",
-    "notes": "博多晚間藥妝備選。",
+    "notes": "博多晚間藥妝選逛；比價、特價商品補貨。",
     "sourceUrls": [
       "https://daikokudrug.com/store/632/"
-    ]
-  },
-  {
-    "id": "cocokara-hakata-bus-b1",
-    "name": "Cocokara Fine 博多巴士總站 B1 店",
-    "type": "shop",
-    "area": "博多",
-    "address": "福岡県福岡市博多区博多駅中央街2-1 博多バスターミナルB1F",
-    "shortAddress": "博多口，巴士總站 B1",
-    "hours": "店舖 09:30–23:00；調劑另計",
-    "navigationDestination": "日本 福岡県福岡市博多区博多駅中央街2-1 博多バスターミナルB1 ココカラファイン",
-    "notes": "博多晚間藥妝備選；不是 2F 分店，購物時間依店舖時段。",
-    "sourceUrls": [
-      "https://www.h-bt.jp/floor/shop51.html",
-      "https://www.h-bt.jp/access/"
     ]
   },
   {
@@ -964,6 +934,34 @@
     "notes": "潮風號終點，出站後可直接逛懷舊區。",
     "sourceUrls": [
       "https://www.retro-line.net/jikoku/"
+    ]
+  },
+  {
+    "id": "sugi-hakata-chikushi",
+    "name": "SUGI 杉藥局 博多站筑紫口店",
+    "type": "shop",
+    "area": "博多",
+    "address": "福岡県福岡市博多区博多駅中央街5-11 第13泰平ビル1階",
+    "shortAddress": "筑紫口，中央街5-11、1F",
+    "hours": "00:00–23:59（官方各日標示）",
+    "navigationDestination": "日本 福岡県福岡市博多区博多駅中央街5-11 第13泰平ビル1階 スギドラッグ 博多駅筑紫口店",
+    "notes": "博多晚間藥妝選逛，優先採買；不保證所有商品最低價。",
+    "sourceUrls": [
+      "https://www.sugi-net.jp/stores/2349"
+    ]
+  },
+  {
+    "id": "drug-eleven-tenjin-kego",
+    "name": "DRUG ELEVEN 天神警固店",
+    "type": "shop",
+    "area": "天神",
+    "address": "福岡県福岡市中央区天神2丁目2-14",
+    "shortAddress": "天神2-2-14",
+    "hours": "10:00–23:00",
+    "navigationDestination": "日本 福岡県福岡市中央区天神2丁目2-14 ドラッグイレブン 天神警固店",
+    "notes": "Day 5 藥妝比價備案；不需與SUGI都逛完。",
+    "sourceUrls": [
+      "https://shop.tsuruha-g.com/4720"
     ]
   }
 ]

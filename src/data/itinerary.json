@@ -417,12 +417,11 @@
         ],
         "placeIds": [
           "yodobashi-hakata",
-          "matsukiyo-hakata-chikushi",
+          "sugi-hakata-chikushi",
           "daikoku-hakata-chikushi",
-          "cocokara-hakata-bus-b1",
           "xmas-hakata"
         ],
-        "detailMarkdown": "* **博多站前聖誕市集**：博多口廣場，**至 23:00（最後點餐22:45）**；11/7～12/25。\n* **伴手禮**：博多阪急 B1、Ming／DEITOS；先看店家是否仍營業。去阪急購物先領 Guest Coupon，食品不適用。\n* **筑紫口藥妝**：松本清 **07:30～23:30**（中央街 5-21）、大國 **09:05～23:20**（駅東 1-12-1）。\n* **博多口藥妝**：Cocokara Fine **巴士總站 B1**，店舖 **09:30～23:00**。\n* **Yodobashi 博多**：筑紫口、中央街 6-12，找 CIO／Anker 等電子用品；按當日營業時間選逛。\n* 約19:30回博多；伴手禮先看關店時間，晚一點可選藥妝／電器或市集；不為購物提早離開門司港。"
+        "detailMarkdown": "* **博多站前聖誕市集**：博多口廣場，**至 23:00（最後點餐22:45）**；11/7～12/25。\n* **伴手禮**：博多阪急 B1、Ming／DEITOS；先看店家是否仍營業。去阪急購物先領 Guest Coupon，食品不適用。\n* **SUGI 杉藥局博多站筑紫口店**：主要採買；中央街5-11、第13泰平大樓1F，官方列00:00～23:59。\n* **大國藥妝博多站筑紫口店**：比價、特價商品補買；博多駅東1-12-1，09:05～23:20。\n* **Yodobashi 博多**：筑紫口、中央街 6-12，找 CIO／Anker 等電子用品；按當日營業時間選逛。\n* 約19:30回博多；伴手禮先看關店時間，晚一點可選藥妝／電器或市集；不為購物提早離開門司港。\n* 藥妝僅為備案，累了直接回飯店；不必每間都逛。"
       },
       {
         "id": "day-2-return-hotel",
@@ -722,11 +721,10 @@
         ],
         "placeIds": [
           "yodobashi-hakata",
-          "matsukiyo-hakata-chikushi",
-          "daikoku-hakata-chikushi",
-          "cocokara-hakata-bus-b1"
+          "sugi-hakata-chikushi",
+          "daikoku-hakata-chikushi"
         ],
-        "detailMarkdown": "* **Yodobashi 博多**：筑紫口、中央街6-12，電子用品。\n* **松本清筑紫口店**：中央街5-21，至23:30；**大國筑紫口店**：駅東1-12-1，至23:20。\n* **Cocokara Fine 巴士總站 B1**：至23:00。選一區逛，累了提前回飯店。"
+        "detailMarkdown": "* **Yodobashi 博多**：筑紫口、中央街6-12，電子用品。\n* **SUGI 杉藥局博多站筑紫口店**：主要採買；中央街5-11、第13泰平大樓1F，官方列00:00～23:59。\n* **大國藥妝博多站筑紫口店**：比價、特價商品補買；博多駅東1-12-1，09:05～23:20。\n* Yodobashi或藥妝選逛，累了可直接回飯店。"
       },
       {
         "id": "day-4-return-hotel",
@@ -927,12 +925,13 @@
         "id": "day-5-sugi",
         "startTime": "20:20",
         "endTime": "21:30",
-        "name": "天神聖誕市集或 SUGI 藥妝（二選一）",
+        "name": "天神聖誕市集或藥妝購物（二選一）",
         "type": "購物",
         "notes": "",
-        "detailMarkdown": "* **方案A：SUGI藥妝 → 有時間再逛唐吉訶德**。餐廳步行約20～25分鐘到SUGI天神1丁目店（天神1-13-6，至23:00）；本段含移動。\n* **方案B：聖誕市集選一處**：天神市役所西側廣場（至23:00）、天神中央公園（至22:00）、大名Garden City（至22:00）。\n* 依體力二選一，不強求市集、藥妝全完成。",
+        "detailMarkdown": "* **方案A：藥妝購物**，本段含移動；餐廳步行約20～25分鐘到SUGI天神1丁目店。\n* **SUGI 天神1丁目店**：主要採買；天神1-13-6、西鐵天神大樓1F，至23:00。\n* **DRUG ELEVEN 天神警固店**：比價備案；天神2-2-14，10:00～23:00，不必兩間都逛。\n* **方案B：聖誕市集選一處**：天神市役所西側廣場（至23:00）、天神中央公園（至22:00）、大名Garden City（至22:00）。\n* 市集或藥妝二選一；有時間再到唐吉訶德補缺貨、零食。",
         "placeIds": [
           "sugi-tenjin-1chome",
+          "drug-eleven-tenjin-kego",
           "xmas-tenjin",
           "xmas-central-park",
           "xmas-daimyo"
@@ -969,7 +968,7 @@
         "optional": true
       }
     ],
-    "remindersMarkdown": "* 上午Nintendo → 天神PARCO → 喜水丸午餐；麵包燈仍是MoMA必買。\n* **13:45～16:30 mina主購物**；HOKA、Honeys、UPTOWN與其他百貨有時間才選逛。\n* FULL FULL／Pain Stock現場購買，二選一。\n* **18:00大名へて（弐），2人，已訂位**；訂位編號點開查看。\n* 晚餐後 **SUGI藥妝或聖誕市集二選一**；唐吉訶德有時間再逛。",
+    "remindersMarkdown": "* 上午Nintendo → 天神PARCO → 喜水丸午餐；麵包燈仍是MoMA必買。\n* **13:45～16:30 mina主購物**；HOKA、Honeys、UPTOWN與其他百貨有時間才選逛。\n* FULL FULL／Pain Stock現場購買，二選一。\n* **18:00大名へて（弐），2人，已訂位**；訂位編號點開查看。\n* 晚餐後 **藥妝購物或聖誕市集二選一**；唐吉訶德有時間再逛。",
     "hakataOptions": true
   },
   {

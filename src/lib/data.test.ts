@@ -209,9 +209,9 @@ it('offers verified late Hakata shopping after the Day 2 return and Day 4 dinner
   for (const index of [1,3]) {
     const day = itinerary[index];
     const evening = day.stops.find(s => s.id === `day-${day.day}-evening-shopping`)!;
-    expect(evening.placeIds).toEqual(expect.arrayContaining(['yodobashi-hakata','matsukiyo-hakata-chikushi','daikoku-hakata-chikushi','cocokara-hakata-bus-b1']));
-    expect(evening.detailMarkdown).toContain('巴士總站 B1');
-    expect(evening.detailMarkdown).toContain('23:30');
+    expect(evening.placeIds).toEqual(expect.arrayContaining(['yodobashi-hakata','sugi-hakata-chikushi','daikoku-hakata-chikushi']));
+    expect(evening.detailMarkdown).toContain('5-11');
+    expect(evening.detailMarkdown).not.toMatch(/松本清|Cocokara/);
   }
   expect(itinerary[4].stops.find(s => s.id === 'day-5-lunch-flexible')?.name).toContain('喜水丸天神店');
 });
