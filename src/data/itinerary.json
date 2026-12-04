@@ -966,6 +966,17 @@
         "notes": "博多站前麵包／甜甜圈；其他經過的空檔再選。",
         "detailMarkdown": "* 麵包／甜甜圈備選，博多站附近有空再買；不影響上午 PARCO。",
         "optional": true
+      },
+      {
+        "id": "day-5-blue-bottle",
+        "startTime": "13:45",
+        "endTime": "16:30",
+        "name": "藍瓶咖啡 福岡天神店（選去）",
+        "type": "美食",
+        "notes": "",
+        "placeId": "blue-bottle-fukuoka-tenjin",
+        "optional": true,
+        "detailMarkdown": "* **警固神社社務所大樓1F**：天神2-2-20，08:00～20:00。\n* 白天天神購物期間有空再去，不另占固定時段。"
       }
     ],
     "remindersMarkdown": "* 上午Nintendo → 天神PARCO → 喜水丸午餐；麵包燈仍是MoMA必買。\n* **13:45～16:30 mina主購物**；HOKA、Honeys、UPTOWN與其他百貨有時間才選逛。\n* FULL FULL／Pain Stock現場購買，二選一。\n* **18:00大名へて（弐），2人，已訂位**；訂位編號點開查看。\n* 晚餐後 **藥妝購物或聖誕市集二選一**；唐吉訶德有時間再逛。",

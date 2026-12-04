@@ -963,5 +963,20 @@
     "sourceUrls": [
       "https://shop.tsuruha-g.com/4720"
     ]
+  },
+  {
+    "id": "blue-bottle-fukuoka-tenjin",
+    "name": "Blue Bottle Coffee 藍瓶咖啡 福岡天神店",
+    "type": "restaurant",
+    "area": "天神",
+    "address": "福岡県福岡市中央区天神2-2-20 警固神社 社務所ビル1階",
+    "shortAddress": "警固神社社務所大樓1F，天神2-2-20",
+    "hours": "08:00–20:00",
+    "navigationDestination": "日本 福岡県福岡市中央区天神2-2-20 警固神社 社務所ビル1階 ブルーボトルコーヒー 福岡天神カフェ",
+    "notes": "Day 5 白天咖啡休息選項，不另排固定時段。",
+    "sourceUrls": [
+      "https://store.bluebottlecoffee.jp/pages/cafes",
+      "https://store.bluebottlecoffee.jp/pages/fukuoka_tenjin"
+    ]
   }
 ]
