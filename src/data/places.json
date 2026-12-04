@@ -456,9 +456,10 @@
     "shortAddress": "博多站 1F・マイング",
     "hours": "9:00–21:00（依館方）",
     "navigationDestination": "日本 福岡県福岡市博多区博多駅中央街1-1 博多駅マイング 福太郎",
-    "notes": "館方確認販售めんべい原味；盒裝與庫存依現場。",
+    "notes": "福太郎直營店；12/15明太子仙貝不同口味的主要採買地點，口味與庫存依現場。",
     "sourceUrls": [
-      "https://www.ming.or.jp/floorguide/shop33.html"
+      "https://www.ming.or.jp/floorguide/shop33.html",
+      "https://www.fukutaro.co.jp/shop_information/"
     ]
   },
   {
@@ -977,6 +978,19 @@
     "sourceUrls": [
       "https://store.bluebottlecoffee.jp/pages/cafes",
       "https://store.bluebottlecoffee.jp/pages/fukuoka_tenjin"
+    ]
+  },
+  {
+    "id": "fukutaro-dazaifu",
+    "name": "福太郎 太宰府店",
+    "type": "shop",
+    "area": "太宰府",
+    "address": "福岡県太宰府市宰府1-14-28",
+    "shortAddress": "表參道，宰府1-14-28",
+    "navigationDestination": "日本 福岡県太宰府市宰府1-14-28 福太郎 太宰府店",
+    "notes": "12/15表參道順路購買明太子仙貝（めんべい）。",
+    "sourceUrls": [
+      "https://www.fukutaro.co.jp/shop_information/"
     ]
   }
 ]

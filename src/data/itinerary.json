@@ -646,9 +646,10 @@
         "notes": "",
         "placeIds": [
           "dazaifu-tenzan-pudding",
-          "dazaifu-yasutake"
+          "dazaifu-yasutake",
+          "fukutaro-dazaifu"
         ],
-        "detailMarkdown": "* 沿表參道往車站走；天山布丁、安武／かさの家梅枝餅擇喜歡的買。\n* 星巴克拍照；茶和々（宰府 1-14-27）抹茶冰淇淋可放最後。\n* **ふくや明太子玉子燒（明太だし巻き）**：宰府3-2-47，照片參考價¥400，小吃選項。"
+        "detailMarkdown": "* 沿表參道往車站走；天山布丁、安武／かさの家梅枝餅擇喜歡的買。\n* 星巴克拍照；茶和々（宰府 1-14-27）抹茶冰淇淋可放最後。\n* **ふくや明太子玉子燒（明太だし巻き）**：宰府3-2-47，照片參考價¥400，小吃選項。\n* **福太郎太宰府店**：宰府1-14-28，順路購買明太子仙貝（めんべい）。"
       },
       {
         "id": "day-4-stop-6",
@@ -703,7 +704,7 @@
           "cheesetocake-hakata",
           "imlily-hakata"
         ],
-        "detailMarkdown": "* 博多站內MING／DEITOS挑清單伴手禮，先逛較早關店的櫃位。\n* 各店關門時間不同，依現場營業選購。"
+        "detailMarkdown": "* 博多站內MING／DEITOS挑清單伴手禮，先逛較早關店的櫃位。\n* 各店關門時間不同，依現場營業選購。\n* **福太郎博多MING直營店**：博多站1F、中央街1-1；明太子仙貝不同口味的主要採買地點，口味依現場供應。"
       },
       {
         "id": "day-4-evening-shopping",
@@ -1067,7 +1068,7 @@
             "destination": "日本 福岡空港 国際線ターミナル"
           }
         ],
-        "detailMarkdown": "* **國際線出境手續後**：築地ちとせ天婦羅仙貝、Butter Butler 奶油費南雪；THE MATCHA TOKYO 茶飲。\n* CHAORI-YA 抹茶／焙茶脆餅、焙茶奶油夾心酥：僅確認 10 月出店，12 月供應待確認。\n* 先確認登機門與登機時間；不繞國內線。",
+        "detailMarkdown": "* **國際線出境手續後**：築地ちとせ天婦羅仙貝、Butter Butler 奶油費南雪；THE MATCHA TOKYO 茶飲。\n* CHAORI-YA 抹茶／焙茶脆餅、焙茶奶油夾心酥：僅確認 10 月出店，12 月供應待確認。\n* 先確認登機門與登機時間；不繞國內線。\n* **明太子仙貝僅作補貨備案**：國際線免稅店不保證有特殊口味，主要採買於12/15博多MING完成。",
         "placeIds": [
           "fukuoka-international-duty-free",
           "butler-fukuoka-airport"
