@@ -63,3 +63,12 @@ it('keeps the booking number collapsed within dinner details', () => {
   expect(concealed.open).toBe(false);
   expect(concealed.textContent).toContain(dinner.bookingReference);
 });
+
+
+it('shows a flexible dinner without the previous fixed clock', () => {
+  const dinner = itinerary[0].stops.find(s => s.id === 'day-1-stop-10')!;
+  const {container} = render(<MemoryRouter><Timeline day={{...itinerary[0],stops:[dinner]}}/></MemoryRouter>);
+  expect(container.querySelector('.time')?.textContent).toBe('彈性');
+  expect(container.textContent).not.toContain('20:15');
+  expect(container.textContent).toContain('便利商店');
+});

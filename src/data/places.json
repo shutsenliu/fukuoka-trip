@@ -90,7 +90,7 @@
     "name": "FULL FULL 天神店",
     "area": "天神",
     "address": "福岡市中央區天神（出發前確認門牌）",
-    "notes": "Day 5 與 Pain Stock 二選一；選本店時按既有訂單17:00取貨。",
+    "notes": "Day 5 與Pain Stock二選一，現場購買明太子法國麵包。",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=FULL%20FULL%20%E5%A4%A9%E7%A5%9E%E5%BA%97",
     "type": "restaurant",
     "mapQuery": "日本 福岡県福岡市中央区 フルフル 天神パン工房"
@@ -674,7 +674,7 @@
     "shortAddress": "福岡三越 B2F",
     "hours": "10:00–20:00（依百貨公告）",
     "navigationDestination": "日本 福岡県福岡市中央区天神2-1-1 福岡三越 地下2階 Brick bake bakers",
-    "notes": "現烤費南雪。Day 5 福岡三越備選，有餘裕再去、不一定要買，不影響主要購物或 17:00 取麵包、18:00 晚餐；品項與庫存以現場為準。",
+    "notes": "現烤費南雪。Day 5 福岡三越備選，有餘裕再去、不一定要買，不影響主要購物與18:00晚餐；品項與庫存以現場為準。",
     "sourceUrls": [
       "https://www.iwataya-mitsukoshi.mistore.jp/iwataya/shops/foods/foods/shopnews_list/shopnews0285.html",
       "https://www.ec-corp.jp/info/Ru9CNxyM"
@@ -733,7 +733,7 @@
     "shortAddress": "岩田屋本館 B1 食品樓層",
     "hours": "10:00–20:00（依館方公告）",
     "navigationDestination": "日本 福岡県福岡市中央区天神2-5-35 岩田屋本店 本館地下1階 紀ノ国屋",
-    "notes": "Day 5 天神彈性逛街備選；辣油蝦仙貝當日庫存到店確認，不影響 17:00 麵包取貨。",
+    "notes": "Day 5 天神彈性逛街備選；辣油蝦仙貝當日庫存到店確認，不影響後續行程。",
     "sourceUrls": [
       "https://www.e-kinokuniya.com/store/department/iwataya-honten"
     ]
@@ -934,7 +934,7 @@
     "shortAddress": "住吉 2-16-42，1F",
     "hours": "10:00–22:00，最後點餐21:00；12/31～1/3休",
     "navigationDestination": "日本 福岡県福岡市博多区住吉2-16-42 ベルコルティーレ1階 とりまぶし 博多本店",
-    "notes": "Day 4 晚餐；現址為住吉，非舊中洲店址。",
+    "notes": "已從Day 4行程移除。",
     "sourceUrls": [
       "https://torimabushi.com/info"
     ]

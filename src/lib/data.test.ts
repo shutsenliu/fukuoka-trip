@@ -129,7 +129,7 @@ it('keeps the revised dinners and Yufuin return independent of dinner reservatio
   expect(canal.startTime).toBe('16:45');
   expect(canal.endTime < kawa.startTime).toBe(true);
   expect(first.stops.find(s => s.id === 'day-1-stop-7')?.detailMarkdown).toContain('直接逛運河城');
-  expect(third.stops.find(s => s.id === 'day-3-stop-4')?.startTime).toBe('16:30');
+  expect(third.stops.find(s => s.id === 'day-3-stop-4')?.startTime).toBe('15:40');
   const train = third.stops.find(s => s.id === 'day-3-stop-5')!;
   expect([train.startTime, train.endTime]).toEqual(['17:17','19:27']);
   const dinner = third.stops.find(s => s.id === 'day-3-stop-6')!;
@@ -153,7 +153,7 @@ it('exchanges passes at Hakata after the bus and keeps Mojiko return flexible', 
   expect(stops.find(s => s.id === 'day-1-stop-10')?.startTime).toBe('20:15');
 });
 
-it('schedules Day 5 Nintendo once, moves clothing to mina and keeps pickup and dinner', () => {
+it('schedules Day 5 Nintendo once, prioritizes mina with walk-in bakeries and keeps dinner', () => {
   const stops = itinerary[4].stops;
   const nintendo = stops.filter(s => s.id === 'day-5-nintendo');
   expect(nintendo).toHaveLength(1);
@@ -232,4 +232,30 @@ it('keeps the corrected train connection and morning market, with the bus as fal
   const dinner = itinerary[4].stops.find(s => s.id === 'day-5-stop-14')!;
   expect(dinner.bookingReference).toBeTruthy();
   expect(dinner.detailMarkdown).not.toContain(dinner.bookingReference!);
+});
+
+
+it('applies the five-day revision while retaining tickets and hiding flexible dinner clocks', () => {
+  const kawaya = itinerary[0].stops.find(s => s.id === 'day-1-stop-10')!;
+  expect(kawaya.flexibleTime).toBe(true);
+  expect(kawaya.detailMarkdown).toContain('便利商店');
+  const yufuin = itinerary[2].stops;
+  const lake = yufuin.find(s => s.id === 'day-3-stop-4')!;
+  expect([lake.startTime,lake.endTime]).toEqual(['15:40','16:15']);
+  const wait = yufuin.find(s => s.id === 'day-3-station-rest')!;
+  expect([wait.startTime,wait.endTime]).toEqual(['16:55','17:17']);
+  const marketDinner = itinerary[3].stops.find(s => s.id === 'day-4-stop-7')!;
+  expect(marketDinner.placeId).toBe('xmas-hakata');
+  expect(JSON.stringify(itinerary[3])).not.toContain('torimabushi');
+  const shopping = itinerary[4].stops;
+  expect(shopping.find(s => s.id === 'day-5-moma')?.endTime).toBe('13:45');
+  expect(shopping.some(s => s.id === 'day-5-stop-6')).toBe(false);
+  const mina = shopping.find(s => s.id === 'day-5-stop-7')!;
+  expect([mina.startTime,mina.endTime]).toEqual(['13:45','16:30']);
+  expect(JSON.stringify(itinerary[4])).not.toMatch(/已預訂|既有訂單|取貨/);
+  expect(shopping.find(s => s.id === 'day-5-sugi')?.name).toContain('二選一');
+  const breakfast = itinerary[5].stops.find(s => s.id === 'day-6-stop-2')!;
+  expect(breakfast.endTime).toBe('08:15');
+  expect(breakfast.detailMarkdown).toContain('直接跳過');
+  expect(itinerary[5].stops.find(s => s.id === 'day-6-stop-3')?.startTime).toBe('08:40');
 });

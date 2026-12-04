@@ -15,7 +15,7 @@ export function Timeline({ day }: { day: TripDay }) {
     const places = placeIdsForStop(stop).flatMap(id => { const place = placesById.get(id); return place ? [place] : []; });
     const navigation = stopDirectionsUrl(stop,places);
     return <article className="timeline-row" key={`${day.id}-${stop.id}`}>
-      <div className="time">{stop.optional ? <strong>路過</strong> : <><strong>{stop.startTime}</strong><span>{stop.endTime}</span></>}</div>
+      <div className="time">{stop.optional ? <strong>路過</strong> : stop.flexibleTime ? <strong>彈性</strong> : <><strong>{stop.startTime}</strong><span>{stop.endTime}</span></>}</div>
       <div className={`card p-4 flex-1 min-w-0 ${items.length ? 'shopping-stop' : ''}`}>
         {!!items.length && <span className="eyebrow goal-eyebrow"><EggMark/>這站有心願</span>}
         <h3 className="text-lg font-semibold mt-1">{stop.name}</h3>
