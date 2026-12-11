@@ -145,7 +145,7 @@ it('exchanges passes at Hakata after the bus and keeps Mojiko return flexible', 
   const passIndex = stops.findIndex(s => s.id === 'day-1-stop-2');
   expect(passIndex).toBeGreaterThan(busIndex);
   expect(stops[passIndex].name).toContain('博多站');
-  expect(stops[passIndex].detailMarkdown).toContain('門司港回程先不劃固定班次');
+  expect(stops[passIndex].detailMarkdown).toContain('12/13 回程 Sonic 48號');
   expect(stops[passIndex].detailMarkdown).toContain('08:20');
   expect(stops[passIndex].detailMarkdown).toContain('Sonic 7 號');
   expect(itinerary[1].stops.find(s => s.id === 'day-2-stop-1')?.startTime).toBe('08:20');
