@@ -90,6 +90,18 @@
         "https://www.ssp.co.jp/product/detail/stac/",
         "https://www.ssp.co.jp/stac/products/stac-granules/"
       ]
+    },
+    {
+      "id": "kakkonto-without-kikyo",
+      "name": "葛根湯（不含桔梗）",
+      "image": "items/placeholder.svg",
+      "imageCaption": "品牌與包裝規格未指定。",
+      "size": "規格未指定",
+      "notes": "選葛根湯單方，不選葛根湯加桔梗或新エスタック顆粒；一般葛根湯由葛根、麻黃、大棗、桂皮、芍藥、甘草、生薑組成。",
+      "placeIds": [],
+      "sourceUrls": [
+        "https://www.kracie.co.jp/ph/k-therapy/prescription/kakkonto.html"
+      ]
     }
   ],
   "orders": [
@@ -108,11 +120,11 @@
       "notes": ""
     },
     {
-      "id": "chi-shin-estac-granules-36",
+      "id": "chi-kakkonto-without-kikyo",
       "personId": "chi",
-      "itemId": "shin-estac-granules-36",
+      "itemId": "kakkonto-without-kikyo",
       "quantity": 2,
-      "notes": "36 包／盒，共 2 盒。"
+      "notes": "不含桔梗的葛根湯，共2盒；品牌、每盒包數未指定。"
     },
     {
       "id": "chi-smile-contact-moist-mild-12",
