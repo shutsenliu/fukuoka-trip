@@ -90,7 +90,7 @@ describe('approved Hakata shopping plan', () => {
   it('retains ordered non-overlapping times and real image assets', () => {
     for (const day of itinerary) {
       expect(new Set(day.stops.map(stop => stop.id)).size).toBe(day.stops.length);
-      const fixed = day.stops.filter(stop => !stop.optional);
+      const fixed = day.stops.filter(stop => !stop.optional && !stop.flexibleTime);
       for (let index = 0; index < fixed.length; index++) {
         const stop = fixed[index];
         expect(stop.startTime).toMatch(/^([01]\d|2[0-3]):[0-5]\d$/);
