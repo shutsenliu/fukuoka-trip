@@ -89,3 +89,33 @@ it('keeps drugstore items out of shopping and preserves completion when switchin
   fireEvent.click(screen.getByRole('button',{name:'💊 藥妝'}));
   expect((screen.getByRole('checkbox') as HTMLInputElement).checked).toBe(true);
 });
+
+
+it('searches normalized keywords with existing scope and completion filters and clears only the query', () => {
+  render(<MemoryRouter initialEntries={['/items?day=day-5&stop=day-5-stop-7&q=ＨＯＫＡ%20點心']}><ChecklistPage days={itinerary}/></MemoryRouter>);
+  const search = screen.getByRole('searchbox', {name:'關鍵字搜尋'});
+  expect(screen.getByText('測試小吃')).toBeTruthy();
+  expect(screen.queryByText('測試購物')).toBeNull();
+  expect(screen.getByText('1 項未完成 · 共 1 項')).toBeTruthy();
+  fireEvent.click(screen.getByRole('checkbox'));
+  fireEvent.click(screen.getByRole('button',{name:'未完成'}));
+  expect(screen.queryByText('測試小吃')).toBeNull();
+  expect(screen.getByText('找不到符合關鍵字與篩選條件的項目，請更換關鍵字或清除搜尋。')).toBeTruthy();
+  fireEvent.click(screen.getByRole('button',{name:'清除搜尋'}));
+  expect((search as HTMLInputElement).value).toBe('');
+  expect((screen.getByLabelText('日期') as HTMLSelectElement).value).toBe('day-5');
+  expect((screen.getByLabelText('站點') as HTMLSelectElement).value).toBe('day-5-stop-7');
+  expect(screen.getByText('測試購物')).toBeTruthy();
+  expect(screen.queryByText('測試小吃')).toBeNull();
+  fireEvent.change(search,{target:{value:'不存在的商品'}});
+  expect(screen.queryByRole('article')).toBeNull();
+});
+
+it('keeps keyword search when switching to drugstore and matches product descriptions', () => {
+  render(<MemoryRouter initialEntries={['/items?q=藥妝']}><ChecklistPage days={itinerary}/></MemoryRouter>);
+  fireEvent.click(screen.getByRole('button',{name:'💊 藥妝'}));
+  expect((screen.getByRole('searchbox') as HTMLInputElement).value).toBe('藥妝');
+  expect(screen.getByText('測試藥妝')).toBeTruthy();
+  fireEvent.change(screen.getByRole('searchbox'),{target:{value:'  保養品  '}});
+  expect(screen.getByText('測試藥妝')).toBeTruthy();
+});

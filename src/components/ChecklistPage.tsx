@@ -2,7 +2,7 @@ import { Link, useSearchParams } from 'react-router-dom';
 import type { TripDay } from '../types';
 import { itemLabels } from '../lib/itemLabels';
 import type { ItemType } from '../types';
-import { itemsForStop, items } from '../lib/data';
+import { itemsForStop, items, placesById } from '../lib/data';
 import { useCompletedItems } from '../hooks/useCompletedItems';
 import { DoodleIcon } from './DoodleIcon';
 import { ItemCard } from './ItemCard';
@@ -23,7 +23,19 @@ export function ChecklistPage({ days }: { days: TripDay[] }) {
   const scopedItems = drugstore ? items.filter(item => item.shoppingGroup === 'drugstore') : protein ? items.filter(item => item.comparisonId) : convenience ? items.filter(item => item.convenienceStore) : selectedStop ? itemsForStop(selectedStop) : selectedDay ? items.filter(item => selectedDay.stops.some(stop => itemsForStop(stop).some(product => product.id === item.id))) : items;
   const categoryItems = scopedItems.filter(item => (type === 'all' || item.type === type) && (independent || type !== 'shopping' || item.shoppingGroup !== 'drugstore'));
   const invalidSelection = (dayId !== 'all' && !selectedDay) || (stopId !== 'all' && !selectedStop);
-  const filtered = invalidSelection ? [] : categoryItems.filter(item => (status === 'all' || (status === 'completed' ? isCompleted(item.id) : !isCompleted(item.id))));
+  const query = params.get('q') ?? '';
+  const normalize = (value: string) => value.normalize('NFKC').toLocaleLowerCase();
+  const keywords = normalize(query).trim().split(/\s+/).filter(Boolean);
+  const searchedItems = categoryItems.filter(item => {
+    const text = normalize([item.name, item.category, item.notes, item.size, item.color, item.convenienceStore, ...item.placeIds.map(id => placesById.get(id)?.name)].filter(Boolean).join(' '));
+    return keywords.every(keyword => text.includes(keyword));
+  });
+  function search(value: string) {
+    const next = new URLSearchParams(params);
+    if (value) next.set('q', value); else next.delete('q');
+    setParams(next, { replace: true });
+  }
+  const filtered = invalidSelection ? [] : searchedItems.filter(item => (status === 'all' || (status === 'completed' ? isCompleted(item.id) : !isCompleted(item.id))));
   function update(key: string, value: string) {
     const next = new URLSearchParams(params);
     if (value === 'all') next.delete(key); else next.set(key, value);
@@ -32,8 +44,9 @@ export function ChecklistPage({ days }: { days: TripDay[] }) {
     setParams(next);
   }
   return <>
-    <div className="shopping-heading"><h1 className="sr-only">清單</h1><p className="muted">{invalidSelection ? '請重新選擇日期與站點' : `${categoryItems.filter(item => !isCompleted(item.id)).length} 項未完成 · 共 ${categoryItems.length} 項`}</p></div>
+    <div className="shopping-heading"><h1 className="sr-only">清單</h1><p className="muted">{invalidSelection ? '請重新選擇日期與站點' : `${searchedItems.filter(item => !isCompleted(item.id)).length} 項未完成 · 共 ${searchedItems.length} 項`}</p></div>
     <section className="card shopping-filters" aria-label="清單篩選">
+      <div className="shopping-search"><label htmlFor="checklist-search">關鍵字搜尋</label><div className="coupon-search-input"><input id="checklist-search" type="search" placeholder="搜尋商品、品牌、店家或說明" value={query} onChange={event => search(event.target.value)}/>{query && <button className="button secondary" onClick={() => search('')}>清除搜尋</button>}</div></div>
       <div className="shopping-selects">
         <label>日期<select value={dayId} disabled={independent} onChange={event => update('day', event.target.value)}><option value="all">全部日期</option>{days.map(day => <option key={day.id} value={day.id}>Day {day.day} · {day.date.slice(5).replace('-', '/')}</option>)}</select></label>
         <label>站點<select value={stopId} disabled={!selectedDay} onChange={event => update('stop', event.target.value)}><option value="all">{selectedDay ? '當天所有站點' : '先選日期'}</option>{goalStops.map(stop => <option key={stop.id} value={stop.id}>{stop.optional ? '路過選項' : stop.startTime} · {stop.name}</option>)}</select></label>
@@ -46,7 +59,7 @@ export function ChecklistPage({ days }: { days: TripDay[] }) {
     {protein && <p className="shopping-context">🥤 乳清 · 比價與入手標準，現場比較後擇一購買。</p>}
     {selectedStop && <p className="shopping-context">Day {selectedDay?.day} · {selectedStop.startTime} · {selectedStop.name}</p>}
     <div className="product-grid">{filtered.map(item => <ItemCard key={item.id} item={item}/>)}</div>
-    {!filtered.length && <p className="card p-8">{drugstore && !scopedItems.length ? '藥妝清單還是空白，提供商品圖片或名稱後，就會加入這裡。' : !items.length ? '清單還是空白，提供圖片或指定想買、想吃的內容後，就會加入這裡。' : selectedDay && !scopedItems.length ? '這一天尚未加入想買或想吃的項目。' : '目前沒有符合條件的項目，換個日期、站點或篩選看看。'}</p>}
+    {!filtered.length && <p className="card p-8">{drugstore && !scopedItems.length ? '藥妝清單還是空白，提供商品圖片或名稱後，就會加入這裡。' : !items.length ? '清單還是空白，提供圖片或指定想買、想吃的內容後，就會加入這裡。' : selectedDay && !scopedItems.length ? '這一天尚未加入想買或想吃的項目。' : query.trim() ? '找不到符合關鍵字與篩選條件的項目，請更換關鍵字或清除搜尋。' : '目前沒有符合條件的項目，換個日期、站點或篩選看看。'}</p>}
 
     <p className="muted my-6">完成記錄只保存在此瀏覽器，不會同步到其他裝置。清除瀏覽器資料也會清除記錄。</p><button className="button secondary" onClick={() => { if (window.confirm('清除所有完成標記？')) clearCompleted(); }}>清除完成標記</button>
   </>;
