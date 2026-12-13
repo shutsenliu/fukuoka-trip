@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 import { afterEach, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
-import { MemoryRouter } from 'react-router-dom';
+import { MemoryRouter, useLocation, useNavigate } from 'react-router-dom';
 import type { ItineraryStop, TripItem } from '../types';
 vi.mock('../lib/data', async importOriginal => {
   const actual = await importOriginal<typeof import('../lib/data')>();
@@ -118,4 +118,50 @@ it('keeps keyword search when switching to drugstore and matches product descrip
   expect(screen.getByText('測試藥妝')).toBeTruthy();
   fireEvent.change(screen.getByRole('searchbox'),{target:{value:'  保養品  '}});
   expect(screen.getByText('測試藥妝')).toBeTruthy();
+});
+
+
+function SearchNavigationProbe() {
+  const location = useLocation();
+  const navigate = useNavigate();
+  return <><output data-testid="search-location">{location.search}</output><button onClick={() => navigate('/items?q=點心')}>搜尋點心</button><button onClick={() => navigate(-1)}>回上一頁</button></>;
+}
+
+it('keeps Zhuyin preedit local until composition ends without interrupting focus or filters', () => {
+  render(<MemoryRouter initialEntries={['/items?day=day-5&stop=day-5-stop-7&q=測試']}><ChecklistPage days={itinerary}/><SearchNavigationProbe/></MemoryRouter>);
+  const input = screen.getByRole('searchbox') as HTMLInputElement;
+  input.focus();
+  const originalUrl = screen.getByTestId('search-location').textContent;
+  fireEvent.compositionStart(input);
+  for (const value of ['ㄒ','ㄒㄧ','測試小']) {
+    fireEvent.change(input,{target:{value}});
+    expect(input.value).toBe(value);
+    expect(screen.getByTestId('search-location').textContent).toBe(originalUrl);
+    expect(screen.getByText('測試購物')).toBeTruthy();
+    expect(document.activeElement).toBe(input);
+  }
+  fireEvent.compositionEnd(input,{data:'測試小吃',target:{value:'測試小吃'}});
+  fireEvent.change(input,{target:{value:'測試小吃'}});
+  expect(screen.queryByText('測試購物')).toBeNull();
+  expect(screen.getByText('測試小吃')).toBeTruthy();
+  const params = new URLSearchParams(screen.getByTestId('search-location').textContent!);
+  expect(params.get('q')).toBe('測試小吃');
+  expect(params.get('day')).toBe('day-5');
+  expect(document.activeElement).toBe(input);
+  fireEvent.click(screen.getByRole('button',{name:'清除搜尋'}));
+  expect(input.value).toBe('');
+  expect(screen.getByText('測試購物')).toBeTruthy();
+});
+
+it('syncs the input with URL changes and back navigation after IME input', async () => {
+  render(<MemoryRouter initialEntries={['/items?q=測試']}><ChecklistPage days={itinerary}/><SearchNavigationProbe/></MemoryRouter>);
+  const input = screen.getByRole('searchbox') as HTMLInputElement;
+  fireEvent.compositionStart(input);
+  fireEvent.change(input,{target:{value:'ㄉ'}});
+  fireEvent.compositionEnd(input,{target:{value:'購物'}});
+  fireEvent.click(screen.getByRole('button',{name:'搜尋點心'}));
+  expect(input.value).toBe('點心');
+  fireEvent.click(screen.getByRole('button',{name:'回上一頁'}));
+  await screen.findByText('測試購物');
+  expect(input.value).toBe('購物');
 });

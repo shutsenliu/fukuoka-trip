@@ -1,3 +1,4 @@
+import { useEffect, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import type { TripDay } from '../types';
 import { itemLabels } from '../lib/itemLabels';
@@ -24,6 +25,11 @@ export function ChecklistPage({ days }: { days: TripDay[] }) {
   const categoryItems = scopedItems.filter(item => (type === 'all' || item.type === type) && (independent || type !== 'shopping' || item.shoppingGroup !== 'drugstore'));
   const invalidSelection = (dayId !== 'all' && !selectedDay) || (stopId !== 'all' && !selectedStop);
   const query = params.get('q') ?? '';
+  const [searchDraft, setSearchDraft] = useState(query);
+  const composing = useRef(false);
+  useEffect(() => {
+    if (!composing.current) setSearchDraft(query);
+  }, [query]);
   const normalize = (value: string) => value.normalize('NFKC').toLocaleLowerCase();
   const keywords = normalize(query).trim().split(/\s+/).filter(Boolean);
   const searchedItems = categoryItems.filter(item => {
@@ -31,6 +37,7 @@ export function ChecklistPage({ days }: { days: TripDay[] }) {
     return keywords.every(keyword => text.includes(keyword));
   });
   function search(value: string) {
+    if (value === query) return;
     const next = new URLSearchParams(params);
     if (value) next.set('q', value); else next.delete('q');
     setParams(next, { replace: true });
@@ -46,7 +53,7 @@ export function ChecklistPage({ days }: { days: TripDay[] }) {
   return <>
     <div className="shopping-heading"><h1 className="sr-only">清單</h1><p className="muted">{invalidSelection ? '請重新選擇日期與站點' : `${searchedItems.filter(item => !isCompleted(item.id)).length} 項未完成 · 共 ${searchedItems.length} 項`}</p></div>
     <section className="card shopping-filters" aria-label="清單篩選">
-      <div className="shopping-search"><label htmlFor="checklist-search">關鍵字搜尋</label><div className="coupon-search-input"><input id="checklist-search" type="search" placeholder="搜尋商品、品牌、店家或說明" value={query} onChange={event => search(event.target.value)}/>{query && <button className="button secondary" onClick={() => search('')}>清除搜尋</button>}</div></div>
+      <div className="shopping-search"><label htmlFor="checklist-search">關鍵字搜尋</label><div className="coupon-search-input"><input id="checklist-search" type="search" placeholder="搜尋商品、品牌、店家或說明" value={searchDraft} onCompositionStart={() => { composing.current = true; }} onCompositionEnd={event => { composing.current = false; setSearchDraft(event.currentTarget.value); search(event.currentTarget.value); }} onChange={event => { const value = event.target.value; setSearchDraft(value); if (!composing.current && !(event.nativeEvent as InputEvent).isComposing) search(value); }}/>{searchDraft && <button className="button secondary" onClick={() => { composing.current = false; setSearchDraft(''); search(''); }}>清除搜尋</button>}</div></div>
       <div className="shopping-selects">
         <label>日期<select value={dayId} disabled={independent} onChange={event => update('day', event.target.value)}><option value="all">全部日期</option>{days.map(day => <option key={day.id} value={day.id}>Day {day.day} · {day.date.slice(5).replace('-', '/')}</option>)}</select></label>
         <label>站點<select value={stopId} disabled={!selectedDay} onChange={event => update('stop', event.target.value)}><option value="all">{selectedDay ? '當天所有站點' : '先選日期'}</option>{goalStops.map(stop => <option key={stop.id} value={stop.id}>{stop.optional ? '路過選項' : stop.startTime} · {stop.name}</option>)}</select></label>
