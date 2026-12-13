@@ -45,3 +45,19 @@ it('shows concise drugstore information without purchase channels', () => {
   expect(screen.getByText('不需起泡的礦泥洗面乳，清潔黑頭與角栓污垢。')).toBeTruthy();
   expect(screen.queryByRole('link')).toBeNull();
 });
+
+
+it('labels the three reclassified souvenirs as purchases and preserves existing completion', () => {
+  const ids = ['butler-butter-financier','sugarbutter-sumibi-chocolat','imlily-hazelnut-butter'];
+  localStorage.setItem('fukuoka-trip-completed-items', JSON.stringify(ids));
+  window.dispatchEvent(new StorageEvent('storage', { key: null }));
+  const gifts = items.filter(item => ids.includes(item.id));
+  expect(gifts).toHaveLength(3);
+  expect(gifts.every(item => item.type === 'shopping')).toBe(true);
+  render(<MemoryRouter>{gifts.map(item => <ItemCard key={item.id} item={item}/>)}</MemoryRouter>);
+  expect(screen.getAllByText('伴手禮',{exact:true})).toHaveLength(3);
+  expect(screen.queryByText('美食',{exact:true})).toBeNull();
+  expect(screen.getAllByText('已購買',{exact:true})).toHaveLength(3);
+  for (const checkbox of screen.getAllByRole('checkbox')) expect((checkbox as HTMLInputElement).checked).toBe(true);
+  expect(items.some(item => item.id === 'kinokuniya-chili-shrimp-crackers')).toBe(false);
+});

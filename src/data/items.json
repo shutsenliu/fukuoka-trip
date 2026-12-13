@@ -1922,7 +1922,7 @@
   {
     "id": "imlily-hazelnut-butter",
     "name": "I’m LILY 榛果奶油巧克力夾心餅乾",
-    "type": "food",
+    "type": "shopping",
     "category": "伴手禮",
     "priority": 3,
     "image": "items/imlily-hazelnut-butter.jpg",
@@ -1968,7 +1968,7 @@
   {
     "id": "sugarbutter-sumibi-chocolat",
     "name": "砂糖奶油樹 炭火巧克力夾心餅乾",
-    "type": "food",
+    "type": "shopping",
     "category": "伴手禮",
     "priority": 3,
     "image": "items/sugarbutter-sumibi-8p.png",
@@ -2072,25 +2072,9 @@
     "convenienceStore": "Lawson"
   },
   {
-    "id": "kinokuniya-chili-shrimp-crackers",
-    "name": "紀ノ國屋 辣油蝦仙貝",
-    "type": "food",
-    "category": "零食",
-    "priority": 3,
-    "image": "items/kinokuniya-chili-shrimp.jpg",
-    "imageCaption": "紀ノ國屋官方夾鏈袋包裝照片。",
-    "notes": "ラー油えびせん；辣油、蒜香與蝦味的脆餅。Day 5 岩田屋本館 B1 順路備選，分店庫存到店確認，不另外跑一趟。",
-    "placeIds": [
-      "kinokuniya-iwataya"
-    ],
-    "sourceUrls": [
-      "https://www.super-kinokuniya.jp/c/002/018/1107-4960320031725"
-    ]
-  },
-  {
     "id": "butler-butter-financier",
     "name": "Butter Butler 奶油費南雪",
-    "type": "food",
+    "type": "shopping",
     "category": "伴手禮",
     "priority": 3,
     "image": "items/butler-financier.jpg",
