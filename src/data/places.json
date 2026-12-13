@@ -992,5 +992,33 @@
     "sourceUrls": [
       "https://www.fukutaro.co.jp/shop_information/"
     ]
+  },
+  {
+    "id": "chocolateshop-daimaru-tenjin",
+    "name": "CHOCOLATE SHOP 大丸福岡天神店",
+    "type": "shop",
+    "area": "天神",
+    "address": "福岡県福岡市中央区天神1-4-1 大丸福岡天神店 本館B2",
+    "shortAddress": "大丸福岡天神店 本館B2",
+    "navigationDestination": "日本 福岡県福岡市中央区天神1-4-1 大丸福岡天神店 本館B2 チョコレートショップ",
+    "notes": "草莓巧克力爆米花伴手禮選逛；官網列有販售，現貨依當日。",
+    "sourceUrls": [
+      "https://www.chocolateshop.jp/",
+      "https://chocolateshop.jp/pro/pro02/"
+    ]
+  },
+  {
+    "id": "chocolateshop-hakata-ishidatami",
+    "name": "CHOCOLATE SHOP 博多の石畳店",
+    "type": "shop",
+    "area": "博多",
+    "address": "福岡県福岡市博多区博多駅中央街1-1 JR博多シティ アミュプラザ博多1F",
+    "shortAddress": "博多站 AMU PLAZA 1F",
+    "navigationDestination": "日本 福岡県福岡市博多区博多駅中央街1-1 アミュプラザ博多1F チョコレートショップ 博多の石畳店",
+    "notes": "官網列有草莓巧克力爆米花；博多站伴手禮路過選項。",
+    "sourceUrls": [
+      "https://www.chocolateshop.jp/",
+      "https://chocolateshop.jp/pro/pro02/"
+    ]
   }
 ]

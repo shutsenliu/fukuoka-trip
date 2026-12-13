@@ -703,9 +703,10 @@
           "jiichiro-hakata",
           "hakata-meihingura-hakataguchi",
           "cheesetocake-hakata",
-          "imlily-hakata"
+          "imlily-hakata",
+          "chocolateshop-hakata-ishidatami"
         ],
-        "detailMarkdown": "* 博多站內MING／DEITOS挑清單伴手禮，先逛較早關店的櫃位。\n* 各店關門時間不同，依現場營業選購。\n* **福太郎博多MING直營店**：博多站1F、中央街1-1；明太子仙貝不同口味的主要採買地點，口味依現場供應。"
+        "detailMarkdown": "* 博多站內MING／DEITOS挑清單伴手禮，先逛較早關店的櫃位。\n* 各店關門時間不同，依現場營業選購。\n* **福太郎博多MING直營店**：博多站1F、中央街1-1；明太子仙貝不同口味的主要採買地點，口味依現場供應。\n* **CHOCOLATE SHOP 博多の石畳店**：AMU PLAZA博多1F，草莓巧克力爆米花。"
       },
       {
         "id": "day-4-evening-shopping",
@@ -846,7 +847,7 @@
         "name": "mina 天神主要購物＋其他選逛",
         "type": "行程",
         "notes": "",
-        "detailMarkdown": "* **mina 天神主購物**：B1 **3COINS＋plus**；1～2F **UNIQLO**；3F **GU**；4F **Loft**。本段含MoMA前往mina的步行。\n* 有時間才選逛 **HOKA、Honeys、UPTOWN Deluxe球鞋店**；HOKA找ORA PRIMO／EXT淺色，現場試穿。\n* 其他備選：岩田屋B1紀ノ國屋、三越B2 Brick bake bakers／8F animate、大丸B2 BUTTER STATE’s。\n* **無印良品：SOLARIA PLAZA B1**（天神2-2-43），以服飾、保養品為主。\n* 16:30前往FULL FULL或Pain Stock，二選一。",
+        "detailMarkdown": "* **mina 天神主購物**：B1 **3COINS＋plus**；1～2F **UNIQLO**；3F **GU**；4F **Loft**。本段含MoMA前往mina的步行。\n* 有時間才選逛 **HOKA、Honeys、UPTOWN Deluxe球鞋店**；HOKA找ORA PRIMO／EXT淺色，現場試穿。\n* 其他備選：岩田屋B1紀ノ國屋、三越B2 Brick bake bakers／8F animate、大丸B2 BUTTER STATE’s。\n* **無印良品：SOLARIA PLAZA B1**（天神2-2-43），以服飾、保養品為主。\n* 16:30前往FULL FULL或Pain Stock，二選一。\n* **CHOCOLATE SHOP 大丸本館B2**：草莓巧克力爆米花伴手禮，時間允許再買。",
         "placeIds": [
           "mina-tenjin",
           "uptown",
@@ -855,7 +856,8 @@
           "brick-bake-bakers-mitsukoshi",
           "kinokuniya-iwataya",
           "pain-stock-tenjin",
-          "hoka"
+          "hoka",
+          "chocolateshop-daimaru-tenjin"
         ],
         "placeId": "mina-tenjin"
       },

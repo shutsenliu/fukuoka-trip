@@ -1172,6 +1172,24 @@
     "size": "60 g"
   },
   {
+    "id": "clinica-pro-plus-whitening-95",
+    "name": "LION Clinica PRO plus 美白牙膏",
+    "type": "shopping",
+    "shoppingGroup": "drugstore",
+    "category": "口腔清潔",
+    "priority": 3,
+    "image": "items/clinica-pro-plus-whitening-95.jpg",
+    "imageCaption": "95g美白款包裝參考圖；圖中另附牙線，清單僅列牙膏。",
+    "size": "95g",
+    "notes": "クリニカPRO plus ホワイトニング；藍銀管身、含氟1450ppm，選plus美白款。",
+    "placeIds": [],
+    "sourceUrls": [
+      "https://clinica.lion.co.jp/product/pro_whitening.htm",
+      "https://www.lion.co.jp/ja/products/503",
+      "https://m.media-amazon.com/images/I/71emTtcGGnL.jpg"
+    ]
+  },
+  {
     "id": "tepika-gel-60",
     "name": "手ピカジェル 手部消毒凝膠",
     "type": "shopping",
@@ -2085,6 +2103,40 @@
     ],
     "sourceUrls": [
       "https://sucreyshopping.jp/shop/g/gbb02101/"
+    ]
+  },
+  {
+    "id": "seven-french-potato-salt-42",
+    "name": "7-ELEVEN 帶皮薯條餅乾 鹽味",
+    "type": "food",
+    "category": "零食",
+    "priority": 3,
+    "image": "items/seven-french-potato-salt-42.jpg",
+    "imageCaption": "7-PREMIUM 官方42g包裝照片。",
+    "size": "42g",
+    "notes": "皮つきフレンチポテト うましお味；藍色袋裝脆薯塊。分店供應依現場。",
+    "convenienceStore": "7-ELEVEN",
+    "placeIds": [],
+    "sourceUrls": [
+      "https://7premium.jp/product/search/detail?id=7053"
+    ]
+  },
+  {
+    "id": "chocolateshop-strawberry-popcorn",
+    "name": "CHOCOLATE SHOP 草莓巧克力爆米花",
+    "type": "shopping",
+    "category": "伴手禮",
+    "priority": 3,
+    "image": "items/chocolateshop-strawberry-popcorn.jpg",
+    "imageCaption": "品牌官方草莓口味袋裝照片；包裝未標示容量。",
+    "notes": "プレミアムチョコポップコーン（ストロベリー）；草莓白巧克力裹焦糖爆米花。大丸本館B2或博多站AMU PLAZA 1F選購。",
+    "placeIds": [
+      "chocolateshop-daimaru-tenjin",
+      "chocolateshop-hakata-ishidatami"
+    ],
+    "sourceUrls": [
+      "https://chocolateshop.jp/pro/pro02/",
+      "https://www.chocolateshop.jp/"
     ]
   }
 ]
