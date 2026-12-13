@@ -35,7 +35,7 @@ it('filters shopping and food, day/stop and completed status without duplicate b
 
 it('opens convenience goals from an itinerary filter, shows all chains and persists completion', () => {
   render(<MemoryRouter initialEntries={['/items?day=day-5&stop=day-5-stop-7&type=shopping&category=衣物']}><ChecklistPage days={itinerary}/></MemoryRouter>);
-  fireEvent.click(screen.getByRole('button',{name:'🏪 超商'}));
+  fireEvent.click(screen.getByRole('button',{name:'🏪 超商／超市'}));
   expect(screen.getByText('測試超商冰')).toBeTruthy();
   expect(screen.getByText('測試超商泡芙')).toBeTruthy();
   expect(screen.getByText('測試冷藏優格')).toBeTruthy();
@@ -57,13 +57,13 @@ it('places protein next to convenience, clears itinerary scope and removes it fr
   expect(screen.queryByLabelText('細分類')).toBeNull();
   expect(screen.queryByRole('option',{name:'乳清蛋白'})).toBeNull();
   const button = screen.getByRole('button',{name:'🥤 乳清'});
-  expect(button.previousElementSibling?.getAttribute('aria-label')).toBe('🏪 超商');
+  expect(button.previousElementSibling?.getAttribute('aria-label')).toBe('🏪 超商／超市');
   fireEvent.click(button);
   expect(container.querySelectorAll('article')).toHaveLength(1);
   expect(screen.getByRole('heading',{name:'比價與入手標準'})).toBeTruthy();
   expect(screen.queryByLabelText('細分類')).toBeNull();
   expect((screen.getByLabelText('日期') as HTMLSelectElement).disabled).toBe(true);
-  fireEvent.click(screen.getByRole('button',{name:'🏪 超商'}));
+  fireEvent.click(screen.getByRole('button',{name:'🏪 超商／超市'}));
   expect(screen.queryByRole('heading',{name:'比價與入手標準'})).toBeNull();
   const drugstore = screen.getByRole('button',{name:'💊 藥妝'});
   expect(drugstore.previousElementSibling?.getAttribute('aria-label')).toBe('🥤 乳清');
