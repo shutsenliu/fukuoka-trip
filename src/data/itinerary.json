@@ -583,7 +583,7 @@
     "id": "day-4",
     "day": 4,
     "date": "2026-12-15",
-    "title": "太宰府與博多聖誕市集",
+    "title": "太宰府與博多・とりまぶし晚餐",
     "stops": [
       {
         "id": "day-4-stop-1",
@@ -673,11 +673,11 @@
         "id": "day-4-stop-7",
         "startTime": "17:30",
         "endTime": "19:00",
-        "name": "博多站前聖誕市集｜晚餐、熱飲、甜點",
+        "name": "晚餐：とりまぶし 博多本店｜雞肉飯三吃（已訂位）",
         "type": "行程",
         "notes": "",
-        "detailMarkdown": "* **17:30～19:00**在博多口站前廣場逛市集、吃晚餐、喝熱飲或吃甜點。\n* 市集至23:00，最後點餐22:45。",
-        "placeId": "xmas-hakata"
+        "detailMarkdown": "* **12/15（二）17:30，2人，已訂位**。\n* 住吉2-16-42、1F；博多站步行約15分鐘，回博多後直接前往。\n* 雞肉飯三吃／水炊雞肉料理；餐後返回博多站購買伴手禮。",
+        "placeId": "torimabushi-hakata"
       },
       {
         "id": "day-4-station-souvenirs",
@@ -740,7 +740,7 @@
         "detailMarkdown": "* 由當時位置步行或搭車回飯店；不購物可提前返回。"
       }
     ],
-    "remindersMarkdown": "* 北九州Pass第3天；地下鐵與西鐵另付費。\n* 17:30博多聖誕市集晚餐 → 19:00伴手禮 → 20:00 Yodobashi／藥妝（彈性）。",
+    "remindersMarkdown": "* 北九州Pass第3天；地下鐵與西鐵另付費。\n* 17:30とりまぶし博多本店晚餐（2人已訂位） → 19:00伴手禮 → 20:00 Yodobashi／藥妝（彈性）。",
     "hakataOptions": true
   },
   {

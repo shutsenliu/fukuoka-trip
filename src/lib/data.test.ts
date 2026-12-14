@@ -244,9 +244,10 @@ it('applies the five-day revision while retaining tickets and hiding flexible di
   expect([lake.startTime,lake.endTime]).toEqual(['15:40','16:15']);
   const wait = yufuin.find(s => s.id === 'day-3-station-rest')!;
   expect([wait.startTime,wait.endTime]).toEqual(['16:55','17:17']);
-  const marketDinner = itinerary[3].stops.find(s => s.id === 'day-4-stop-7')!;
-  expect(marketDinner.placeId).toBe('xmas-hakata');
-  expect(JSON.stringify(itinerary[3])).not.toContain('torimabushi');
+  const dinner = itinerary[3].stops.find(s => s.id === 'day-4-stop-7')!;
+  expect(dinner.placeId).toBe('torimabushi-hakata');
+  expect([dinner.startTime, dinner.endTime]).toEqual(['17:30','19:00']);
+  expect(dinner.detailMarkdown).toContain('2人，已訂位');
   const shopping = itinerary[4].stops;
   expect(shopping.find(s => s.id === 'day-5-moma')?.endTime).toBe('13:45');
   expect(shopping.some(s => s.id === 'day-5-stop-6')).toBe(false);
