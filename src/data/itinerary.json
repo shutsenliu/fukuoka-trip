@@ -701,7 +701,6 @@
           "fukutaro-ming",
           "itoking-ming",
           "jiichiro-hakata",
-          "hakata-meihingura-hakataguchi",
           "cheesetocake-hakata",
           "imlily-hakata",
           "chocolateshop-hakata-ishidatami"
@@ -847,17 +846,15 @@
         "name": "mina 天神主要購物＋其他選逛",
         "type": "行程",
         "notes": "",
-        "detailMarkdown": "* **mina 天神主購物**：B1 **3COINS＋plus**；1～2F **UNIQLO**；3F **GU**；4F **Loft**。本段含MoMA前往mina的步行。\n* 有時間才選逛 **HOKA、Honeys、UPTOWN Deluxe球鞋店**；HOKA找ORA PRIMO／EXT淺色，現場試穿。\n* 其他備選：岩田屋B1紀ノ國屋、三越B2 Brick bake bakers／8F animate、大丸B2 BUTTER STATE’s。\n* **無印良品：SOLARIA PLAZA B1**（天神2-2-43），以服飾、保養品為主。\n* 16:30前往FULL FULL或Pain Stock，二選一。\n* **CHOCOLATE SHOP 大丸本館B2**：草莓巧克力爆米花伴手禮，時間允許再買。",
+        "detailMarkdown": "* **mina 天神主購物**：B1 **3COINS＋plus**；1～2F **UNIQLO**；3F **GU**；4F **Loft**。本段含MoMA前往mina的步行。\n* 有時間才選逛 **HOKA、Honeys、UPTOWN Deluxe球鞋店**；HOKA找ORA PRIMO／EXT淺色，現場試穿。\n* 其他備選：岩田屋B1紀ノ國屋、三越B2 Brick bake bakers／8F animate。\n* **無印良品：SOLARIA PLAZA B1**（天神2-2-43），以服飾、保養品為主。\n* 16:30前往FULL FULL或Pain Stock，二選一。",
         "placeIds": [
           "mina-tenjin",
           "uptown",
           "animate",
-          "butterstates-daimaru-tenjin",
           "brick-bake-bakers-mitsukoshi",
           "kinokuniya-iwataya",
           "pain-stock-tenjin",
-          "hoka",
-          "chocolateshop-daimaru-tenjin"
+          "hoka"
         ],
         "placeId": "mina-tenjin"
       },

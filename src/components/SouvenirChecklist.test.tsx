@@ -27,14 +27,13 @@ it('opens gifts independently of itinerary, filters venues and keeps search and 
   expect(screen.queryByRole('article')).toBeNull();
 });
 
-it('shares completion across venues while showing each venue’s actual branch and unique totals', () => {
+it('shows Chocolate Shop only at the requested Hakata branch with unique completion totals', () => {
   render(<MemoryRouter initialEntries={['/items?scope=souvenir&q=Chocolate']}><ChecklistPage days={itinerary}/></MemoryRouter>);
   expect(screen.getByText('1 項未完成 · 共 1 項')).toBeTruthy();
   const amu = screen.getByRole('region',{name:'AMU PLAZA 博多'});
-  const daimaru = screen.getByRole('region',{name:'大丸福岡天神店'});
+  expect(screen.queryByRole('region',{name:'大丸福岡天神店'})).toBeNull();
   expect(within(amu).getAllByText(/📍 CHOCOLATE SHOP/)[0].textContent).toContain('博多の石畳店');
-  expect(within(daimaru).getAllByText(/📍 CHOCOLATE SHOP/)[0].textContent).toContain('大丸福岡天神店');
   fireEvent.click(within(amu).getByRole('checkbox'));
-  expect((within(daimaru).getByRole('checkbox') as HTMLInputElement).checked).toBe(true);
+  expect((within(amu).getByRole('checkbox') as HTMLInputElement).checked).toBe(true);
   expect(screen.getByText('0 項未完成 · 共 1 項')).toBeTruthy();
 });

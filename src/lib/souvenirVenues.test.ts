@@ -10,7 +10,7 @@ it('groups existing gifts by confirmed stores and retains every gift without add
   expect(groups.find(group => group.id === 'ming')?.items.some(item => item.id === 'menbei-plain')).toBe(true);
   expect(groups.find(group => group.id === 'deitos')?.items.every(item => item.placeIds.includes('hanafukudo-deitos'))).toBe(true);
   expect(groups.some(group => group.items.some(item => item.convenienceStore || item.shoppingGroup === 'drugstore'))).toBe(false);
-  expect(groups.filter(group => group.items.some(item => item.id === 'chocolateshop-strawberry-popcorn')).map(group => group.id)).toEqual(['amu','daimaru']);
+  expect(groups.filter(group => group.items.some(item => item.id === 'chocolateshop-strawberry-popcorn')).map(group => group.id)).toEqual(['amu']);
 });
 
 it('keeps an unmapped gift visible without inventing a shop', () => {
