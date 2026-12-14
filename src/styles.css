@@ -271,3 +271,10 @@ dialog.coupon-viewer::backdrop { background: #fff; }
 
 .shopping-search { margin-bottom: 16px; }
 .shopping-search > label { display: block; margin-bottom: 8px; }
+
+.souvenir-venues { margin: 18px 0; padding-top: 14px; border-top: 1px dashed #d6c5a7; }
+.souvenir-venues > p { margin: 0 0 8px; font-weight: 600; }
+.souvenir-group { margin-bottom: 32px; }
+.souvenir-group-heading { margin-bottom: 14px; padding: 14px 16px; border-left: 4px solid #bd8848; background: #f7efd9; border-radius: 0 12px 12px 0; }
+.souvenir-group-heading h2 { font-size: 22px; font-weight: 700; }
+.souvenir-group-heading p { margin-top: 4px; color: var(--muted); font-size: 14px; }
