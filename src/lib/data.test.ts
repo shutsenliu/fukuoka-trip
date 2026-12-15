@@ -13,7 +13,7 @@ describe('bundled relationships', () => {
       if (stop.placeId) expect(placesById.has(stop.placeId)).toBe(true);
       for (const id of stop.placeIds ?? []) expect(placesById.has(id)).toBe(true);
     }
-    expect(itinerary[4].stops.map(stop => stop.id)).toEqual(expect.arrayContaining(['day-5-moma','day-5-stop-5','day-5-nintendo']));
+    expect(itinerary[4].stops.map(stop => stop.id)).toEqual(expect.arrayContaining(['day-5-moma','day-5-stop-5','day-5-dacomecca']));
   });
 });
 
@@ -153,13 +153,12 @@ it('exchanges passes at Hakata after the bus and keeps Mojiko return flexible', 
   expect(stops.find(s => s.id === 'day-1-stop-10')?.startTime).toBe('20:15');
 });
 
-it('schedules Day 5 Nintendo once, prioritizes mina with walk-in bakeries and keeps dinner', () => {
+it('replaces Day 5 Nintendo with morning souvenirs and keeps mina, walk-in bakeries and dinner', () => {
   const stops = itinerary[4].stops;
   const nintendo = stops.filter(s => s.id === 'day-5-nintendo');
-  expect(nintendo).toHaveLength(1);
-  expect(nintendo[0].optional).not.toBe(true);
-  expect([nintendo[0].startTime,nintendo[0].endTime]).toEqual(['10:00','10:45']);
-  expect(nintendo[0].placeIds).toEqual(['nintendo']);
+  expect(nintendo).toHaveLength(0);
+  expect(stops.find(s => s.id === 'day-1-hankyu-souvenirs')?.startTime).toBe('10:00');
+  expect(stops.find(s => s.id === 'day-1-station-souvenirs')?.startTime).toBe('10:20');
   expect(JSON.stringify(itinerary)).not.toMatch(/哥吉拉|godzilla/);
   expect(itinerary[3].stops.find(s => s.id === 'day-5-nintendo')?.optional).toBe(true);
   const free = stops.find(s => s.id === 'day-5-stop-7')!;
@@ -194,7 +193,7 @@ it('uses the confirmed Yufuin no Mori tickets for both directions', () => {
 it('keeps Hakata shopping optional across returning days and goes to coffee after Day 1 lunch', () => {
   for (const day of itinerary.slice(0,5)) {
     const hankyu = day.stops.find(s => s.id === 'day-1-hankyu-souvenirs')!;
-    expect(hankyu.optional).toBe(true);
+    expect(hankyu.optional).toBe(day.day !== 5);
     expect(day.stops.some(s => s.id === 'day-5-uniqlo')).toBe(false);
   }
   const fixed = itinerary[0].stops.filter(s => !s.optional);
@@ -249,14 +248,33 @@ it('applies the five-day revision while retaining tickets and hiding flexible di
   expect([dinner.startTime, dinner.endTime]).toEqual(['17:30','19:00']);
   expect(dinner.detailMarkdown).toContain('2人，已訂位');
   const shopping = itinerary[4].stops;
-  expect(shopping.find(s => s.id === 'day-5-moma')?.endTime).toBe('13:45');
+  expect(shopping.find(s => s.id === 'day-5-moma')?.endTime).toBe('12:15');
   expect(shopping.some(s => s.id === 'day-5-stop-6')).toBe(false);
   const mina = shopping.find(s => s.id === 'day-5-stop-7')!;
   expect([mina.startTime,mina.endTime]).toEqual(['13:45','16:30']);
   expect(JSON.stringify(itinerary[4])).not.toMatch(/已預訂|既有訂單|取貨/);
-  expect(shopping.find(s => s.id === 'day-5-sugi')?.name).toContain('二選一');
+  expect(shopping.some(s => s.id === 'day-5-sugi')).toBe(false);
   const breakfast = itinerary[5].stops.find(s => s.id === 'day-6-stop-2')!;
   expect(breakfast.endTime).toBe('08:15');
   expect(breakfast.detailMarkdown).toContain('直接跳過');
   expect(itinerary[5].stops.find(s => s.id === 'day-6-stop-3')?.startTime).toBe('08:40');
+});
+
+
+it('keeps the latest December 16 shopping route and suppresses only that day’s shared Nintendo option', () => {
+  const stops = itinerary[4].stops;
+  expect(stops.some(s => s.id === 'day-5-nintendo')).toBe(false);
+  expect(itinerary[1].stops.some(s => s.id === 'day-5-nintendo')).toBe(true);
+  expect(stops.find(s => s.id === 'day-5-dacomecca')?.startTime).toBe('07:00');
+  expect(stops.find(s => s.id === 'day-5-hotel-rest')?.startTime).toBe('08:30');
+  const parco = stops.find(s => s.id === 'day-5-stop-5')!;
+  expect([parco.startTime,parco.endTime]).toEqual(['10:45','11:30']);
+  expect(parco.detailMarkdown).toContain('FREAK’S STORE：新館4F');
+  const moma = stops.find(s => s.id === 'day-5-moma')!;
+  expect(moma.startTime).toBe('11:30');
+  expect(moma.detailMarkdown).toContain('SOLARIA PLAZA 5F');
+  expect(stops.find(s => s.id === 'day-5-stop-7')?.detailMarkdown).toContain('BUTTER STATE’s');
+  expect(stops.some(s => s.placeIds?.some(id => ['sugi-tenjin-1chome','drug-eleven-tenjin-kego'].includes(id)))).toBe(false);
+  expect(stops.find(s => s.id === 'day-5-stop-14')?.bookingReference).toBe('SE8612128');
+  expect(stops.find(s => s.id === 'day-5-stop-15')?.startTime).toBe('20:20');
 });

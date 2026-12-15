@@ -1,4 +1,4 @@
-export interface TripDay { hakataOptions?: boolean; id: string; day: number; date: string; title: string; remindersMarkdown?: string; stops: ItineraryStop[] }
+export interface TripDay { excludedHakataOptionIds?: string[]; hakataOptions?: boolean; id: string; day: number; date: string; title: string; remindersMarkdown?: string; stops: ItineraryStop[] }
 export interface ItineraryDetail { title: string; content: string[] }
 export interface ItineraryMap { label: string; destination: string; confirmed?: boolean; origin?: string; transit?: boolean; walking?: boolean }
 export interface ItineraryStop { flexibleTime?: boolean; bookingReference?: string; optional?: boolean; id: string; startTime: string; endTime: string; name: string; type: string; placeId?: string; placeIds?: string[]; details?: ItineraryDetail[]; detailMarkdown?: string; maps?: ItineraryMap[]; notes: string }
