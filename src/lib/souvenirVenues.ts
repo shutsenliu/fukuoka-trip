@@ -5,6 +5,7 @@ export const souvenirVenues = [
   { id: 'ming', name: 'MING', location: '博多站 1F・マイング', placeIds: ['butterbee-ming', 'fukusaya-ming', 'fukutaro-ming', 'itoking-ming'] },
   { id: 'deitos', name: 'DEITOS', location: '博多站 1F・みやげもん市場', placeIds: ['hanafukudo-deitos'] },
   { id: 'ippin', name: 'いっぴん通り', location: '博多站 1F・含いっぴん西通り', placeIds: ['imlily-hakata', 'leclerc-hakata', 'jiichiro-hakata', 'cheesetocake-hakata'] },
+  { id: 'station-concourse', name: '博多站改札外', location: 'JR博多站構內・不需進閘門', placeIds: ['pressbuttersand-hakata'] },
   { id: 'amu', name: 'AMU PLAZA 博多', location: '1F・CHOCOLATE SHOP 博多の石畳店', placeIds: ['chocolateshop-hakata-ishidatami'] },
   { id: 'hakataguchi', name: '博多口・銘品蔵', location: '博多站 1F・博多口側', placeIds: ['hakata-meihingura-hakataguchi'] },
   { id: 'daimaru', name: '大丸福岡天神店', location: '本館 B2 食品館', placeIds: ['butterstates-daimaru-tenjin', 'chocolateshop-daimaru-tenjin'] },

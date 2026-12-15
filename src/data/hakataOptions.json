@@ -93,5 +93,16 @@
     "notes": "博多口站前廣場，至23:00；回博多有空再逛。",
     "placeId": "xmas-hakata",
     "detailMarkdown": "* **2026/11/7～12/25**；平日16:00～23:00、週末12:00～23:00，最後點餐22:45。\n* 聖誕木屋攤位、熱飲、雜貨與燈飾；博多站出博多口步行即到。"
+  },
+  {
+    "id": "hakata-pressbuttersand",
+    "startTime": "10:00",
+    "endTime": "10:15",
+    "name": "PRESS BUTTER SAND 博多站店（路過選項）",
+    "type": "購物",
+    "notes": "",
+    "placeId": "pressbuttersand-hakata",
+    "optional": true,
+    "detailMarkdown": "* **JR博多站構內、改札外**，09:00～21:00。\n* 甘王草莓奶油焦糖夾心餅乾，現貨與入數到店選擇；不另占固定時段。"
   }
 ]

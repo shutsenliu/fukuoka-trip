@@ -1841,5 +1841,22 @@
       "https://chocolateshop.jp/pro/pro02/",
       "https://www.chocolateshop.jp/"
     ]
+  },
+  {
+    "id": "pressbuttersand-amaou",
+    "name": "PRESS BUTTER SAND 甘王草莓奶油焦糖夾心餅乾",
+    "type": "shopping",
+    "category": "伴手禮",
+    "priority": 3,
+    "image": "items/pressbuttersand-amaou-5p.jpg",
+    "imageCaption": "品牌官方甘王草莓款5個入盒裝與獨立包裝照片；購買入數依現場選擇。",
+    "notes": "バターサンド〈あまおう苺〉；草莓奶油與草莓焦糖雙層夾心。博多站改札外選購，口味與現貨到店確認。",
+    "placeIds": [
+      "pressbuttersand-hakata"
+    ],
+    "sourceUrls": [
+      "https://buttersand.com/store/list/",
+      "https://bake-the-online.com/products/press-butter-sand-amao-5p"
+    ]
   }
 ]

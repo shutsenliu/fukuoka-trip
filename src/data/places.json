@@ -1020,5 +1020,19 @@
       "https://www.chocolateshop.jp/",
       "https://chocolateshop.jp/pro/pro02/"
     ]
+  },
+  {
+    "id": "pressbuttersand-hakata",
+    "name": "PRESS BUTTER SAND 博多站店",
+    "type": "shop",
+    "area": "博多",
+    "address": "福岡県福岡市博多区博多駅中央街1-1 JR九州博多駅構内 改札外",
+    "shortAddress": "JR博多站構內・改札外，不需進閘門",
+    "hours": "09:00–21:00",
+    "navigationDestination": "日本 福岡県福岡市博多区博多駅中央街1-1 JR博多駅構内改札外 PRESS BUTTER SAND 博多駅店",
+    "notes": "博多站路過採買；甘王草莓款式與現貨依當日供應。",
+    "sourceUrls": [
+      "https://buttersand.com/store/list/"
+    ]
   }
 ]
