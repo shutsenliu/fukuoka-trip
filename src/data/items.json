@@ -398,22 +398,6 @@
     ]
   },
   {
-    "id": "elixir-balancing-mizu-cream",
-    "name": "ELIXIR 水油平衡水凝霜",
-    "type": "shopping",
-    "shoppingGroup": "drugstore",
-    "category": "臉部保養",
-    "priority": 3,
-    "image": "items/elixir-balancing-mizu.png",
-    "imageCaption": "資生堂官方商品圖。",
-    "size": "60g",
-    "notes": "ルフレ バランシング みずクリーム；淺藍罐水凝霜，非 A 醇抗皺霜。",
-    "placeIds": [],
-    "sourceUrls": [
-      "https://www.shiseido.co.jp/elixir/reflet/products/mizu-cream/"
-    ]
-  },
-  {
     "id": "mqure-derma-pd-serum",
     "name": "MQURE derma PDRN 臉部精華液",
     "type": "shopping",
@@ -428,37 +412,6 @@
       "https://www.fashionsnap.com/article/2026-01-30/mqure-dermax-launch/"
     ],
     "size": "35 mL"
-  },
-  {
-    "id": "duo-cleansing-balm-black-repair",
-    "name": "DUO 五效合一卸妝膏 黑色 Black Repair",
-    "category": "臉部保養",
-    "image": "items/duo-black-repair.png",
-    "notes": "ザ クレンジングバーム ブラックリペア；照片指定黑色毛孔清潔款，卸妝時以乾手乾臉取用並加水乳化。",
-    "sourceUrls": [
-      "https://www.p-antiaging.com/item/duo/clbb-ex/"
-    ],
-    "type": "shopping",
-    "shoppingGroup": "drugstore",
-    "priority": 3,
-    "placeIds": [],
-    "imageCaption": "品牌官方商品圖。"
-  },
-  {
-    "id": "astery-royal-moist-rich-cream",
-    "name": "Royal Moist Rich Cream 蜂王乳保濕小金罐",
-    "category": "臉部保養",
-    "size": "75g",
-    "image": "items/astery-royal-moist-rich-cream.jpg",
-    "imageCaption": "Astery 官方 75g 金罐商品照片。",
-    "notes": "ローヤルモイストリッチクリーム；含蜂王乳萃取、蜂膠與蜂蜜等保濕成分的乳霜。",
-    "sourceUrls": [
-      "https://www.astery.jp/product-page/cp-lip-リップエッセンス-1"
-    ],
-    "type": "shopping",
-    "shoppingGroup": "drugstore",
-    "priority": 3,
-    "placeIds": []
   },
   {
     "id": "elixir-day-care-tone-up-pink",
@@ -524,7 +477,8 @@
       "https://www.seims.co.jp/shop/g/g4970458722761/",
       "https://www.cosme.com/products/detail.php?product_id=380331"
     ],
-    "size": "7 片入"
+    "size": "7 片入",
+    "completedOnly": true
   },
   {
     "id": "pureal-rejuone-lipo-repair-mask",
@@ -542,7 +496,8 @@
       "https://e-shop.kokumin.co.jp/view/item/000000047018?category_page_id=all_items",
       "https://www.cosme.com/products/detail.php?product_id=403480"
     ],
-    "size": "7 片入"
+    "size": "7 片入",
+    "completedOnly": true
   },
   {
     "id": "pureal-white-rice-mask",
@@ -560,7 +515,8 @@
       "https://e-shop.kokumin.co.jp/view/item/000000047019?category_page_id=ct1288",
       "https://www.cosme.com/products/detail.php?product_id=380333"
     ],
-    "size": "7 片入"
+    "size": "7 片入",
+    "completedOnly": true
   },
   {
     "id": "clearturn-gomenne-kininaru-mask",
@@ -576,7 +532,8 @@
     "placeIds": [],
     "sourceUrls": [
       "https://www.kosecosmeport.co.jp/clearturn/collaboration/wcsl.html"
-    ]
+    ],
+    "completedOnly": true
   },
   {
     "id": "quality1st-super-black-face-mask",
@@ -592,7 +549,8 @@
     "sourceUrls": [
       "https://q1st.jp/shop/products/QF00906"
     ],
-    "size": "7 片"
+    "size": "7 片",
+    "completedOnly": true
   },
   {
     "id": "lululun-hydra-ex-mask",
@@ -608,7 +566,8 @@
     "sourceUrls": [
       "https://lululun.com/shop/products/hydraexs-2310"
     ],
-    "size": "7 片"
+    "size": "7 片",
+    "completedOnly": true
   },
   {
     "id": "lululun-hydra-az-mask",
@@ -624,7 +583,8 @@
     "placeIds": [],
     "sourceUrls": [
       "https://lululun.com/shop/products/hydraazs-2410"
-    ]
+    ],
+    "completedOnly": true
   },
   {
     "id": "lululun-hydra-v-mask",
@@ -640,7 +600,8 @@
     "placeIds": [],
     "sourceUrls": [
       "https://lululun.com/shop/products/hydras-2212"
-    ]
+    ],
+    "completedOnly": true
   },
   {
     "id": "lululun-pure-everys-mask",
@@ -656,7 +617,8 @@
     "placeIds": [],
     "sourceUrls": [
       "https://lululun.com/shop/products/puev9fb-2310"
-    ]
+    ],
+    "completedOnly": true
   },
   {
     "id": "quality1st-super-nmn100-mask",
@@ -672,7 +634,8 @@
     "placeIds": [],
     "sourceUrls": [
       "https://q1st.jp/shop/products/QF00507"
-    ]
+    ],
+    "completedOnly": true
   },
   {
     "id": "yunth-pure-pdrn-sheet-mask",
@@ -688,7 +651,8 @@
     "placeIds": [],
     "sourceUrls": [
       "https://yunth.jp/shop/products/YB-124-004"
-    ]
+    ],
+    "completedOnly": true
   },
   {
     "id": "quality1st-pro-super-bright",
@@ -704,7 +668,8 @@
     "placeIds": [],
     "sourceUrls": [
       "https://q1st.jp/shop/products/QF01102"
-    ]
+    ],
+    "completedOnly": true
   },
   {
     "id": "quality1st-eye-super-black-vcr",
@@ -769,23 +734,6 @@
     "priority": 3,
     "placeIds": [],
     "imageCaption": "品牌官方商品圖。"
-  },
-  {
-    "id": "marshique-hydrogel-neck-patch",
-    "name": "MARSHIQUE 水凝膠頸膜",
-    "type": "shopping",
-    "shoppingGroup": "drugstore",
-    "category": "頸部保養",
-    "priority": 3,
-    "image": "items/marshique-hydrogel-neck-patch-package.webp",
-    "imageCaption": "銀色 4 片裝包裝照片。",
-    "notes": "WRINKLE REPAIR HYDROGEL PATCH；銀色袋裝、頸部用。",
-    "placeIds": [],
-    "sourceUrls": [
-      "https://marshique.com/product/detail.html?product_no=202",
-      "https://noticemestore.com/cdn/shop/files/noticemestore.com_Marshique-WrinkleRepairHydrogelNeckPatch_1.jpg?v=1767971431"
-    ],
-    "size": "4 片"
   },
   {
     "id": "unlabel-v-moist-uv-lip",
@@ -1002,54 +950,6 @@
     "size": "2 支入"
   },
   {
-    "id": "canmake-moon-glow-01",
-    "name": "CANMAKE Moon Glow Highlighter 打亮餅 01",
-    "type": "shopping",
-    "shoppingGroup": "drugstore",
-    "category": "彩妝",
-    "priority": 3,
-    "image": "items/canmake-moon-01.jpg",
-    "imageCaption": "品牌官方商品包裝照片。",
-    "size": "01 Moon Glow White",
-    "notes": "ムーングロウハイライター；照片指定 01 白米色，透明方盒打亮餅。",
-    "placeIds": [],
-    "sourceUrls": [
-      "https://www.canmake.com/item/detail/moon-glow-hightlighter/"
-    ]
-  },
-  {
-    "id": "canmake-marshmallow-abloom-mini-01",
-    "name": "CANMAKE Marshmallow Finish Powder Abloom mini",
-    "type": "shopping",
-    "shoppingGroup": "drugstore",
-    "category": "彩妝",
-    "priority": 3,
-    "image": "items/canmake-abloom-mini-01.jpg",
-    "imageCaption": "品牌官方商品包裝照片。",
-    "size": "01 Dearest Bouquet",
-    "notes": "マシュマロフィニッシュパウダー ～Abloom～ mini；照片左側金色花瓣盒，柔霧蜜粉。",
-    "placeIds": [],
-    "sourceUrls": [
-      "https://www.canmake.com/item/detail/marshmallow-finish-powder-abloom-mini/"
-    ]
-  },
-  {
-    "id": "canmake-illuminating-abloom-mini-01",
-    "name": "CANMAKE Illuminating Finish Powder Abloom mini",
-    "type": "shopping",
-    "shoppingGroup": "drugstore",
-    "category": "彩妝",
-    "priority": 3,
-    "image": "items/canmake-illuminating-mini-01.jpg",
-    "imageCaption": "品牌官方商品包裝照片。",
-    "size": "01 Hydrangea Garden",
-    "notes": "イルミネイティングフィニッシュパウダー ～Abloom～ mini；照片右側藍銀花瓣盒，光澤蜜粉。",
-    "placeIds": [],
-    "sourceUrls": [
-      "https://www.canmake.com/item/detail/illuminating-finish-powder-abloom-mini/"
-    ]
-  },
-  {
     "id": "rosyrosa-multi-foundation-puff-2",
     "name": "ROSY ROSA 全粉底適用粉撲",
     "type": "shopping",
@@ -1094,7 +994,8 @@
     "placeIds": [],
     "sourceUrls": [
       "https://www.sangishop.jp/product/apagard_premio"
-    ]
+    ],
+    "completedOnly": true
   },
   {
     "id": "lion-brilliant-more-w-peppermint",
@@ -1110,7 +1011,8 @@
     "sourceUrls": [
       "https://oral-care-note.com/brilliant-more-w-guide/"
     ],
-    "size": "90 g"
+    "size": "90 g",
+    "completedOnly": true
   },
   {
     "id": "hamigakido-cool-super-mint",
@@ -1126,7 +1028,8 @@
     "sourceUrls": [
       "https://store.naturelab.co.jp/products/4582210598202"
     ],
-    "size": "60 g"
+    "size": "60 g",
+    "completedOnly": true
   },
   {
     "id": "clinica-pro-plus-whitening-95",
@@ -1144,23 +1047,8 @@
       "https://clinica.lion.co.jp/product/pro_whitening.htm",
       "https://www.lion.co.jp/ja/products/503",
       "https://m.media-amazon.com/images/I/71emTtcGGnL.jpg"
-    ]
-  },
-  {
-    "id": "tepika-gel-60",
-    "name": "手ピカジェル 手部消毒凝膠",
-    "type": "shopping",
-    "shoppingGroup": "drugstore",
-    "category": "清潔用品",
-    "priority": 3,
-    "image": "items/tepika-gel-60.webp",
-    "imageCaption": "品牌系列圖；清單指定左側 60 mL 小瓶。",
-    "notes": "健栄製薬；粉紅瓶蓋、無香料的攜帶瓶款。",
-    "placeIds": [],
-    "sourceUrls": [
-      "https://www.kenei-pharm.com/tepika/products/tepika_gel/"
     ],
-    "size": "60 mL"
+    "completedOnly": true
   },
   {
     "id": "kobayashi-one-drop-fresh-green",
@@ -1323,22 +1211,6 @@
     ]
   },
   {
-    "id": "alinamin-a-270",
-    "name": "合利他命 Alinamin A 紅色款",
-    "type": "shopping",
-    "shoppingGroup": "drugstore",
-    "category": "藥品",
-    "priority": 3,
-    "image": "items/alinamin-a.png",
-    "imageCaption": "品牌官方現行 180 錠裝參考圖；需求為照片中的 270 錠裝。",
-    "size": "270 錠（照片指定）",
-    "notes": "アリナミンA；紅色 A 標示的維他命 B 群藥品，第 3 類醫藥品，與 EX PLUS 不同。",
-    "placeIds": [],
-    "sourceUrls": [
-      "https://alinamin.jp/lineup/alinamina.html"
-    ]
-  },
-  {
     "id": "bio-three-hi-540",
     "name": "BIO-THREE Hi 整腸錠",
     "category": "藥品",
@@ -1385,22 +1257,6 @@
     "shoppingGroup": "drugstore",
     "priority": 3,
     "placeIds": []
-  },
-  {
-    "id": "mytear-alpitat-ex-alpha7",
-    "name": "Mytear Alpitat EXα7 抗過敏眼藥水（清涼型）",
-    "type": "shopping",
-    "shoppingGroup": "drugstore",
-    "category": "眼部用品",
-    "priority": 3,
-    "image": "items/mytear-alpitat-ex-alpha7.png",
-    "imageCaption": "千壽製藥官方商品圖。",
-    "size": "15mL",
-    "notes": "マイティア アルピタットEXα7；清涼型（クール），第 2 類醫藥品。",
-    "placeIds": [],
-    "sourceUrls": [
-      "https://www.senju.co.jp/consumer/alpitattoex/alpha7/"
-    ]
   },
   {
     "id": "jintan-bifina-s",

@@ -8,6 +8,7 @@ import { useCompletedItems } from '../hooks/useCompletedItems';
 import { DoodleIcon } from './DoodleIcon';
 import { ItemCard } from './ItemCard';
 import { groupSouvenirs, isSouvenir } from '../lib/souvenirVenues';
+import { visibleChecklistItems } from '../lib/checklistVisibility';
 export function ChecklistPage({ days }: { days: TripDay[] }) {
   const [params, setParams] = useSearchParams();
   const { isCompleted, clearCompleted } = useCompletedItems();
@@ -25,7 +26,7 @@ export function ChecklistPage({ days }: { days: TripDay[] }) {
   const goalStops = selectedDay?.stops.filter(stop => itemsForStop(stop).length) ?? [];
   const selectedStop = selectedDay?.stops.find(stop => stop.id === stopId);
   const scopedItems = souvenir ? items.filter(isSouvenir) : drugstore ? items.filter(item => item.shoppingGroup === 'drugstore') : protein ? items.filter(item => item.comparisonId) : convenience ? items.filter(item => item.convenienceStore) : selectedStop ? itemsForStop(selectedStop) : selectedDay ? items.filter(item => selectedDay.stops.some(stop => itemsForStop(stop).some(product => product.id === item.id))) : items;
-  const categoryItems = scopedItems.filter(item => (type === 'all' || item.type === type) && (independent || type !== 'shopping' || item.shoppingGroup !== 'drugstore'));
+  const categoryItems = visibleChecklistItems(scopedItems, isCompleted).filter(item => (type === 'all' || item.type === type) && (independent || type !== 'shopping' || item.shoppingGroup !== 'drugstore'));
   const invalidSelection = (dayId !== 'all' && !selectedDay) || (stopId !== 'all' && !selectedStop);
   const query = params.get('q') ?? '';
   const [searchDraft, setSearchDraft] = useState(query);
