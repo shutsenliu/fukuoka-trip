@@ -254,34 +254,6 @@
     ]
   },
   {
-    "id": "seven-nama-chocolate",
-    "name": "7-ELEVEN 生巧克力冰",
-    "type": "food",
-    "category": "冰淇淋",
-    "priority": 3,
-    "image": "items/seven-nama-chocolate-illustration.png",
-    "imageCaption": "AI 示意插圖，非官方實拍；實際商品與包裝以門市為準。",
-    "notes": "指定圖片中的杯裝「生チョコアイス」，不是生巧克力冰棒。官方有 100ml 商品頁；包裝可能改版，12 月福岡門市供應待確認。",
-    "placeIds": [],
-    "convenienceStore": "7-ELEVEN",
-    "sourceUrls": [
-      "https://7premium.jp/product/search/detail?id=7088"
-    ]
-  },
-  {
-    "id": "seven-nebaneba-tofu",
-    "name": "7-ELEVEN 5種具材のねばねば冷奴／五種配料黏滑冷豆腐",
-    "type": "food",
-    "category": "冷藏小食",
-    "priority": 3,
-    "image": "items/seven-nebaneba-tofu-illustration.png",
-    "imageCaption": "AI 示意插圖，非官方實拍；實際商品與包裝以門市為準。",
-    "notes": "保留指定品名；尚未核實現行官方商品頁與福岡販售範圍，供應待確認。路過冷藏熟食區再找，不以其他冷豆腐替代。",
-    "placeIds": [],
-    "convenienceStore": "7-ELEVEN",
-    "sourceUrls": []
-  },
-  {
     "id": "seven-wakame-ramen",
     "name": "7-ELEVEN PREMIUM わかめたくさん あさりだし塩ラーメン",
     "type": "food",
@@ -294,21 +266,6 @@
     "convenienceStore": "7-ELEVEN",
     "sourceUrls": [
       "https://7premium.jp/product/search/detail?id=6832"
-    ]
-  },
-  {
-    "id": "lawson-morihan-choux",
-    "name": "Lawson × 森半 濃抹茶泡芙",
-    "type": "food",
-    "category": "甜點",
-    "priority": 3,
-    "image": "items/lawson-morihan-choux-illustration.png",
-    "imageCaption": "AI 示意插圖，非官方實拍；實際商品與包裝以門市為準。",
-    "notes": "參考官方曾推出的「濃いお抹茶クッキーシュー」。聯名商品有發售紀錄，不代表目前或 12 月仍有販售；路過冷藏甜點區再找，供應待確認。",
-    "placeIds": [],
-    "convenienceStore": "Lawson",
-    "sourceUrls": [
-      "https://www.lawson.co.jp/lab/uchicafe/art/1504602_4787.html"
     ]
   },
   {
@@ -1966,21 +1923,6 @@
     ]
   },
   {
-    "id": "lawson-godiva-melting-tart",
-    "name": "LAWSON × GODIVA 熔心巧克力塔",
-    "type": "food",
-    "category": "冷藏甜點",
-    "priority": 3,
-    "image": "items/lawson-godiva-tart.jpg",
-    "imageCaption": "LAWSON 官方 2025 年聯名款內容物照片，非目前供應保證。",
-    "notes": "とろけるショコラタルト；照片為 2025 年 12 月限定款，2026 旅程期間供應未確認，不自動替換成其他聯名塔。需冷藏，當地食用。",
-    "placeIds": [],
-    "sourceUrls": [
-      "https://www.lawson.co.jp/lab/uchicafe/art/1512877_4787.html"
-    ],
-    "convenienceStore": "Lawson"
-  },
-  {
     "id": "ohayo-jersey-milk-pudding",
     "name": "OHAYO 澤西牛乳雙層布丁",
     "type": "food",
@@ -1994,66 +1936,6 @@
       "https://www.ohayo-milk.co.jp/dessert/14050.html"
     ],
     "convenienceStore": "any"
-  },
-  {
-    "id": "lawson-custard-pie-choux",
-    "name": "LAWSON 卡士達派皮泡芙",
-    "type": "food",
-    "category": "冷藏甜點",
-    "priority": 3,
-    "image": "items/lawson-pie-choux.png",
-    "imageCaption": "LAWSON 官方內容物照片；實際包裝與配方以現場為準。",
-    "notes": "カスタードパイシュー；依現場供應選購，需冷藏，當地食用。",
-    "placeIds": [],
-    "sourceUrls": [
-      "https://www.lawson.co.jp/sp/recommend/original/detail/1520628_2168.html"
-    ],
-    "convenienceStore": "Lawson"
-  },
-  {
-    "id": "lawson-vanilla-cookie-choux",
-    "name": "LAWSON 香草卡士達餅乾泡芙",
-    "type": "food",
-    "category": "冷藏甜點",
-    "priority": 3,
-    "image": "items/lawson-cookie-choux.png",
-    "imageCaption": "LAWSON 官方內容物照片；實際包裝與配方以現場為準。",
-    "notes": "バニラ香るカスタードクッキーシュー；依現場供應選購，需冷藏，當地食用。",
-    "placeIds": [],
-    "sourceUrls": [
-      "https://www.lawson.co.jp/sp/recommend/original/detail/1508813_2168.html"
-    ],
-    "convenienceStore": "Lawson"
-  },
-  {
-    "id": "lawson-premium-roll",
-    "name": "LAWSON Premium 鮮奶油蛋糕捲",
-    "type": "food",
-    "category": "冷藏甜點",
-    "priority": 3,
-    "image": "items/lawson-roll.png",
-    "imageCaption": "LAWSON 官方內容物照片；實際包裝與配方以現場為準。",
-    "notes": "プレミアムロールケーキ；依現場供應選購，需冷藏，當地食用。",
-    "placeIds": [],
-    "sourceUrls": [
-      "https://www.lawson.co.jp/sp/recommend/original/detail/1528735_2168.html"
-    ],
-    "convenienceStore": "Lawson"
-  },
-  {
-    "id": "lawson-mochipuyo-milk",
-    "name": "LAWSON もちぷよ 牛奶麻糬泡芙",
-    "type": "food",
-    "category": "冷藏甜點",
-    "priority": 3,
-    "image": "items/lawson-mochipuyo.png",
-    "imageCaption": "LAWSON 官方內容物照片；實際包裝與配方以現場為準。",
-    "notes": "もちぷよ（北海道産生クリーム入りミルククリーム）；依現場供應選購，需冷藏，當地食用。",
-    "placeIds": [],
-    "sourceUrls": [
-      "https://www.lawson.co.jp/sp/recommend/original/detail/1530060_2168.html"
-    ],
-    "convenienceStore": "Lawson"
   },
   {
     "id": "butler-butter-financier",

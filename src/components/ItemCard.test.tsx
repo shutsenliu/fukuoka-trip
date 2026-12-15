@@ -61,3 +61,15 @@ it('labels the three reclassified souvenirs as purchases and preserves existing 
   for (const checkbox of screen.getAllByRole('checkbox')) expect((checkbox as HTMLInputElement).checked).toBe(true);
   expect(items.some(item => item.id === 'kinokuniya-chili-shrimp-crackers')).toBe(false);
 });
+
+it('retains checked items and browser records after removing the eight requested snacks', () => {
+  const removed = ['lawson-mochipuyo-milk','lawson-premium-roll','lawson-vanilla-cookie-choux','lawson-custard-pie-choux','lawson-godiva-melting-tart','lawson-morihan-choux','seven-nebaneba-tofu','seven-nama-chocolate'];
+  expect(items.some(item => removed.includes(item.id))).toBe(false);
+  const kept = items.find(item => item.id === 'seven-charcoal-chicken-thigh-salt-70')!;
+  const records = JSON.stringify([kept.id, ...removed]);
+  localStorage.setItem('fukuoka-trip-completed-items', records);
+  window.dispatchEvent(new StorageEvent('storage', { key: null }));
+  render(<MemoryRouter><ItemCard item={kept}/></MemoryRouter>);
+  expect((screen.getByRole('checkbox') as HTMLInputElement).checked).toBe(true);
+  expect(localStorage.getItem('fukuoka-trip-completed-items')).toBe(records);
+});
