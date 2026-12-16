@@ -159,13 +159,14 @@
     "priority": 3,
     "image": "items/butterbee-honey-chocolat-package.webp",
     "imageCaption": "品牌官方發售新聞稿包裝照片。",
-    "notes": "ハニーショコラサンド；官方確認曾在冬季限定發售。Day 1 到 BUTTER&bee Ming 店詢問，12 月供應待確認。",
+    "notes": "ハニーショコラサンド；12/17國際線出境後，到3F登機口區BUTTER&bee專櫃選購。冬季限定，當日供應待確認。",
     "placeIds": [
-      "butterbee-ming"
+      "butterbee-fukuoka-international"
     ],
     "sourceUrls": [
       "https://sucreyshopping.jp/butterandbee/",
-      "https://prtimes.jp/main/html/rd/p/000000460.000007503.html"
+      "https://prtimes.jp/main/html/rd/p/000000460.000007503.html",
+      "https://sucreyshopping.jp/butterandbee/shoplist"
     ]
   },
   {
@@ -192,12 +193,13 @@
     "priority": 3,
     "image": "items/fukusaya-castella-package.png",
     "imageCaption": "福砂屋官方小切れ 0.6 號單盒照片；規格依現場選擇。",
-    "notes": "福砂屋經典長崎蛋糕；依送禮需求選擇盒裝，購買時確認保存期限。",
+    "notes": "12/17國際線出境後，在免稅店購買福砂屋長崎蛋糕；盒裝依送禮需求選擇，確認保存期限。",
     "placeIds": [
-      "fukusaya-ming"
+      "fukuoka-international-duty-free"
     ],
     "sourceUrls": [
-      "https://www.fukusaya.co.jp/item_price/castella.html"
+      "https://www.fukusaya.co.jp/item_price/castella.html",
+      "https://www.fukusaya.co.jp/store/kyushu.html"
     ]
   },
   {

@@ -1034,5 +1034,19 @@
     "sourceUrls": [
       "https://buttersand.com/store/list/"
     ]
+  },
+  {
+    "id": "butterbee-fukuoka-international",
+    "name": "BUTTER&bee 福岡機場國際線店",
+    "type": "shop",
+    "area": "福岡機場",
+    "address": "福岡県福岡市博多区大字青木739 福岡空港 国際線旅客ターミナル3階 出発ゲートラウンジ内",
+    "shortAddress": "國際線3F・出境後登機口區",
+    "hours": "07:00–21:00（至最後航班登機；依館方）",
+    "navigationDestination": "日本 福岡県福岡市博多区大字青木739 福岡空港 国際線ターミナル3階 出発ゲートラウンジ BUTTER&bee 福岡空港国際線店",
+    "notes": "12/17出境後採買蜂蜜巧克力夾心；限定品現貨依當日供應。",
+    "sourceUrls": [
+      "https://sucreyshopping.jp/butterandbee/shoplist"
+    ]
   }
 ]

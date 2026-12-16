@@ -27,12 +27,10 @@
     "endTime": "16:00",
     "name": "博多站伴手禮・LeClerc（路過選項）",
     "type": "購物",
-    "notes": "Ming：伊都きんぐ草莓派／曲奇、BUTTER&bee、福砂屋、福太郎。",
+    "notes": "Ming：伊都きんぐ草莓派／曲奇、福太郎。",
     "placeIds": [
-      "butterbee-ming",
       "hanafukudo-deitos",
       "leclerc-hakata",
-      "fukusaya-ming",
       "fukutaro-ming",
       "itoking-ming",
       "jiichiro-hakata",
@@ -47,7 +45,7 @@
         "confirmed": true
       }
     ],
-    "detailMarkdown": "* **Ming**：伊都きんぐ草莓派／曲奇、BUTTER&bee、福砂屋、福太郎。\n* **DEITOS**：花福堂草莓千層酥／貓舌餅乾、鈴懸草莓大福／銅鑼燒。\n* **いっぴん通り**：LeClerc 可麗露、治一郎布丁、ちーずとけーき。起司蛋糕。\n* **いっぴん西通り I’m LILY**：榛果奶油巧克力夾心餅乾，08:30～20:30。\n* BUTTER&bee 蜂蜜巧克力餅為季節限定；冷藏甜點先確認保冷時間。\n* **無印良品：AMU PLAZA博多6F**，10:00～20:00；生活雜貨、服飾與食品。\n* **CHOCOLATE SHOP 博多の石畳店**：AMU PLAZA博多1F，草莓巧克力爆米花。",
+    "detailMarkdown": "* **Ming**：伊都きんぐ草莓派／曲奇、福太郎。\n* **DEITOS**：花福堂草莓千層酥／貓舌餅乾、鈴懸草莓大福／銅鑼燒。\n* **いっぴん通り**：LeClerc 可麗露、治一郎布丁、ちーずとけーき。起司蛋糕。\n* **いっぴん西通り I’m LILY**：榛果奶油巧克力夾心餅乾，08:30～20:30。\n* **無印良品：AMU PLAZA博多6F**，10:00～20:00；生活雜貨、服飾與食品。\n* **CHOCOLATE SHOP 博多の石畳店**：AMU PLAZA博多1F，草莓巧克力爆米花。",
     "optional": true
   },
   {

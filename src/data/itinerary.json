@@ -694,10 +694,8 @@
           }
         ],
         "placeIds": [
-          "butterbee-ming",
           "hanafukudo-deitos",
           "leclerc-hakata",
-          "fukusaya-ming",
           "fukutaro-ming",
           "itoking-ming",
           "jiichiro-hakata",
@@ -820,7 +818,6 @@
         "type": "購物",
         "notes": "",
         "placeIds": [
-          "butterbee-ming",
           "itoking-ming"
         ],
         "maps": [
@@ -830,7 +827,7 @@
             "confirmed": true
           }
         ],
-        "detailMarkdown": "* 博多站1F MING：**BUTTER&bee、伊都きんぐ**，按清單買完往天神。",
+        "detailMarkdown": "* 博多站1F MING：**伊都きんぐ**，按清單買完往天神。",
         "optional": false
       },
       {
@@ -1092,19 +1089,20 @@
         "id": "day-6-stop-5",
         "startTime": "10:30",
         "endTime": "11:40",
-        "name": "福岡機場伴手禮補買 ＆ THE MATCHA TOKYO",
+        "name": "國際線出境後買伴手禮 ＆ THE MATCHA TOKYO",
         "type": "行程",
-        "notes": "國際線出境手續後選購；限定品供應待確認。",
+        "notes": "12/17國際線出境手續後選購；限定品供應待確認。",
         "maps": [
           {
             "label": "國際線伴手禮購物位置",
             "destination": "日本 福岡空港 国際線ターミナル"
           }
         ],
-        "detailMarkdown": "* **國際線出境手續後**：築地ちとせ天婦羅仙貝、Butter Butler 奶油費南雪；THE MATCHA TOKYO 茶飲。\n* CHAORI-YA 抹茶／焙茶脆餅、焙茶奶油夾心酥：僅確認 10 月出店，12 月供應待確認。\n* 先確認登機門與登機時間；不繞國內線。\n* **明太子仙貝僅作補貨備案**：國際線免稅店不保證有特殊口味，主要採買於12/15博多MING完成。",
+        "detailMarkdown": "* **12/17國際線出境後採買**：**BUTTER&bee蜂蜜巧克力夾心**（3F登機口區專櫃）、**福砂屋長崎蛋糕**（國際線免稅店）。\n* **國際線出境手續後**：築地ちとせ天婦羅仙貝、Butter Butler 奶油費南雪；THE MATCHA TOKYO 茶飲。\n* CHAORI-YA 抹茶／焙茶脆餅、焙茶奶油夾心酥：僅確認 10 月出店，12 月供應待確認。\n* 先確認登機門與登機時間；不繞國內線。\n* **明太子仙貝僅作補貨備案**：國際線免稅店不保證有特殊口味，主要採買於12/15博多MING完成。",
         "placeIds": [
           "fukuoka-international-duty-free",
-          "butler-fukuoka-airport"
+          "butler-fukuoka-airport",
+          "butterbee-fukuoka-international"
         ]
       },
       {

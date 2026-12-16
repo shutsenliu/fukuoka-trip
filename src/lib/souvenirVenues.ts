@@ -10,7 +10,7 @@ export const souvenirVenues = [
   { id: 'hakataguchi', name: '博多口・銘品蔵', location: '博多站 1F・博多口側', placeIds: ['hakata-meihingura-hakataguchi'] },
   { id: 'daimaru', name: '大丸福岡天神店', location: '本館 B2 食品館', placeIds: ['butterstates-daimaru-tenjin', 'chocolateshop-daimaru-tenjin'] },
   { id: 'mitsukoshi', name: '福岡三越', location: 'B2 食品館', placeIds: ['brick-bake-bakers-mitsukoshi'] },
-  { id: 'airport', name: '福岡機場國際線', location: '出境手續後・補買備案', placeIds: ['fukuoka-international-duty-free', 'butler-fukuoka-airport'] },
+  { id: 'airport', name: '福岡機場國際線', location: '國際線3F・出境手續後', placeIds: ['fukuoka-international-duty-free', 'butler-fukuoka-airport', 'butterbee-fukuoka-international'] },
 ];
 
 export function isSouvenir(item: TripItem) {
